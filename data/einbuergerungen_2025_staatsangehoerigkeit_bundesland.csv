@@ -1,0 +1,2497 @@
+abschnitt,bisherige_staatsangehoerigkeit,ebene,gebiet,einbuergerungen
+,Insgesamt,insgesamt,Österreich (Inland),15512
+,Insgesamt,insgesamt,Burgenland,339
+,Insgesamt,insgesamt,Kärnten,576
+,Insgesamt,insgesamt,Niederösterreich,2557
+,Insgesamt,insgesamt,Oberösterreich,2241
+,Insgesamt,insgesamt,Salzburg,613
+,Insgesamt,insgesamt,Steiermark,1854
+,Insgesamt,insgesamt,Tirol,1236
+,Insgesamt,insgesamt,Vorarlberg,1018
+,Insgesamt,insgesamt,Wien,5078
+,Insgesamt,insgesamt,Ausland,9583
+,Insgesamt,insgesamt,Österreich mit Ausland,25095
+,EU-Staaten,gruppe,Österreich (Inland),2017
+,EU-Staaten,gruppe,Burgenland,154
+,EU-Staaten,gruppe,Kärnten,136
+,EU-Staaten,gruppe,Niederösterreich,402
+,EU-Staaten,gruppe,Oberösterreich,186
+,EU-Staaten,gruppe,Salzburg,87
+,EU-Staaten,gruppe,Steiermark,233
+,EU-Staaten,gruppe,Tirol,181
+,EU-Staaten,gruppe,Vorarlberg,113
+,EU-Staaten,gruppe,Wien,525
+,EU-Staaten,gruppe,Ausland,93
+,EU-Staaten,gruppe,Österreich mit Ausland,2110
+,EU-Staaten vor 2004,gruppe,Österreich (Inland),557
+,EU-Staaten vor 2004,gruppe,Burgenland,14
+,EU-Staaten vor 2004,gruppe,Kärnten,62
+,EU-Staaten vor 2004,gruppe,Niederösterreich,73
+,EU-Staaten vor 2004,gruppe,Oberösterreich,47
+,EU-Staaten vor 2004,gruppe,Salzburg,35
+,EU-Staaten vor 2004,gruppe,Steiermark,57
+,EU-Staaten vor 2004,gruppe,Tirol,120
+,EU-Staaten vor 2004,gruppe,Vorarlberg,62
+,EU-Staaten vor 2004,gruppe,Wien,87
+,EU-Staaten vor 2004,gruppe,Ausland,55
+,EU-Staaten vor 2004,gruppe,Österreich mit Ausland,612
+,Belgien,staat,Österreich (Inland),2
+,Belgien,staat,Burgenland,0
+,Belgien,staat,Kärnten,0
+,Belgien,staat,Niederösterreich,2
+,Belgien,staat,Oberösterreich,0
+,Belgien,staat,Salzburg,0
+,Belgien,staat,Steiermark,0
+,Belgien,staat,Tirol,0
+,Belgien,staat,Vorarlberg,0
+,Belgien,staat,Wien,0
+,Belgien,staat,Ausland,3
+,Belgien,staat,Österreich mit Ausland,5
+,Dänemark,staat,Österreich (Inland),0
+,Dänemark,staat,Burgenland,0
+,Dänemark,staat,Kärnten,0
+,Dänemark,staat,Niederösterreich,0
+,Dänemark,staat,Oberösterreich,0
+,Dänemark,staat,Salzburg,0
+,Dänemark,staat,Steiermark,0
+,Dänemark,staat,Tirol,0
+,Dänemark,staat,Vorarlberg,0
+,Dänemark,staat,Wien,0
+,Dänemark,staat,Ausland,0
+,Dänemark,staat,Österreich mit Ausland,0
+,Deutschland,staat,Österreich (Inland),437
+,Deutschland,staat,Burgenland,13
+,Deutschland,staat,Kärnten,49
+,Deutschland,staat,Niederösterreich,58
+,Deutschland,staat,Oberösterreich,44
+,Deutschland,staat,Salzburg,32
+,Deutschland,staat,Steiermark,44
+,Deutschland,staat,Tirol,84
+,Deutschland,staat,Vorarlberg,54
+,Deutschland,staat,Wien,59
+,Deutschland,staat,Ausland,28
+,Deutschland,staat,Österreich mit Ausland,465
+,Finnland,staat,Österreich (Inland),2
+,Finnland,staat,Burgenland,0
+,Finnland,staat,Kärnten,0
+,Finnland,staat,Niederösterreich,0
+,Finnland,staat,Oberösterreich,0
+,Finnland,staat,Salzburg,1
+,Finnland,staat,Steiermark,1
+,Finnland,staat,Tirol,0
+,Finnland,staat,Vorarlberg,0
+,Finnland,staat,Wien,0
+,Finnland,staat,Ausland,0
+,Finnland,staat,Österreich mit Ausland,2
+,Frankreich,staat,Österreich (Inland),11
+,Frankreich,staat,Burgenland,0
+,Frankreich,staat,Kärnten,0
+,Frankreich,staat,Niederösterreich,1
+,Frankreich,staat,Oberösterreich,1
+,Frankreich,staat,Salzburg,0
+,Frankreich,staat,Steiermark,2
+,Frankreich,staat,Tirol,1
+,Frankreich,staat,Vorarlberg,2
+,Frankreich,staat,Wien,4
+,Frankreich,staat,Ausland,15
+,Frankreich,staat,Österreich mit Ausland,26
+,Griechenland,staat,Österreich (Inland),14
+,Griechenland,staat,Burgenland,0
+,Griechenland,staat,Kärnten,1
+,Griechenland,staat,Niederösterreich,3
+,Griechenland,staat,Oberösterreich,0
+,Griechenland,staat,Salzburg,1
+,Griechenland,staat,Steiermark,0
+,Griechenland,staat,Tirol,1
+,Griechenland,staat,Vorarlberg,3
+,Griechenland,staat,Wien,5
+,Griechenland,staat,Ausland,0
+,Griechenland,staat,Österreich mit Ausland,14
+,Irland,staat,Österreich (Inland),1
+,Irland,staat,Burgenland,0
+,Irland,staat,Kärnten,0
+,Irland,staat,Niederösterreich,1
+,Irland,staat,Oberösterreich,0
+,Irland,staat,Salzburg,0
+,Irland,staat,Steiermark,0
+,Irland,staat,Tirol,0
+,Irland,staat,Vorarlberg,0
+,Irland,staat,Wien,0
+,Irland,staat,Ausland,1
+,Irland,staat,Österreich mit Ausland,2
+,Italien,staat,Österreich (Inland),58
+,Italien,staat,Burgenland,1
+,Italien,staat,Kärnten,10
+,Italien,staat,Niederösterreich,3
+,Italien,staat,Oberösterreich,1
+,Italien,staat,Salzburg,0
+,Italien,staat,Steiermark,4
+,Italien,staat,Tirol,29
+,Italien,staat,Vorarlberg,1
+,Italien,staat,Wien,9
+,Italien,staat,Ausland,5
+,Italien,staat,Österreich mit Ausland,63
+,Luxemburg,staat,Österreich (Inland),0
+,Luxemburg,staat,Burgenland,0
+,Luxemburg,staat,Kärnten,0
+,Luxemburg,staat,Niederösterreich,0
+,Luxemburg,staat,Oberösterreich,0
+,Luxemburg,staat,Salzburg,0
+,Luxemburg,staat,Steiermark,0
+,Luxemburg,staat,Tirol,0
+,Luxemburg,staat,Vorarlberg,0
+,Luxemburg,staat,Wien,0
+,Luxemburg,staat,Ausland,0
+,Luxemburg,staat,Österreich mit Ausland,0
+,Niederlande,staat,Österreich (Inland),18
+,Niederlande,staat,Burgenland,0
+,Niederlande,staat,Kärnten,2
+,Niederlande,staat,Niederösterreich,3
+,Niederlande,staat,Oberösterreich,0
+,Niederlande,staat,Salzburg,1
+,Niederlande,staat,Steiermark,3
+,Niederlande,staat,Tirol,4
+,Niederlande,staat,Vorarlberg,2
+,Niederlande,staat,Wien,3
+,Niederlande,staat,Ausland,0
+,Niederlande,staat,Österreich mit Ausland,18
+,Portugal,staat,Österreich (Inland),4
+,Portugal,staat,Burgenland,0
+,Portugal,staat,Kärnten,0
+,Portugal,staat,Niederösterreich,0
+,Portugal,staat,Oberösterreich,1
+,Portugal,staat,Salzburg,0
+,Portugal,staat,Steiermark,2
+,Portugal,staat,Tirol,0
+,Portugal,staat,Vorarlberg,0
+,Portugal,staat,Wien,1
+,Portugal,staat,Ausland,0
+,Portugal,staat,Österreich mit Ausland,4
+,Schweden,staat,Österreich (Inland),5
+,Schweden,staat,Burgenland,0
+,Schweden,staat,Kärnten,0
+,Schweden,staat,Niederösterreich,2
+,Schweden,staat,Oberösterreich,0
+,Schweden,staat,Salzburg,0
+,Schweden,staat,Steiermark,1
+,Schweden,staat,Tirol,0
+,Schweden,staat,Vorarlberg,0
+,Schweden,staat,Wien,2
+,Schweden,staat,Ausland,2
+,Schweden,staat,Österreich mit Ausland,7
+,Spanien,staat,Österreich (Inland),5
+,Spanien,staat,Burgenland,0
+,Spanien,staat,Kärnten,0
+,Spanien,staat,Niederösterreich,0
+,Spanien,staat,Oberösterreich,0
+,Spanien,staat,Salzburg,0
+,Spanien,staat,Steiermark,0
+,Spanien,staat,Tirol,1
+,Spanien,staat,Vorarlberg,0
+,Spanien,staat,Wien,4
+,Spanien,staat,Ausland,1
+,Spanien,staat,Österreich mit Ausland,6
+,EU-Beitrittsstaaten ab 2004,gruppe,Österreich (Inland),1460
+,EU-Beitrittsstaaten ab 2004,gruppe,Burgenland,140
+,EU-Beitrittsstaaten ab 2004,gruppe,Kärnten,74
+,EU-Beitrittsstaaten ab 2004,gruppe,Niederösterreich,329
+,EU-Beitrittsstaaten ab 2004,gruppe,Oberösterreich,139
+,EU-Beitrittsstaaten ab 2004,gruppe,Salzburg,52
+,EU-Beitrittsstaaten ab 2004,gruppe,Steiermark,176
+,EU-Beitrittsstaaten ab 2004,gruppe,Tirol,61
+,EU-Beitrittsstaaten ab 2004,gruppe,Vorarlberg,51
+,EU-Beitrittsstaaten ab 2004,gruppe,Wien,438
+,EU-Beitrittsstaaten ab 2004,gruppe,Ausland,38
+,EU-Beitrittsstaaten ab 2004,gruppe,Österreich mit Ausland,1498
+,Bulgarien,staat,Österreich (Inland),127
+,Bulgarien,staat,Burgenland,5
+,Bulgarien,staat,Kärnten,0
+,Bulgarien,staat,Niederösterreich,22
+,Bulgarien,staat,Oberösterreich,16
+,Bulgarien,staat,Salzburg,1
+,Bulgarien,staat,Steiermark,14
+,Bulgarien,staat,Tirol,6
+,Bulgarien,staat,Vorarlberg,1
+,Bulgarien,staat,Wien,62
+,Bulgarien,staat,Ausland,0
+,Bulgarien,staat,Österreich mit Ausland,127
+,Estland,staat,Österreich (Inland),5
+,Estland,staat,Burgenland,0
+,Estland,staat,Kärnten,1
+,Estland,staat,Niederösterreich,0
+,Estland,staat,Oberösterreich,0
+,Estland,staat,Salzburg,1
+,Estland,staat,Steiermark,0
+,Estland,staat,Tirol,0
+,Estland,staat,Vorarlberg,0
+,Estland,staat,Wien,3
+,Estland,staat,Ausland,0
+,Estland,staat,Österreich mit Ausland,5
+,Kroatien,staat,Österreich (Inland),147
+,Kroatien,staat,Burgenland,4
+,Kroatien,staat,Kärnten,16
+,Kroatien,staat,Niederösterreich,11
+,Kroatien,staat,Oberösterreich,19
+,Kroatien,staat,Salzburg,6
+,Kroatien,staat,Steiermark,41
+,Kroatien,staat,Tirol,7
+,Kroatien,staat,Vorarlberg,5
+,Kroatien,staat,Wien,38
+,Kroatien,staat,Ausland,0
+,Kroatien,staat,Österreich mit Ausland,147
+,Lettland,staat,Österreich (Inland),12
+,Lettland,staat,Burgenland,0
+,Lettland,staat,Kärnten,2
+,Lettland,staat,Niederösterreich,1
+,Lettland,staat,Oberösterreich,0
+,Lettland,staat,Salzburg,1
+,Lettland,staat,Steiermark,3
+,Lettland,staat,Tirol,0
+,Lettland,staat,Vorarlberg,0
+,Lettland,staat,Wien,5
+,Lettland,staat,Ausland,0
+,Lettland,staat,Österreich mit Ausland,12
+,Litauen,staat,Österreich (Inland),9
+,Litauen,staat,Burgenland,0
+,Litauen,staat,Kärnten,0
+,Litauen,staat,Niederösterreich,1
+,Litauen,staat,Oberösterreich,2
+,Litauen,staat,Salzburg,1
+,Litauen,staat,Steiermark,1
+,Litauen,staat,Tirol,0
+,Litauen,staat,Vorarlberg,1
+,Litauen,staat,Wien,3
+,Litauen,staat,Ausland,2
+,Litauen,staat,Österreich mit Ausland,11
+,Malta,staat,Österreich (Inland),0
+,Malta,staat,Burgenland,0
+,Malta,staat,Kärnten,0
+,Malta,staat,Niederösterreich,0
+,Malta,staat,Oberösterreich,0
+,Malta,staat,Salzburg,0
+,Malta,staat,Steiermark,0
+,Malta,staat,Tirol,0
+,Malta,staat,Vorarlberg,0
+,Malta,staat,Wien,0
+,Malta,staat,Ausland,0
+,Malta,staat,Österreich mit Ausland,0
+,Polen,staat,Österreich (Inland),129
+,Polen,staat,Burgenland,0
+,Polen,staat,Kärnten,1
+,Polen,staat,Niederösterreich,36
+,Polen,staat,Oberösterreich,4
+,Polen,staat,Salzburg,6
+,Polen,staat,Steiermark,5
+,Polen,staat,Tirol,2
+,Polen,staat,Vorarlberg,4
+,Polen,staat,Wien,71
+,Polen,staat,Ausland,8
+,Polen,staat,Österreich mit Ausland,137
+,Rumänien,staat,Österreich (Inland),308
+,Rumänien,staat,Burgenland,15
+,Rumänien,staat,Kärnten,13
+,Rumänien,staat,Niederösterreich,68
+,Rumänien,staat,Oberösterreich,43
+,Rumänien,staat,Salzburg,4
+,Rumänien,staat,Steiermark,59
+,Rumänien,staat,Tirol,17
+,Rumänien,staat,Vorarlberg,14
+,Rumänien,staat,Wien,75
+,Rumänien,staat,Ausland,0
+,Rumänien,staat,Österreich mit Ausland,308
+,Slowakei,staat,Österreich (Inland),279
+,Slowakei,staat,Burgenland,56
+,Slowakei,staat,Kärnten,1
+,Slowakei,staat,Niederösterreich,86
+,Slowakei,staat,Oberösterreich,21
+,Slowakei,staat,Salzburg,16
+,Slowakei,staat,Steiermark,13
+,Slowakei,staat,Tirol,9
+,Slowakei,staat,Vorarlberg,5
+,Slowakei,staat,Wien,72
+,Slowakei,staat,Ausland,0
+,Slowakei,staat,Österreich mit Ausland,279
+,Slowenien,staat,Österreich (Inland),35
+,Slowenien,staat,Burgenland,0
+,Slowenien,staat,Kärnten,15
+,Slowenien,staat,Niederösterreich,1
+,Slowenien,staat,Oberösterreich,2
+,Slowenien,staat,Salzburg,4
+,Slowenien,staat,Steiermark,9
+,Slowenien,staat,Tirol,0
+,Slowenien,staat,Vorarlberg,3
+,Slowenien,staat,Wien,1
+,Slowenien,staat,Ausland,0
+,Slowenien,staat,Österreich mit Ausland,35
+,Tschechien,staat,Österreich (Inland),53
+,Tschechien,staat,Burgenland,2
+,Tschechien,staat,Kärnten,4
+,Tschechien,staat,Niederösterreich,17
+,Tschechien,staat,Oberösterreich,6
+,Tschechien,staat,Salzburg,2
+,Tschechien,staat,Steiermark,4
+,Tschechien,staat,Tirol,5
+,Tschechien,staat,Vorarlberg,5
+,Tschechien,staat,Wien,8
+,Tschechien,staat,Ausland,7
+,Tschechien,staat,Österreich mit Ausland,60
+,Ungarn,staat,Österreich (Inland),350
+,Ungarn,staat,Burgenland,58
+,Ungarn,staat,Kärnten,21
+,Ungarn,staat,Niederösterreich,80
+,Ungarn,staat,Oberösterreich,26
+,Ungarn,staat,Salzburg,10
+,Ungarn,staat,Steiermark,27
+,Ungarn,staat,Tirol,15
+,Ungarn,staat,Vorarlberg,13
+,Ungarn,staat,Wien,100
+,Ungarn,staat,Ausland,20
+,Ungarn,staat,Österreich mit Ausland,370
+,Zypern,staat,Österreich (Inland),6
+,Zypern,staat,Burgenland,0
+,Zypern,staat,Kärnten,0
+,Zypern,staat,Niederösterreich,6
+,Zypern,staat,Oberösterreich,0
+,Zypern,staat,Salzburg,0
+,Zypern,staat,Steiermark,0
+,Zypern,staat,Tirol,0
+,Zypern,staat,Vorarlberg,0
+,Zypern,staat,Wien,0
+,Zypern,staat,Ausland,1
+,Zypern,staat,Österreich mit Ausland,7
+,"EFTA-Staaten, assoz. Kleinstaaten, Vereinigtes Königreich",gruppe,Österreich (Inland),22
+,"EFTA-Staaten, assoz. Kleinstaaten, Vereinigtes Königreich",gruppe,Burgenland,0
+,"EFTA-Staaten, assoz. Kleinstaaten, Vereinigtes Königreich",gruppe,Kärnten,0
+,"EFTA-Staaten, assoz. Kleinstaaten, Vereinigtes Königreich",gruppe,Niederösterreich,4
+,"EFTA-Staaten, assoz. Kleinstaaten, Vereinigtes Königreich",gruppe,Oberösterreich,1
+,"EFTA-Staaten, assoz. Kleinstaaten, Vereinigtes Königreich",gruppe,Salzburg,2
+,"EFTA-Staaten, assoz. Kleinstaaten, Vereinigtes Königreich",gruppe,Steiermark,2
+,"EFTA-Staaten, assoz. Kleinstaaten, Vereinigtes Königreich",gruppe,Tirol,2
+,"EFTA-Staaten, assoz. Kleinstaaten, Vereinigtes Königreich",gruppe,Vorarlberg,1
+,"EFTA-Staaten, assoz. Kleinstaaten, Vereinigtes Königreich",gruppe,Wien,10
+,"EFTA-Staaten, assoz. Kleinstaaten, Vereinigtes Königreich",gruppe,Ausland,943
+,"EFTA-Staaten, assoz. Kleinstaaten, Vereinigtes Königreich",gruppe,Österreich mit Ausland,965
+,Andorra,staat,Österreich (Inland),0
+,Andorra,staat,Burgenland,0
+,Andorra,staat,Kärnten,0
+,Andorra,staat,Niederösterreich,0
+,Andorra,staat,Oberösterreich,0
+,Andorra,staat,Salzburg,0
+,Andorra,staat,Steiermark,0
+,Andorra,staat,Tirol,0
+,Andorra,staat,Vorarlberg,0
+,Andorra,staat,Wien,0
+,Andorra,staat,Ausland,0
+,Andorra,staat,Österreich mit Ausland,0
+,Island,staat,Österreich (Inland),0
+,Island,staat,Burgenland,0
+,Island,staat,Kärnten,0
+,Island,staat,Niederösterreich,0
+,Island,staat,Oberösterreich,0
+,Island,staat,Salzburg,0
+,Island,staat,Steiermark,0
+,Island,staat,Tirol,0
+,Island,staat,Vorarlberg,0
+,Island,staat,Wien,0
+,Island,staat,Ausland,0
+,Island,staat,Österreich mit Ausland,0
+,Liechtenstein,staat,Österreich (Inland),0
+,Liechtenstein,staat,Burgenland,0
+,Liechtenstein,staat,Kärnten,0
+,Liechtenstein,staat,Niederösterreich,0
+,Liechtenstein,staat,Oberösterreich,0
+,Liechtenstein,staat,Salzburg,0
+,Liechtenstein,staat,Steiermark,0
+,Liechtenstein,staat,Tirol,0
+,Liechtenstein,staat,Vorarlberg,0
+,Liechtenstein,staat,Wien,0
+,Liechtenstein,staat,Ausland,0
+,Liechtenstein,staat,Österreich mit Ausland,0
+,Monaco,staat,Österreich (Inland),0
+,Monaco,staat,Burgenland,0
+,Monaco,staat,Kärnten,0
+,Monaco,staat,Niederösterreich,0
+,Monaco,staat,Oberösterreich,0
+,Monaco,staat,Salzburg,0
+,Monaco,staat,Steiermark,0
+,Monaco,staat,Tirol,0
+,Monaco,staat,Vorarlberg,0
+,Monaco,staat,Wien,0
+,Monaco,staat,Ausland,0
+,Monaco,staat,Österreich mit Ausland,0
+,Norwegen,staat,Österreich (Inland),1
+,Norwegen,staat,Burgenland,0
+,Norwegen,staat,Kärnten,0
+,Norwegen,staat,Niederösterreich,0
+,Norwegen,staat,Oberösterreich,0
+,Norwegen,staat,Salzburg,0
+,Norwegen,staat,Steiermark,0
+,Norwegen,staat,Tirol,0
+,Norwegen,staat,Vorarlberg,0
+,Norwegen,staat,Wien,1
+,Norwegen,staat,Ausland,0
+,Norwegen,staat,Österreich mit Ausland,1
+,San Marino,staat,Österreich (Inland),0
+,San Marino,staat,Burgenland,0
+,San Marino,staat,Kärnten,0
+,San Marino,staat,Niederösterreich,0
+,San Marino,staat,Oberösterreich,0
+,San Marino,staat,Salzburg,0
+,San Marino,staat,Steiermark,0
+,San Marino,staat,Tirol,0
+,San Marino,staat,Vorarlberg,0
+,San Marino,staat,Wien,0
+,San Marino,staat,Ausland,0
+,San Marino,staat,Österreich mit Ausland,0
+,Schweiz,staat,Österreich (Inland),4
+,Schweiz,staat,Burgenland,0
+,Schweiz,staat,Kärnten,0
+,Schweiz,staat,Niederösterreich,1
+,Schweiz,staat,Oberösterreich,1
+,Schweiz,staat,Salzburg,0
+,Schweiz,staat,Steiermark,1
+,Schweiz,staat,Tirol,1
+,Schweiz,staat,Vorarlberg,0
+,Schweiz,staat,Wien,0
+,Schweiz,staat,Ausland,31
+,Schweiz,staat,Österreich mit Ausland,35
+,Vatikan,staat,Österreich (Inland),0
+,Vatikan,staat,Burgenland,0
+,Vatikan,staat,Kärnten,0
+,Vatikan,staat,Niederösterreich,0
+,Vatikan,staat,Oberösterreich,0
+,Vatikan,staat,Salzburg,0
+,Vatikan,staat,Steiermark,0
+,Vatikan,staat,Tirol,0
+,Vatikan,staat,Vorarlberg,0
+,Vatikan,staat,Wien,0
+,Vatikan,staat,Ausland,0
+,Vatikan,staat,Österreich mit Ausland,0
+,Vereinigtes Königreich,staat,Österreich (Inland),17
+,Vereinigtes Königreich,staat,Burgenland,0
+,Vereinigtes Königreich,staat,Kärnten,0
+,Vereinigtes Königreich,staat,Niederösterreich,3
+,Vereinigtes Königreich,staat,Oberösterreich,0
+,Vereinigtes Königreich,staat,Salzburg,2
+,Vereinigtes Königreich,staat,Steiermark,1
+,Vereinigtes Königreich,staat,Tirol,1
+,Vereinigtes Königreich,staat,Vorarlberg,1
+,Vereinigtes Königreich,staat,Wien,9
+,Vereinigtes Königreich,staat,Ausland,912
+,Vereinigtes Königreich,staat,Österreich mit Ausland,929
+,Europäische Drittstaaten (inkl. Türkei),gruppe,Österreich (Inland),5057
+,Europäische Drittstaaten (inkl. Türkei),gruppe,Burgenland,76
+,Europäische Drittstaaten (inkl. Türkei),gruppe,Kärnten,148
+,Europäische Drittstaaten (inkl. Türkei),gruppe,Niederösterreich,853
+,Europäische Drittstaaten (inkl. Türkei),gruppe,Oberösterreich,755
+,Europäische Drittstaaten (inkl. Türkei),gruppe,Salzburg,193
+,Europäische Drittstaaten (inkl. Türkei),gruppe,Steiermark,732
+,Europäische Drittstaaten (inkl. Türkei),gruppe,Tirol,405
+,Europäische Drittstaaten (inkl. Türkei),gruppe,Vorarlberg,365
+,Europäische Drittstaaten (inkl. Türkei),gruppe,Wien,1530
+,Europäische Drittstaaten (inkl. Türkei),gruppe,Ausland,31
+,Europäische Drittstaaten (inkl. Türkei),gruppe,Österreich mit Ausland,5088
+,Albanien,staat,Österreich (Inland),105
+,Albanien,staat,Burgenland,1
+,Albanien,staat,Kärnten,2
+,Albanien,staat,Niederösterreich,16
+,Albanien,staat,Oberösterreich,10
+,Albanien,staat,Salzburg,2
+,Albanien,staat,Steiermark,18
+,Albanien,staat,Tirol,9
+,Albanien,staat,Vorarlberg,3
+,Albanien,staat,Wien,44
+,Albanien,staat,Ausland,0
+,Albanien,staat,Österreich mit Ausland,105
+,Belarus,staat,Österreich (Inland),115
+,Belarus,staat,Burgenland,1
+,Belarus,staat,Kärnten,3
+,Belarus,staat,Niederösterreich,18
+,Belarus,staat,Oberösterreich,13
+,Belarus,staat,Salzburg,6
+,Belarus,staat,Steiermark,13
+,Belarus,staat,Tirol,3
+,Belarus,staat,Vorarlberg,2
+,Belarus,staat,Wien,56
+,Belarus,staat,Ausland,0
+,Belarus,staat,Österreich mit Ausland,115
+,Bosnien und Herzegowina,staat,Österreich (Inland),745
+,Bosnien und Herzegowina,staat,Burgenland,11
+,Bosnien und Herzegowina,staat,Kärnten,56
+,Bosnien und Herzegowina,staat,Niederösterreich,74
+,Bosnien und Herzegowina,staat,Oberösterreich,143
+,Bosnien und Herzegowina,staat,Salzburg,49
+,Bosnien und Herzegowina,staat,Steiermark,163
+,Bosnien und Herzegowina,staat,Tirol,61
+,Bosnien und Herzegowina,staat,Vorarlberg,39
+,Bosnien und Herzegowina,staat,Wien,149
+,Bosnien und Herzegowina,staat,Ausland,0
+,Bosnien und Herzegowina,staat,Österreich mit Ausland,745
+,Kosovo,staat,Österreich (Inland),414
+,Kosovo,staat,Burgenland,8
+,Kosovo,staat,Kärnten,14
+,Kosovo,staat,Niederösterreich,59
+,Kosovo,staat,Oberösterreich,88
+,Kosovo,staat,Salzburg,22
+,Kosovo,staat,Steiermark,97
+,Kosovo,staat,Tirol,13
+,Kosovo,staat,Vorarlberg,7
+,Kosovo,staat,Wien,106
+,Kosovo,staat,Ausland,0
+,Kosovo,staat,Österreich mit Ausland,414
+,Moldau - Republik,staat,Österreich (Inland),26
+,Moldau - Republik,staat,Burgenland,1
+,Moldau - Republik,staat,Kärnten,0
+,Moldau - Republik,staat,Niederösterreich,3
+,Moldau - Republik,staat,Oberösterreich,1
+,Moldau - Republik,staat,Salzburg,0
+,Moldau - Republik,staat,Steiermark,12
+,Moldau - Republik,staat,Tirol,0
+,Moldau - Republik,staat,Vorarlberg,0
+,Moldau - Republik,staat,Wien,9
+,Moldau - Republik,staat,Ausland,0
+,Moldau - Republik,staat,Österreich mit Ausland,26
+,Montenegro,staat,Österreich (Inland),11
+,Montenegro,staat,Burgenland,0
+,Montenegro,staat,Kärnten,0
+,Montenegro,staat,Niederösterreich,2
+,Montenegro,staat,Oberösterreich,1
+,Montenegro,staat,Salzburg,0
+,Montenegro,staat,Steiermark,1
+,Montenegro,staat,Tirol,0
+,Montenegro,staat,Vorarlberg,0
+,Montenegro,staat,Wien,7
+,Montenegro,staat,Ausland,0
+,Montenegro,staat,Österreich mit Ausland,11
+,Nordmazedonien,staat,Österreich (Inland),272
+,Nordmazedonien,staat,Burgenland,1
+,Nordmazedonien,staat,Kärnten,4
+,Nordmazedonien,staat,Niederösterreich,99
+,Nordmazedonien,staat,Oberösterreich,58
+,Nordmazedonien,staat,Salzburg,6
+,Nordmazedonien,staat,Steiermark,19
+,Nordmazedonien,staat,Tirol,2
+,Nordmazedonien,staat,Vorarlberg,4
+,Nordmazedonien,staat,Wien,79
+,Nordmazedonien,staat,Ausland,0
+,Nordmazedonien,staat,Österreich mit Ausland,272
+,Russische Föderation,staat,Österreich (Inland),603
+,Russische Föderation,staat,Burgenland,12
+,Russische Föderation,staat,Kärnten,8
+,Russische Föderation,staat,Niederösterreich,112
+,Russische Föderation,staat,Oberösterreich,113
+,Russische Föderation,staat,Salzburg,12
+,Russische Föderation,staat,Steiermark,118
+,Russische Föderation,staat,Tirol,31
+,Russische Föderation,staat,Vorarlberg,56
+,Russische Föderation,staat,Wien,141
+,Russische Föderation,staat,Ausland,21
+,Russische Föderation,staat,Österreich mit Ausland,624
+,Serbien,staat,Österreich (Inland),622
+,Serbien,staat,Burgenland,12
+,Serbien,staat,Kärnten,8
+,Serbien,staat,Niederösterreich,91
+,Serbien,staat,Oberösterreich,67
+,Serbien,staat,Salzburg,18
+,Serbien,staat,Steiermark,39
+,Serbien,staat,Tirol,35
+,Serbien,staat,Vorarlberg,27
+,Serbien,staat,Wien,325
+,Serbien,staat,Ausland,3
+,Serbien,staat,Österreich mit Ausland,625
+,Türkei,staat,Österreich (Inland),1632
+,Türkei,staat,Burgenland,16
+,Türkei,staat,Kärnten,12
+,Türkei,staat,Niederösterreich,306
+,Türkei,staat,Oberösterreich,219
+,Türkei,staat,Salzburg,53
+,Türkei,staat,Steiermark,203
+,Türkei,staat,Tirol,223
+,Türkei,staat,Vorarlberg,211
+,Türkei,staat,Wien,389
+,Türkei,staat,Ausland,4
+,Türkei,staat,Österreich mit Ausland,1636
+,Ukraine,staat,Österreich (Inland),512
+,Ukraine,staat,Burgenland,13
+,Ukraine,staat,Kärnten,41
+,Ukraine,staat,Niederösterreich,73
+,Ukraine,staat,Oberösterreich,42
+,Ukraine,staat,Salzburg,25
+,Ukraine,staat,Steiermark,49
+,Ukraine,staat,Tirol,28
+,Ukraine,staat,Vorarlberg,16
+,Ukraine,staat,Wien,225
+,Ukraine,staat,Ausland,3
+,Ukraine,staat,Österreich mit Ausland,515
+,Afrika,gruppe,Österreich (Inland),1068
+,Afrika,gruppe,Burgenland,8
+,Afrika,gruppe,Kärnten,33
+,Afrika,gruppe,Niederösterreich,89
+,Afrika,gruppe,Oberösterreich,192
+,Afrika,gruppe,Salzburg,36
+,Afrika,gruppe,Steiermark,158
+,Afrika,gruppe,Tirol,92
+,Afrika,gruppe,Vorarlberg,45
+,Afrika,gruppe,Wien,415
+,Afrika,gruppe,Ausland,17
+,Afrika,gruppe,Österreich mit Ausland,1085
+,Ägypten,staat,Österreich (Inland),235
+,Ägypten,staat,Burgenland,4
+,Ägypten,staat,Kärnten,9
+,Ägypten,staat,Niederösterreich,25
+,Ägypten,staat,Oberösterreich,42
+,Ägypten,staat,Salzburg,4
+,Ägypten,staat,Steiermark,58
+,Ägypten,staat,Tirol,7
+,Ägypten,staat,Vorarlberg,1
+,Ägypten,staat,Wien,85
+,Ägypten,staat,Ausland,2
+,Ägypten,staat,Österreich mit Ausland,237
+,Algerien,staat,Österreich (Inland),37
+,Algerien,staat,Burgenland,0
+,Algerien,staat,Kärnten,2
+,Algerien,staat,Niederösterreich,4
+,Algerien,staat,Oberösterreich,7
+,Algerien,staat,Salzburg,0
+,Algerien,staat,Steiermark,6
+,Algerien,staat,Tirol,2
+,Algerien,staat,Vorarlberg,3
+,Algerien,staat,Wien,13
+,Algerien,staat,Ausland,0
+,Algerien,staat,Österreich mit Ausland,37
+,Angola,staat,Österreich (Inland),1
+,Angola,staat,Burgenland,0
+,Angola,staat,Kärnten,0
+,Angola,staat,Niederösterreich,0
+,Angola,staat,Oberösterreich,0
+,Angola,staat,Salzburg,0
+,Angola,staat,Steiermark,0
+,Angola,staat,Tirol,0
+,Angola,staat,Vorarlberg,0
+,Angola,staat,Wien,1
+,Angola,staat,Ausland,1
+,Angola,staat,Österreich mit Ausland,2
+,Äquatorialguinea,staat,Österreich (Inland),0
+,Äquatorialguinea,staat,Burgenland,0
+,Äquatorialguinea,staat,Kärnten,0
+,Äquatorialguinea,staat,Niederösterreich,0
+,Äquatorialguinea,staat,Oberösterreich,0
+,Äquatorialguinea,staat,Salzburg,0
+,Äquatorialguinea,staat,Steiermark,0
+,Äquatorialguinea,staat,Tirol,0
+,Äquatorialguinea,staat,Vorarlberg,0
+,Äquatorialguinea,staat,Wien,0
+,Äquatorialguinea,staat,Ausland,0
+,Äquatorialguinea,staat,Österreich mit Ausland,0
+,Äthiopien,staat,Österreich (Inland),21
+,Äthiopien,staat,Burgenland,0
+,Äthiopien,staat,Kärnten,0
+,Äthiopien,staat,Niederösterreich,0
+,Äthiopien,staat,Oberösterreich,5
+,Äthiopien,staat,Salzburg,1
+,Äthiopien,staat,Steiermark,0
+,Äthiopien,staat,Tirol,9
+,Äthiopien,staat,Vorarlberg,0
+,Äthiopien,staat,Wien,6
+,Äthiopien,staat,Ausland,0
+,Äthiopien,staat,Österreich mit Ausland,21
+,Benin,staat,Österreich (Inland),0
+,Benin,staat,Burgenland,0
+,Benin,staat,Kärnten,0
+,Benin,staat,Niederösterreich,0
+,Benin,staat,Oberösterreich,0
+,Benin,staat,Salzburg,0
+,Benin,staat,Steiermark,0
+,Benin,staat,Tirol,0
+,Benin,staat,Vorarlberg,0
+,Benin,staat,Wien,0
+,Benin,staat,Ausland,0
+,Benin,staat,Österreich mit Ausland,0
+,Botsuana,staat,Österreich (Inland),0
+,Botsuana,staat,Burgenland,0
+,Botsuana,staat,Kärnten,0
+,Botsuana,staat,Niederösterreich,0
+,Botsuana,staat,Oberösterreich,0
+,Botsuana,staat,Salzburg,0
+,Botsuana,staat,Steiermark,0
+,Botsuana,staat,Tirol,0
+,Botsuana,staat,Vorarlberg,0
+,Botsuana,staat,Wien,0
+,Botsuana,staat,Ausland,0
+,Botsuana,staat,Österreich mit Ausland,0
+,Burkina Faso,staat,Österreich (Inland),4
+,Burkina Faso,staat,Burgenland,0
+,Burkina Faso,staat,Kärnten,0
+,Burkina Faso,staat,Niederösterreich,0
+,Burkina Faso,staat,Oberösterreich,0
+,Burkina Faso,staat,Salzburg,0
+,Burkina Faso,staat,Steiermark,0
+,Burkina Faso,staat,Tirol,3
+,Burkina Faso,staat,Vorarlberg,0
+,Burkina Faso,staat,Wien,1
+,Burkina Faso,staat,Ausland,0
+,Burkina Faso,staat,Österreich mit Ausland,4
+,Burundi,staat,Österreich (Inland),0
+,Burundi,staat,Burgenland,0
+,Burundi,staat,Kärnten,0
+,Burundi,staat,Niederösterreich,0
+,Burundi,staat,Oberösterreich,0
+,Burundi,staat,Salzburg,0
+,Burundi,staat,Steiermark,0
+,Burundi,staat,Tirol,0
+,Burundi,staat,Vorarlberg,0
+,Burundi,staat,Wien,0
+,Burundi,staat,Ausland,1
+,Burundi,staat,Österreich mit Ausland,1
+,Cabo Verde,staat,Österreich (Inland),0
+,Cabo Verde,staat,Burgenland,0
+,Cabo Verde,staat,Kärnten,0
+,Cabo Verde,staat,Niederösterreich,0
+,Cabo Verde,staat,Oberösterreich,0
+,Cabo Verde,staat,Salzburg,0
+,Cabo Verde,staat,Steiermark,0
+,Cabo Verde,staat,Tirol,0
+,Cabo Verde,staat,Vorarlberg,0
+,Cabo Verde,staat,Wien,0
+,Cabo Verde,staat,Ausland,0
+,Cabo Verde,staat,Österreich mit Ausland,0
+,Côte d Ivoire,staat,Österreich (Inland),3
+,Côte d Ivoire,staat,Burgenland,0
+,Côte d Ivoire,staat,Kärnten,1
+,Côte d Ivoire,staat,Niederösterreich,0
+,Côte d Ivoire,staat,Oberösterreich,0
+,Côte d Ivoire,staat,Salzburg,0
+,Côte d Ivoire,staat,Steiermark,0
+,Côte d Ivoire,staat,Tirol,0
+,Côte d Ivoire,staat,Vorarlberg,0
+,Côte d Ivoire,staat,Wien,2
+,Côte d Ivoire,staat,Ausland,0
+,Côte d Ivoire,staat,Österreich mit Ausland,3
+,Dschibuti,staat,Österreich (Inland),0
+,Dschibuti,staat,Burgenland,0
+,Dschibuti,staat,Kärnten,0
+,Dschibuti,staat,Niederösterreich,0
+,Dschibuti,staat,Oberösterreich,0
+,Dschibuti,staat,Salzburg,0
+,Dschibuti,staat,Steiermark,0
+,Dschibuti,staat,Tirol,0
+,Dschibuti,staat,Vorarlberg,0
+,Dschibuti,staat,Wien,0
+,Dschibuti,staat,Ausland,0
+,Dschibuti,staat,Österreich mit Ausland,0
+,Eritrea,staat,Österreich (Inland),11
+,Eritrea,staat,Burgenland,1
+,Eritrea,staat,Kärnten,0
+,Eritrea,staat,Niederösterreich,0
+,Eritrea,staat,Oberösterreich,4
+,Eritrea,staat,Salzburg,0
+,Eritrea,staat,Steiermark,1
+,Eritrea,staat,Tirol,0
+,Eritrea,staat,Vorarlberg,0
+,Eritrea,staat,Wien,5
+,Eritrea,staat,Ausland,0
+,Eritrea,staat,Österreich mit Ausland,11
+,Gabun,staat,Österreich (Inland),0
+,Gabun,staat,Burgenland,0
+,Gabun,staat,Kärnten,0
+,Gabun,staat,Niederösterreich,0
+,Gabun,staat,Oberösterreich,0
+,Gabun,staat,Salzburg,0
+,Gabun,staat,Steiermark,0
+,Gabun,staat,Tirol,0
+,Gabun,staat,Vorarlberg,0
+,Gabun,staat,Wien,0
+,Gabun,staat,Ausland,0
+,Gabun,staat,Österreich mit Ausland,0
+,Gambia,staat,Österreich (Inland),8
+,Gambia,staat,Burgenland,0
+,Gambia,staat,Kärnten,0
+,Gambia,staat,Niederösterreich,0
+,Gambia,staat,Oberösterreich,5
+,Gambia,staat,Salzburg,0
+,Gambia,staat,Steiermark,0
+,Gambia,staat,Tirol,2
+,Gambia,staat,Vorarlberg,1
+,Gambia,staat,Wien,0
+,Gambia,staat,Ausland,0
+,Gambia,staat,Österreich mit Ausland,8
+,Ghana,staat,Österreich (Inland),33
+,Ghana,staat,Burgenland,0
+,Ghana,staat,Kärnten,0
+,Ghana,staat,Niederösterreich,1
+,Ghana,staat,Oberösterreich,11
+,Ghana,staat,Salzburg,6
+,Ghana,staat,Steiermark,7
+,Ghana,staat,Tirol,1
+,Ghana,staat,Vorarlberg,0
+,Ghana,staat,Wien,7
+,Ghana,staat,Ausland,0
+,Ghana,staat,Österreich mit Ausland,33
+,Guinea,staat,Österreich (Inland),12
+,Guinea,staat,Burgenland,0
+,Guinea,staat,Kärnten,0
+,Guinea,staat,Niederösterreich,0
+,Guinea,staat,Oberösterreich,0
+,Guinea,staat,Salzburg,1
+,Guinea,staat,Steiermark,0
+,Guinea,staat,Tirol,2
+,Guinea,staat,Vorarlberg,0
+,Guinea,staat,Wien,9
+,Guinea,staat,Ausland,0
+,Guinea,staat,Österreich mit Ausland,12
+,Guinea-Bissau,staat,Österreich (Inland),0
+,Guinea-Bissau,staat,Burgenland,0
+,Guinea-Bissau,staat,Kärnten,0
+,Guinea-Bissau,staat,Niederösterreich,0
+,Guinea-Bissau,staat,Oberösterreich,0
+,Guinea-Bissau,staat,Salzburg,0
+,Guinea-Bissau,staat,Steiermark,0
+,Guinea-Bissau,staat,Tirol,0
+,Guinea-Bissau,staat,Vorarlberg,0
+,Guinea-Bissau,staat,Wien,0
+,Guinea-Bissau,staat,Ausland,0
+,Guinea-Bissau,staat,Österreich mit Ausland,0
+,Kamerun,staat,Österreich (Inland),35
+,Kamerun,staat,Burgenland,1
+,Kamerun,staat,Kärnten,0
+,Kamerun,staat,Niederösterreich,1
+,Kamerun,staat,Oberösterreich,19
+,Kamerun,staat,Salzburg,0
+,Kamerun,staat,Steiermark,1
+,Kamerun,staat,Tirol,8
+,Kamerun,staat,Vorarlberg,2
+,Kamerun,staat,Wien,3
+,Kamerun,staat,Ausland,0
+,Kamerun,staat,Österreich mit Ausland,35
+,Kenia,staat,Österreich (Inland),36
+,Kenia,staat,Burgenland,0
+,Kenia,staat,Kärnten,4
+,Kenia,staat,Niederösterreich,5
+,Kenia,staat,Oberösterreich,4
+,Kenia,staat,Salzburg,3
+,Kenia,staat,Steiermark,3
+,Kenia,staat,Tirol,7
+,Kenia,staat,Vorarlberg,1
+,Kenia,staat,Wien,9
+,Kenia,staat,Ausland,2
+,Kenia,staat,Österreich mit Ausland,38
+,Komoren,staat,Österreich (Inland),0
+,Komoren,staat,Burgenland,0
+,Komoren,staat,Kärnten,0
+,Komoren,staat,Niederösterreich,0
+,Komoren,staat,Oberösterreich,0
+,Komoren,staat,Salzburg,0
+,Komoren,staat,Steiermark,0
+,Komoren,staat,Tirol,0
+,Komoren,staat,Vorarlberg,0
+,Komoren,staat,Wien,0
+,Komoren,staat,Ausland,0
+,Komoren,staat,Österreich mit Ausland,0
+,Kongo,staat,Österreich (Inland),8
+,Kongo,staat,Burgenland,0
+,Kongo,staat,Kärnten,1
+,Kongo,staat,Niederösterreich,3
+,Kongo,staat,Oberösterreich,0
+,Kongo,staat,Salzburg,0
+,Kongo,staat,Steiermark,2
+,Kongo,staat,Tirol,1
+,Kongo,staat,Vorarlberg,0
+,Kongo,staat,Wien,1
+,Kongo,staat,Ausland,0
+,Kongo,staat,Österreich mit Ausland,8
+,Kongo - Demokratische Republik,staat,Österreich (Inland),11
+,Kongo - Demokratische Republik,staat,Burgenland,0
+,Kongo - Demokratische Republik,staat,Kärnten,0
+,Kongo - Demokratische Republik,staat,Niederösterreich,0
+,Kongo - Demokratische Republik,staat,Oberösterreich,0
+,Kongo - Demokratische Republik,staat,Salzburg,0
+,Kongo - Demokratische Republik,staat,Steiermark,2
+,Kongo - Demokratische Republik,staat,Tirol,0
+,Kongo - Demokratische Republik,staat,Vorarlberg,0
+,Kongo - Demokratische Republik,staat,Wien,9
+,Kongo - Demokratische Republik,staat,Ausland,0
+,Kongo - Demokratische Republik,staat,Österreich mit Ausland,11
+,Lesotho,staat,Österreich (Inland),0
+,Lesotho,staat,Burgenland,0
+,Lesotho,staat,Kärnten,0
+,Lesotho,staat,Niederösterreich,0
+,Lesotho,staat,Oberösterreich,0
+,Lesotho,staat,Salzburg,0
+,Lesotho,staat,Steiermark,0
+,Lesotho,staat,Tirol,0
+,Lesotho,staat,Vorarlberg,0
+,Lesotho,staat,Wien,0
+,Lesotho,staat,Ausland,0
+,Lesotho,staat,Österreich mit Ausland,0
+,Liberia,staat,Österreich (Inland),0
+,Liberia,staat,Burgenland,0
+,Liberia,staat,Kärnten,0
+,Liberia,staat,Niederösterreich,0
+,Liberia,staat,Oberösterreich,0
+,Liberia,staat,Salzburg,0
+,Liberia,staat,Steiermark,0
+,Liberia,staat,Tirol,0
+,Liberia,staat,Vorarlberg,0
+,Liberia,staat,Wien,0
+,Liberia,staat,Ausland,0
+,Liberia,staat,Österreich mit Ausland,0
+,Libyen,staat,Österreich (Inland),17
+,Libyen,staat,Burgenland,0
+,Libyen,staat,Kärnten,0
+,Libyen,staat,Niederösterreich,1
+,Libyen,staat,Oberösterreich,6
+,Libyen,staat,Salzburg,0
+,Libyen,staat,Steiermark,1
+,Libyen,staat,Tirol,0
+,Libyen,staat,Vorarlberg,0
+,Libyen,staat,Wien,9
+,Libyen,staat,Ausland,0
+,Libyen,staat,Österreich mit Ausland,17
+,Madagaskar,staat,Österreich (Inland),4
+,Madagaskar,staat,Burgenland,0
+,Madagaskar,staat,Kärnten,2
+,Madagaskar,staat,Niederösterreich,0
+,Madagaskar,staat,Oberösterreich,0
+,Madagaskar,staat,Salzburg,0
+,Madagaskar,staat,Steiermark,0
+,Madagaskar,staat,Tirol,0
+,Madagaskar,staat,Vorarlberg,1
+,Madagaskar,staat,Wien,1
+,Madagaskar,staat,Ausland,0
+,Madagaskar,staat,Österreich mit Ausland,4
+,Malawi,staat,Österreich (Inland),3
+,Malawi,staat,Burgenland,0
+,Malawi,staat,Kärnten,0
+,Malawi,staat,Niederösterreich,0
+,Malawi,staat,Oberösterreich,2
+,Malawi,staat,Salzburg,0
+,Malawi,staat,Steiermark,1
+,Malawi,staat,Tirol,0
+,Malawi,staat,Vorarlberg,0
+,Malawi,staat,Wien,0
+,Malawi,staat,Ausland,0
+,Malawi,staat,Österreich mit Ausland,3
+,Mali,staat,Österreich (Inland),2
+,Mali,staat,Burgenland,0
+,Mali,staat,Kärnten,0
+,Mali,staat,Niederösterreich,1
+,Mali,staat,Oberösterreich,0
+,Mali,staat,Salzburg,0
+,Mali,staat,Steiermark,0
+,Mali,staat,Tirol,1
+,Mali,staat,Vorarlberg,0
+,Mali,staat,Wien,0
+,Mali,staat,Ausland,0
+,Mali,staat,Österreich mit Ausland,2
+,Marokko,staat,Österreich (Inland),62
+,Marokko,staat,Burgenland,0
+,Marokko,staat,Kärnten,6
+,Marokko,staat,Niederösterreich,8
+,Marokko,staat,Oberösterreich,12
+,Marokko,staat,Salzburg,1
+,Marokko,staat,Steiermark,2
+,Marokko,staat,Tirol,8
+,Marokko,staat,Vorarlberg,0
+,Marokko,staat,Wien,25
+,Marokko,staat,Ausland,0
+,Marokko,staat,Österreich mit Ausland,62
+,Mauretanien,staat,Österreich (Inland),0
+,Mauretanien,staat,Burgenland,0
+,Mauretanien,staat,Kärnten,0
+,Mauretanien,staat,Niederösterreich,0
+,Mauretanien,staat,Oberösterreich,0
+,Mauretanien,staat,Salzburg,0
+,Mauretanien,staat,Steiermark,0
+,Mauretanien,staat,Tirol,0
+,Mauretanien,staat,Vorarlberg,0
+,Mauretanien,staat,Wien,0
+,Mauretanien,staat,Ausland,0
+,Mauretanien,staat,Österreich mit Ausland,0
+,Mauritius,staat,Österreich (Inland),0
+,Mauritius,staat,Burgenland,0
+,Mauritius,staat,Kärnten,0
+,Mauritius,staat,Niederösterreich,0
+,Mauritius,staat,Oberösterreich,0
+,Mauritius,staat,Salzburg,0
+,Mauritius,staat,Steiermark,0
+,Mauritius,staat,Tirol,0
+,Mauritius,staat,Vorarlberg,0
+,Mauritius,staat,Wien,0
+,Mauritius,staat,Ausland,0
+,Mauritius,staat,Österreich mit Ausland,0
+,Mosambik,staat,Österreich (Inland),2
+,Mosambik,staat,Burgenland,0
+,Mosambik,staat,Kärnten,0
+,Mosambik,staat,Niederösterreich,1
+,Mosambik,staat,Oberösterreich,1
+,Mosambik,staat,Salzburg,0
+,Mosambik,staat,Steiermark,0
+,Mosambik,staat,Tirol,0
+,Mosambik,staat,Vorarlberg,0
+,Mosambik,staat,Wien,0
+,Mosambik,staat,Ausland,0
+,Mosambik,staat,Österreich mit Ausland,2
+,Namibia,staat,Österreich (Inland),1
+,Namibia,staat,Burgenland,0
+,Namibia,staat,Kärnten,0
+,Namibia,staat,Niederösterreich,0
+,Namibia,staat,Oberösterreich,1
+,Namibia,staat,Salzburg,0
+,Namibia,staat,Steiermark,0
+,Namibia,staat,Tirol,0
+,Namibia,staat,Vorarlberg,0
+,Namibia,staat,Wien,0
+,Namibia,staat,Ausland,0
+,Namibia,staat,Österreich mit Ausland,1
+,Niger,staat,Österreich (Inland),0
+,Niger,staat,Burgenland,0
+,Niger,staat,Kärnten,0
+,Niger,staat,Niederösterreich,0
+,Niger,staat,Oberösterreich,0
+,Niger,staat,Salzburg,0
+,Niger,staat,Steiermark,0
+,Niger,staat,Tirol,0
+,Niger,staat,Vorarlberg,0
+,Niger,staat,Wien,0
+,Niger,staat,Ausland,0
+,Niger,staat,Österreich mit Ausland,0
+,Nigeria,staat,Österreich (Inland),213
+,Nigeria,staat,Burgenland,0
+,Nigeria,staat,Kärnten,1
+,Nigeria,staat,Niederösterreich,23
+,Nigeria,staat,Oberösterreich,20
+,Nigeria,staat,Salzburg,6
+,Nigeria,staat,Steiermark,59
+,Nigeria,staat,Tirol,17
+,Nigeria,staat,Vorarlberg,6
+,Nigeria,staat,Wien,81
+,Nigeria,staat,Ausland,0
+,Nigeria,staat,Österreich mit Ausland,213
+,Ruanda,staat,Österreich (Inland),3
+,Ruanda,staat,Burgenland,0
+,Ruanda,staat,Kärnten,0
+,Ruanda,staat,Niederösterreich,1
+,Ruanda,staat,Oberösterreich,0
+,Ruanda,staat,Salzburg,0
+,Ruanda,staat,Steiermark,0
+,Ruanda,staat,Tirol,0
+,Ruanda,staat,Vorarlberg,0
+,Ruanda,staat,Wien,2
+,Ruanda,staat,Ausland,0
+,Ruanda,staat,Österreich mit Ausland,3
+,Sambia,staat,Österreich (Inland),0
+,Sambia,staat,Burgenland,0
+,Sambia,staat,Kärnten,0
+,Sambia,staat,Niederösterreich,0
+,Sambia,staat,Oberösterreich,0
+,Sambia,staat,Salzburg,0
+,Sambia,staat,Steiermark,0
+,Sambia,staat,Tirol,0
+,Sambia,staat,Vorarlberg,0
+,Sambia,staat,Wien,0
+,Sambia,staat,Ausland,0
+,Sambia,staat,Österreich mit Ausland,0
+,São Tomé und Príncipe,staat,Österreich (Inland),0
+,São Tomé und Príncipe,staat,Burgenland,0
+,São Tomé und Príncipe,staat,Kärnten,0
+,São Tomé und Príncipe,staat,Niederösterreich,0
+,São Tomé und Príncipe,staat,Oberösterreich,0
+,São Tomé und Príncipe,staat,Salzburg,0
+,São Tomé und Príncipe,staat,Steiermark,0
+,São Tomé und Príncipe,staat,Tirol,0
+,São Tomé und Príncipe,staat,Vorarlberg,0
+,São Tomé und Príncipe,staat,Wien,0
+,São Tomé und Príncipe,staat,Ausland,0
+,São Tomé und Príncipe,staat,Österreich mit Ausland,0
+,Senegal,staat,Österreich (Inland),2
+,Senegal,staat,Burgenland,0
+,Senegal,staat,Kärnten,1
+,Senegal,staat,Niederösterreich,0
+,Senegal,staat,Oberösterreich,1
+,Senegal,staat,Salzburg,0
+,Senegal,staat,Steiermark,0
+,Senegal,staat,Tirol,0
+,Senegal,staat,Vorarlberg,0
+,Senegal,staat,Wien,0
+,Senegal,staat,Ausland,0
+,Senegal,staat,Österreich mit Ausland,2
+,Seychellen,staat,Österreich (Inland),0
+,Seychellen,staat,Burgenland,0
+,Seychellen,staat,Kärnten,0
+,Seychellen,staat,Niederösterreich,0
+,Seychellen,staat,Oberösterreich,0
+,Seychellen,staat,Salzburg,0
+,Seychellen,staat,Steiermark,0
+,Seychellen,staat,Tirol,0
+,Seychellen,staat,Vorarlberg,0
+,Seychellen,staat,Wien,0
+,Seychellen,staat,Ausland,0
+,Seychellen,staat,Österreich mit Ausland,0
+,Sierra Leone,staat,Österreich (Inland),1
+,Sierra Leone,staat,Burgenland,0
+,Sierra Leone,staat,Kärnten,0
+,Sierra Leone,staat,Niederösterreich,0
+,Sierra Leone,staat,Oberösterreich,0
+,Sierra Leone,staat,Salzburg,0
+,Sierra Leone,staat,Steiermark,0
+,Sierra Leone,staat,Tirol,0
+,Sierra Leone,staat,Vorarlberg,0
+,Sierra Leone,staat,Wien,1
+,Sierra Leone,staat,Ausland,0
+,Sierra Leone,staat,Österreich mit Ausland,1
+,Simbabwe,staat,Österreich (Inland),1
+,Simbabwe,staat,Burgenland,0
+,Simbabwe,staat,Kärnten,0
+,Simbabwe,staat,Niederösterreich,0
+,Simbabwe,staat,Oberösterreich,0
+,Simbabwe,staat,Salzburg,0
+,Simbabwe,staat,Steiermark,0
+,Simbabwe,staat,Tirol,0
+,Simbabwe,staat,Vorarlberg,0
+,Simbabwe,staat,Wien,1
+,Simbabwe,staat,Ausland,0
+,Simbabwe,staat,Österreich mit Ausland,1
+,Somalia,staat,Österreich (Inland),182
+,Somalia,staat,Burgenland,1
+,Somalia,staat,Kärnten,4
+,Somalia,staat,Niederösterreich,2
+,Somalia,staat,Oberösterreich,31
+,Somalia,staat,Salzburg,14
+,Somalia,staat,Steiermark,8
+,Somalia,staat,Tirol,22
+,Somalia,staat,Vorarlberg,27
+,Somalia,staat,Wien,73
+,Somalia,staat,Ausland,0
+,Somalia,staat,Österreich mit Ausland,182
+,Südafrika,staat,Österreich (Inland),15
+,Südafrika,staat,Burgenland,0
+,Südafrika,staat,Kärnten,1
+,Südafrika,staat,Niederösterreich,3
+,Südafrika,staat,Oberösterreich,5
+,Südafrika,staat,Salzburg,0
+,Südafrika,staat,Steiermark,0
+,Südafrika,staat,Tirol,1
+,Südafrika,staat,Vorarlberg,1
+,Südafrika,staat,Wien,4
+,Südafrika,staat,Ausland,11
+,Südafrika,staat,Österreich mit Ausland,26
+,Sudan,staat,Österreich (Inland),18
+,Sudan,staat,Burgenland,0
+,Sudan,staat,Kärnten,0
+,Sudan,staat,Niederösterreich,1
+,Sudan,staat,Oberösterreich,1
+,Sudan,staat,Salzburg,0
+,Sudan,staat,Steiermark,2
+,Sudan,staat,Tirol,0
+,Sudan,staat,Vorarlberg,1
+,Sudan,staat,Wien,13
+,Sudan,staat,Ausland,0
+,Sudan,staat,Österreich mit Ausland,18
+,Südsudan,staat,Österreich (Inland),0
+,Südsudan,staat,Burgenland,0
+,Südsudan,staat,Kärnten,0
+,Südsudan,staat,Niederösterreich,0
+,Südsudan,staat,Oberösterreich,0
+,Südsudan,staat,Salzburg,0
+,Südsudan,staat,Steiermark,0
+,Südsudan,staat,Tirol,0
+,Südsudan,staat,Vorarlberg,0
+,Südsudan,staat,Wien,0
+,Südsudan,staat,Ausland,0
+,Südsudan,staat,Österreich mit Ausland,0
+,Swasiland,staat,Österreich (Inland),0
+,Swasiland,staat,Burgenland,0
+,Swasiland,staat,Kärnten,0
+,Swasiland,staat,Niederösterreich,0
+,Swasiland,staat,Oberösterreich,0
+,Swasiland,staat,Salzburg,0
+,Swasiland,staat,Steiermark,0
+,Swasiland,staat,Tirol,0
+,Swasiland,staat,Vorarlberg,0
+,Swasiland,staat,Wien,0
+,Swasiland,staat,Ausland,0
+,Swasiland,staat,Österreich mit Ausland,0
+,Tansania - Vereinigte Republik,staat,Österreich (Inland),2
+,Tansania - Vereinigte Republik,staat,Burgenland,0
+,Tansania - Vereinigte Republik,staat,Kärnten,0
+,Tansania - Vereinigte Republik,staat,Niederösterreich,0
+,Tansania - Vereinigte Republik,staat,Oberösterreich,0
+,Tansania - Vereinigte Republik,staat,Salzburg,0
+,Tansania - Vereinigte Republik,staat,Steiermark,1
+,Tansania - Vereinigte Republik,staat,Tirol,0
+,Tansania - Vereinigte Republik,staat,Vorarlberg,0
+,Tansania - Vereinigte Republik,staat,Wien,1
+,Tansania - Vereinigte Republik,staat,Ausland,0
+,Tansania - Vereinigte Republik,staat,Österreich mit Ausland,2
+,Togo,staat,Österreich (Inland),2
+,Togo,staat,Burgenland,1
+,Togo,staat,Kärnten,0
+,Togo,staat,Niederösterreich,0
+,Togo,staat,Oberösterreich,0
+,Togo,staat,Salzburg,0
+,Togo,staat,Steiermark,1
+,Togo,staat,Tirol,0
+,Togo,staat,Vorarlberg,0
+,Togo,staat,Wien,0
+,Togo,staat,Ausland,0
+,Togo,staat,Österreich mit Ausland,2
+,Tschad,staat,Österreich (Inland),0
+,Tschad,staat,Burgenland,0
+,Tschad,staat,Kärnten,0
+,Tschad,staat,Niederösterreich,0
+,Tschad,staat,Oberösterreich,0
+,Tschad,staat,Salzburg,0
+,Tschad,staat,Steiermark,0
+,Tschad,staat,Tirol,0
+,Tschad,staat,Vorarlberg,0
+,Tschad,staat,Wien,0
+,Tschad,staat,Ausland,0
+,Tschad,staat,Österreich mit Ausland,0
+,Tunesien,staat,Österreich (Inland),73
+,Tunesien,staat,Burgenland,0
+,Tunesien,staat,Kärnten,0
+,Tunesien,staat,Niederösterreich,9
+,Tunesien,staat,Oberösterreich,8
+,Tunesien,staat,Salzburg,0
+,Tunesien,staat,Steiermark,3
+,Tunesien,staat,Tirol,1
+,Tunesien,staat,Vorarlberg,0
+,Tunesien,staat,Wien,52
+,Tunesien,staat,Ausland,0
+,Tunesien,staat,Österreich mit Ausland,73
+,Uganda,staat,Österreich (Inland),10
+,Uganda,staat,Burgenland,0
+,Uganda,staat,Kärnten,1
+,Uganda,staat,Niederösterreich,0
+,Uganda,staat,Oberösterreich,7
+,Uganda,staat,Salzburg,0
+,Uganda,staat,Steiermark,0
+,Uganda,staat,Tirol,0
+,Uganda,staat,Vorarlberg,1
+,Uganda,staat,Wien,1
+,Uganda,staat,Ausland,0
+,Uganda,staat,Österreich mit Ausland,10
+,Zentralafrikanische Republik,staat,Österreich (Inland),0
+,Zentralafrikanische Republik,staat,Burgenland,0
+,Zentralafrikanische Republik,staat,Kärnten,0
+,Zentralafrikanische Republik,staat,Niederösterreich,0
+,Zentralafrikanische Republik,staat,Oberösterreich,0
+,Zentralafrikanische Republik,staat,Salzburg,0
+,Zentralafrikanische Republik,staat,Steiermark,0
+,Zentralafrikanische Republik,staat,Tirol,0
+,Zentralafrikanische Republik,staat,Vorarlberg,0
+,Zentralafrikanische Republik,staat,Wien,0
+,Zentralafrikanische Republik,staat,Ausland,0
+,Zentralafrikanische Republik,staat,Österreich mit Ausland,0
+,Amerika,gruppe,Österreich (Inland),246
+,Amerika,gruppe,Burgenland,4
+,Amerika,gruppe,Kärnten,7
+,Amerika,gruppe,Niederösterreich,46
+,Amerika,gruppe,Oberösterreich,28
+,Amerika,gruppe,Salzburg,13
+,Amerika,gruppe,Steiermark,24
+,Amerika,gruppe,Tirol,23
+,Amerika,gruppe,Vorarlberg,15
+,Amerika,gruppe,Wien,86
+,Amerika,gruppe,Ausland,3266
+,Amerika,gruppe,Österreich mit Ausland,3512
+,Antigua und Barbuda,staat,Österreich (Inland),0
+,Antigua und Barbuda,staat,Burgenland,0
+,Antigua und Barbuda,staat,Kärnten,0
+,Antigua und Barbuda,staat,Niederösterreich,0
+,Antigua und Barbuda,staat,Oberösterreich,0
+,Antigua und Barbuda,staat,Salzburg,0
+,Antigua und Barbuda,staat,Steiermark,0
+,Antigua und Barbuda,staat,Tirol,0
+,Antigua und Barbuda,staat,Vorarlberg,0
+,Antigua und Barbuda,staat,Wien,0
+,Antigua und Barbuda,staat,Ausland,0
+,Antigua und Barbuda,staat,Österreich mit Ausland,0
+,Argentinien,staat,Österreich (Inland),16
+,Argentinien,staat,Burgenland,0
+,Argentinien,staat,Kärnten,1
+,Argentinien,staat,Niederösterreich,3
+,Argentinien,staat,Oberösterreich,0
+,Argentinien,staat,Salzburg,1
+,Argentinien,staat,Steiermark,2
+,Argentinien,staat,Tirol,2
+,Argentinien,staat,Vorarlberg,5
+,Argentinien,staat,Wien,2
+,Argentinien,staat,Ausland,132
+,Argentinien,staat,Österreich mit Ausland,148
+,Bahamas,staat,Österreich (Inland),0
+,Bahamas,staat,Burgenland,0
+,Bahamas,staat,Kärnten,0
+,Bahamas,staat,Niederösterreich,0
+,Bahamas,staat,Oberösterreich,0
+,Bahamas,staat,Salzburg,0
+,Bahamas,staat,Steiermark,0
+,Bahamas,staat,Tirol,0
+,Bahamas,staat,Vorarlberg,0
+,Bahamas,staat,Wien,0
+,Bahamas,staat,Ausland,0
+,Bahamas,staat,Österreich mit Ausland,0
+,Barbados,staat,Österreich (Inland),0
+,Barbados,staat,Burgenland,0
+,Barbados,staat,Kärnten,0
+,Barbados,staat,Niederösterreich,0
+,Barbados,staat,Oberösterreich,0
+,Barbados,staat,Salzburg,0
+,Barbados,staat,Steiermark,0
+,Barbados,staat,Tirol,0
+,Barbados,staat,Vorarlberg,0
+,Barbados,staat,Wien,0
+,Barbados,staat,Ausland,0
+,Barbados,staat,Österreich mit Ausland,0
+,Belize,staat,Österreich (Inland),0
+,Belize,staat,Burgenland,0
+,Belize,staat,Kärnten,0
+,Belize,staat,Niederösterreich,0
+,Belize,staat,Oberösterreich,0
+,Belize,staat,Salzburg,0
+,Belize,staat,Steiermark,0
+,Belize,staat,Tirol,0
+,Belize,staat,Vorarlberg,0
+,Belize,staat,Wien,0
+,Belize,staat,Ausland,0
+,Belize,staat,Österreich mit Ausland,0
+,Bolivien,staat,Österreich (Inland),4
+,Bolivien,staat,Burgenland,0
+,Bolivien,staat,Kärnten,0
+,Bolivien,staat,Niederösterreich,1
+,Bolivien,staat,Oberösterreich,0
+,Bolivien,staat,Salzburg,0
+,Bolivien,staat,Steiermark,0
+,Bolivien,staat,Tirol,0
+,Bolivien,staat,Vorarlberg,2
+,Bolivien,staat,Wien,1
+,Bolivien,staat,Ausland,3
+,Bolivien,staat,Österreich mit Ausland,7
+,Brasilien,staat,Österreich (Inland),30
+,Brasilien,staat,Burgenland,1
+,Brasilien,staat,Kärnten,0
+,Brasilien,staat,Niederösterreich,6
+,Brasilien,staat,Oberösterreich,4
+,Brasilien,staat,Salzburg,3
+,Brasilien,staat,Steiermark,4
+,Brasilien,staat,Tirol,2
+,Brasilien,staat,Vorarlberg,3
+,Brasilien,staat,Wien,7
+,Brasilien,staat,Ausland,65
+,Brasilien,staat,Österreich mit Ausland,95
+,Chile,staat,Österreich (Inland),4
+,Chile,staat,Burgenland,1
+,Chile,staat,Kärnten,0
+,Chile,staat,Niederösterreich,1
+,Chile,staat,Oberösterreich,0
+,Chile,staat,Salzburg,0
+,Chile,staat,Steiermark,0
+,Chile,staat,Tirol,0
+,Chile,staat,Vorarlberg,1
+,Chile,staat,Wien,1
+,Chile,staat,Ausland,29
+,Chile,staat,Österreich mit Ausland,33
+,Costa Rica,staat,Österreich (Inland),5
+,Costa Rica,staat,Burgenland,0
+,Costa Rica,staat,Kärnten,0
+,Costa Rica,staat,Niederösterreich,1
+,Costa Rica,staat,Oberösterreich,0
+,Costa Rica,staat,Salzburg,0
+,Costa Rica,staat,Steiermark,1
+,Costa Rica,staat,Tirol,0
+,Costa Rica,staat,Vorarlberg,0
+,Costa Rica,staat,Wien,3
+,Costa Rica,staat,Ausland,1
+,Costa Rica,staat,Österreich mit Ausland,6
+,Dominica,staat,Österreich (Inland),0
+,Dominica,staat,Burgenland,0
+,Dominica,staat,Kärnten,0
+,Dominica,staat,Niederösterreich,0
+,Dominica,staat,Oberösterreich,0
+,Dominica,staat,Salzburg,0
+,Dominica,staat,Steiermark,0
+,Dominica,staat,Tirol,0
+,Dominica,staat,Vorarlberg,0
+,Dominica,staat,Wien,0
+,Dominica,staat,Ausland,0
+,Dominica,staat,Österreich mit Ausland,0
+,Dominikanische Republik,staat,Österreich (Inland),20
+,Dominikanische Republik,staat,Burgenland,0
+,Dominikanische Republik,staat,Kärnten,3
+,Dominikanische Republik,staat,Niederösterreich,0
+,Dominikanische Republik,staat,Oberösterreich,10
+,Dominikanische Republik,staat,Salzburg,1
+,Dominikanische Republik,staat,Steiermark,2
+,Dominikanische Republik,staat,Tirol,3
+,Dominikanische Republik,staat,Vorarlberg,0
+,Dominikanische Republik,staat,Wien,1
+,Dominikanische Republik,staat,Ausland,9
+,Dominikanische Republik,staat,Österreich mit Ausland,29
+,Ecuador,staat,Österreich (Inland),24
+,Ecuador,staat,Burgenland,0
+,Ecuador,staat,Kärnten,1
+,Ecuador,staat,Niederösterreich,10
+,Ecuador,staat,Oberösterreich,1
+,Ecuador,staat,Salzburg,0
+,Ecuador,staat,Steiermark,2
+,Ecuador,staat,Tirol,2
+,Ecuador,staat,Vorarlberg,0
+,Ecuador,staat,Wien,8
+,Ecuador,staat,Ausland,3
+,Ecuador,staat,Österreich mit Ausland,27
+,El Salvador,staat,Österreich (Inland),0
+,El Salvador,staat,Burgenland,0
+,El Salvador,staat,Kärnten,0
+,El Salvador,staat,Niederösterreich,0
+,El Salvador,staat,Oberösterreich,0
+,El Salvador,staat,Salzburg,0
+,El Salvador,staat,Steiermark,0
+,El Salvador,staat,Tirol,0
+,El Salvador,staat,Vorarlberg,0
+,El Salvador,staat,Wien,0
+,El Salvador,staat,Ausland,0
+,El Salvador,staat,Österreich mit Ausland,0
+,Grenada,staat,Österreich (Inland),0
+,Grenada,staat,Burgenland,0
+,Grenada,staat,Kärnten,0
+,Grenada,staat,Niederösterreich,0
+,Grenada,staat,Oberösterreich,0
+,Grenada,staat,Salzburg,0
+,Grenada,staat,Steiermark,0
+,Grenada,staat,Tirol,0
+,Grenada,staat,Vorarlberg,0
+,Grenada,staat,Wien,0
+,Grenada,staat,Ausland,0
+,Grenada,staat,Österreich mit Ausland,0
+,Guatemala,staat,Österreich (Inland),3
+,Guatemala,staat,Burgenland,0
+,Guatemala,staat,Kärnten,0
+,Guatemala,staat,Niederösterreich,0
+,Guatemala,staat,Oberösterreich,1
+,Guatemala,staat,Salzburg,0
+,Guatemala,staat,Steiermark,1
+,Guatemala,staat,Tirol,0
+,Guatemala,staat,Vorarlberg,0
+,Guatemala,staat,Wien,1
+,Guatemala,staat,Ausland,6
+,Guatemala,staat,Österreich mit Ausland,9
+,Guyana,staat,Österreich (Inland),0
+,Guyana,staat,Burgenland,0
+,Guyana,staat,Kärnten,0
+,Guyana,staat,Niederösterreich,0
+,Guyana,staat,Oberösterreich,0
+,Guyana,staat,Salzburg,0
+,Guyana,staat,Steiermark,0
+,Guyana,staat,Tirol,0
+,Guyana,staat,Vorarlberg,0
+,Guyana,staat,Wien,0
+,Guyana,staat,Ausland,0
+,Guyana,staat,Österreich mit Ausland,0
+,Haiti,staat,Österreich (Inland),1
+,Haiti,staat,Burgenland,0
+,Haiti,staat,Kärnten,0
+,Haiti,staat,Niederösterreich,0
+,Haiti,staat,Oberösterreich,0
+,Haiti,staat,Salzburg,0
+,Haiti,staat,Steiermark,0
+,Haiti,staat,Tirol,0
+,Haiti,staat,Vorarlberg,0
+,Haiti,staat,Wien,1
+,Haiti,staat,Ausland,0
+,Haiti,staat,Österreich mit Ausland,1
+,Honduras,staat,Österreich (Inland),2
+,Honduras,staat,Burgenland,0
+,Honduras,staat,Kärnten,0
+,Honduras,staat,Niederösterreich,0
+,Honduras,staat,Oberösterreich,0
+,Honduras,staat,Salzburg,0
+,Honduras,staat,Steiermark,0
+,Honduras,staat,Tirol,0
+,Honduras,staat,Vorarlberg,0
+,Honduras,staat,Wien,2
+,Honduras,staat,Ausland,1
+,Honduras,staat,Österreich mit Ausland,3
+,Jamaika,staat,Österreich (Inland),3
+,Jamaika,staat,Burgenland,0
+,Jamaika,staat,Kärnten,0
+,Jamaika,staat,Niederösterreich,1
+,Jamaika,staat,Oberösterreich,1
+,Jamaika,staat,Salzburg,0
+,Jamaika,staat,Steiermark,0
+,Jamaika,staat,Tirol,0
+,Jamaika,staat,Vorarlberg,0
+,Jamaika,staat,Wien,1
+,Jamaika,staat,Ausland,0
+,Jamaika,staat,Österreich mit Ausland,3
+,Kanada,staat,Österreich (Inland),4
+,Kanada,staat,Burgenland,0
+,Kanada,staat,Kärnten,0
+,Kanada,staat,Niederösterreich,2
+,Kanada,staat,Oberösterreich,0
+,Kanada,staat,Salzburg,0
+,Kanada,staat,Steiermark,0
+,Kanada,staat,Tirol,2
+,Kanada,staat,Vorarlberg,0
+,Kanada,staat,Wien,0
+,Kanada,staat,Ausland,91
+,Kanada,staat,Österreich mit Ausland,95
+,Kolumbien,staat,Österreich (Inland),21
+,Kolumbien,staat,Burgenland,0
+,Kolumbien,staat,Kärnten,0
+,Kolumbien,staat,Niederösterreich,6
+,Kolumbien,staat,Oberösterreich,0
+,Kolumbien,staat,Salzburg,1
+,Kolumbien,staat,Steiermark,3
+,Kolumbien,staat,Tirol,1
+,Kolumbien,staat,Vorarlberg,1
+,Kolumbien,staat,Wien,9
+,Kolumbien,staat,Ausland,12
+,Kolumbien,staat,Österreich mit Ausland,33
+,Kuba,staat,Österreich (Inland),17
+,Kuba,staat,Burgenland,0
+,Kuba,staat,Kärnten,0
+,Kuba,staat,Niederösterreich,2
+,Kuba,staat,Oberösterreich,3
+,Kuba,staat,Salzburg,4
+,Kuba,staat,Steiermark,2
+,Kuba,staat,Tirol,1
+,Kuba,staat,Vorarlberg,1
+,Kuba,staat,Wien,4
+,Kuba,staat,Ausland,0
+,Kuba,staat,Österreich mit Ausland,17
+,Mexiko,staat,Österreich (Inland),31
+,Mexiko,staat,Burgenland,1
+,Mexiko,staat,Kärnten,1
+,Mexiko,staat,Niederösterreich,6
+,Mexiko,staat,Oberösterreich,4
+,Mexiko,staat,Salzburg,2
+,Mexiko,staat,Steiermark,3
+,Mexiko,staat,Tirol,5
+,Mexiko,staat,Vorarlberg,0
+,Mexiko,staat,Wien,9
+,Mexiko,staat,Ausland,53
+,Mexiko,staat,Österreich mit Ausland,84
+,Nicaragua,staat,Österreich (Inland),5
+,Nicaragua,staat,Burgenland,0
+,Nicaragua,staat,Kärnten,0
+,Nicaragua,staat,Niederösterreich,2
+,Nicaragua,staat,Oberösterreich,0
+,Nicaragua,staat,Salzburg,0
+,Nicaragua,staat,Steiermark,2
+,Nicaragua,staat,Tirol,0
+,Nicaragua,staat,Vorarlberg,0
+,Nicaragua,staat,Wien,1
+,Nicaragua,staat,Ausland,0
+,Nicaragua,staat,Österreich mit Ausland,5
+,Panama,staat,Österreich (Inland),0
+,Panama,staat,Burgenland,0
+,Panama,staat,Kärnten,0
+,Panama,staat,Niederösterreich,0
+,Panama,staat,Oberösterreich,0
+,Panama,staat,Salzburg,0
+,Panama,staat,Steiermark,0
+,Panama,staat,Tirol,0
+,Panama,staat,Vorarlberg,0
+,Panama,staat,Wien,0
+,Panama,staat,Ausland,0
+,Panama,staat,Österreich mit Ausland,0
+,Paraguay,staat,Österreich (Inland),2
+,Paraguay,staat,Burgenland,0
+,Paraguay,staat,Kärnten,0
+,Paraguay,staat,Niederösterreich,1
+,Paraguay,staat,Oberösterreich,0
+,Paraguay,staat,Salzburg,0
+,Paraguay,staat,Steiermark,0
+,Paraguay,staat,Tirol,0
+,Paraguay,staat,Vorarlberg,0
+,Paraguay,staat,Wien,1
+,Paraguay,staat,Ausland,0
+,Paraguay,staat,Österreich mit Ausland,2
+,Peru,staat,Österreich (Inland),19
+,Peru,staat,Burgenland,0
+,Peru,staat,Kärnten,0
+,Peru,staat,Niederösterreich,1
+,Peru,staat,Oberösterreich,3
+,Peru,staat,Salzburg,0
+,Peru,staat,Steiermark,1
+,Peru,staat,Tirol,1
+,Peru,staat,Vorarlberg,2
+,Peru,staat,Wien,11
+,Peru,staat,Ausland,1
+,Peru,staat,Österreich mit Ausland,20
+,St. Kitts und Nevis,staat,Österreich (Inland),0
+,St. Kitts und Nevis,staat,Burgenland,0
+,St. Kitts und Nevis,staat,Kärnten,0
+,St. Kitts und Nevis,staat,Niederösterreich,0
+,St. Kitts und Nevis,staat,Oberösterreich,0
+,St. Kitts und Nevis,staat,Salzburg,0
+,St. Kitts und Nevis,staat,Steiermark,0
+,St. Kitts und Nevis,staat,Tirol,0
+,St. Kitts und Nevis,staat,Vorarlberg,0
+,St. Kitts und Nevis,staat,Wien,0
+,St. Kitts und Nevis,staat,Ausland,0
+,St. Kitts und Nevis,staat,Österreich mit Ausland,0
+,St. Lucia,staat,Österreich (Inland),0
+,St. Lucia,staat,Burgenland,0
+,St. Lucia,staat,Kärnten,0
+,St. Lucia,staat,Niederösterreich,0
+,St. Lucia,staat,Oberösterreich,0
+,St. Lucia,staat,Salzburg,0
+,St. Lucia,staat,Steiermark,0
+,St. Lucia,staat,Tirol,0
+,St. Lucia,staat,Vorarlberg,0
+,St. Lucia,staat,Wien,0
+,St. Lucia,staat,Ausland,0
+,St. Lucia,staat,Österreich mit Ausland,0
+,St. Vincent und die Grenadinen,staat,Österreich (Inland),1
+,St. Vincent und die Grenadinen,staat,Burgenland,0
+,St. Vincent und die Grenadinen,staat,Kärnten,0
+,St. Vincent und die Grenadinen,staat,Niederösterreich,0
+,St. Vincent und die Grenadinen,staat,Oberösterreich,0
+,St. Vincent und die Grenadinen,staat,Salzburg,0
+,St. Vincent und die Grenadinen,staat,Steiermark,1
+,St. Vincent und die Grenadinen,staat,Tirol,0
+,St. Vincent und die Grenadinen,staat,Vorarlberg,0
+,St. Vincent und die Grenadinen,staat,Wien,0
+,St. Vincent und die Grenadinen,staat,Ausland,0
+,St. Vincent und die Grenadinen,staat,Österreich mit Ausland,1
+,Suriname,staat,Österreich (Inland),0
+,Suriname,staat,Burgenland,0
+,Suriname,staat,Kärnten,0
+,Suriname,staat,Niederösterreich,0
+,Suriname,staat,Oberösterreich,0
+,Suriname,staat,Salzburg,0
+,Suriname,staat,Steiermark,0
+,Suriname,staat,Tirol,0
+,Suriname,staat,Vorarlberg,0
+,Suriname,staat,Wien,0
+,Suriname,staat,Ausland,0
+,Suriname,staat,Österreich mit Ausland,0
+,Trinidad und Tobago,staat,Österreich (Inland),0
+,Trinidad und Tobago,staat,Burgenland,0
+,Trinidad und Tobago,staat,Kärnten,0
+,Trinidad und Tobago,staat,Niederösterreich,0
+,Trinidad und Tobago,staat,Oberösterreich,0
+,Trinidad und Tobago,staat,Salzburg,0
+,Trinidad und Tobago,staat,Steiermark,0
+,Trinidad und Tobago,staat,Tirol,0
+,Trinidad und Tobago,staat,Vorarlberg,0
+,Trinidad und Tobago,staat,Wien,0
+,Trinidad und Tobago,staat,Ausland,0
+,Trinidad und Tobago,staat,Österreich mit Ausland,0
+,Uruguay,staat,Österreich (Inland),1
+,Uruguay,staat,Burgenland,0
+,Uruguay,staat,Kärnten,0
+,Uruguay,staat,Niederösterreich,0
+,Uruguay,staat,Oberösterreich,1
+,Uruguay,staat,Salzburg,0
+,Uruguay,staat,Steiermark,0
+,Uruguay,staat,Tirol,0
+,Uruguay,staat,Vorarlberg,0
+,Uruguay,staat,Wien,0
+,Uruguay,staat,Ausland,12
+,Uruguay,staat,Österreich mit Ausland,13
+,Venezuela,staat,Österreich (Inland),13
+,Venezuela,staat,Burgenland,1
+,Venezuela,staat,Kärnten,1
+,Venezuela,staat,Niederösterreich,1
+,Venezuela,staat,Oberösterreich,0
+,Venezuela,staat,Salzburg,1
+,Venezuela,staat,Steiermark,0
+,Venezuela,staat,Tirol,4
+,Venezuela,staat,Vorarlberg,0
+,Venezuela,staat,Wien,5
+,Venezuela,staat,Ausland,14
+,Venezuela,staat,Österreich mit Ausland,27
+,Vereinigte Staaten,staat,Österreich (Inland),20
+,Vereinigte Staaten,staat,Burgenland,0
+,Vereinigte Staaten,staat,Kärnten,0
+,Vereinigte Staaten,staat,Niederösterreich,2
+,Vereinigte Staaten,staat,Oberösterreich,0
+,Vereinigte Staaten,staat,Salzburg,0
+,Vereinigte Staaten,staat,Steiermark,0
+,Vereinigte Staaten,staat,Tirol,0
+,Vereinigte Staaten,staat,Vorarlberg,0
+,Vereinigte Staaten,staat,Wien,18
+,Vereinigte Staaten,staat,Ausland,2834
+,Vereinigte Staaten,staat,Österreich mit Ausland,2854
+,Asien,gruppe,Österreich (Inland),6790
+,Asien,gruppe,Burgenland,92
+,Asien,gruppe,Kärnten,243
+,Asien,gruppe,Niederösterreich,1125
+,Asien,gruppe,Oberösterreich,1039
+,Asien,gruppe,Salzburg,268
+,Asien,gruppe,Steiermark,670
+,Asien,gruppe,Tirol,490
+,Asien,gruppe,Vorarlberg,461
+,Asien,gruppe,Wien,2402
+,Asien,gruppe,Ausland,4968
+,Asien,gruppe,Österreich mit Ausland,11758
+,Afghanistan,staat,Österreich (Inland),1301
+,Afghanistan,staat,Burgenland,13
+,Afghanistan,staat,Kärnten,52
+,Afghanistan,staat,Niederösterreich,224
+,Afghanistan,staat,Oberösterreich,245
+,Afghanistan,staat,Salzburg,57
+,Afghanistan,staat,Steiermark,136
+,Afghanistan,staat,Tirol,83
+,Afghanistan,staat,Vorarlberg,89
+,Afghanistan,staat,Wien,402
+,Afghanistan,staat,Ausland,1
+,Afghanistan,staat,Österreich mit Ausland,1302
+,Armenien,staat,Österreich (Inland),161
+,Armenien,staat,Burgenland,8
+,Armenien,staat,Kärnten,4
+,Armenien,staat,Niederösterreich,46
+,Armenien,staat,Oberösterreich,19
+,Armenien,staat,Salzburg,8
+,Armenien,staat,Steiermark,21
+,Armenien,staat,Tirol,11
+,Armenien,staat,Vorarlberg,15
+,Armenien,staat,Wien,29
+,Armenien,staat,Ausland,0
+,Armenien,staat,Österreich mit Ausland,161
+,Aserbaidschan,staat,Österreich (Inland),17
+,Aserbaidschan,staat,Burgenland,1
+,Aserbaidschan,staat,Kärnten,4
+,Aserbaidschan,staat,Niederösterreich,1
+,Aserbaidschan,staat,Oberösterreich,3
+,Aserbaidschan,staat,Salzburg,2
+,Aserbaidschan,staat,Steiermark,3
+,Aserbaidschan,staat,Tirol,1
+,Aserbaidschan,staat,Vorarlberg,2
+,Aserbaidschan,staat,Wien,0
+,Aserbaidschan,staat,Ausland,0
+,Aserbaidschan,staat,Österreich mit Ausland,17
+,Bahrain,staat,Österreich (Inland),0
+,Bahrain,staat,Burgenland,0
+,Bahrain,staat,Kärnten,0
+,Bahrain,staat,Niederösterreich,0
+,Bahrain,staat,Oberösterreich,0
+,Bahrain,staat,Salzburg,0
+,Bahrain,staat,Steiermark,0
+,Bahrain,staat,Tirol,0
+,Bahrain,staat,Vorarlberg,0
+,Bahrain,staat,Wien,0
+,Bahrain,staat,Ausland,0
+,Bahrain,staat,Österreich mit Ausland,0
+,Bangladesch,staat,Österreich (Inland),91
+,Bangladesch,staat,Burgenland,0
+,Bangladesch,staat,Kärnten,1
+,Bangladesch,staat,Niederösterreich,8
+,Bangladesch,staat,Oberösterreich,11
+,Bangladesch,staat,Salzburg,1
+,Bangladesch,staat,Steiermark,0
+,Bangladesch,staat,Tirol,4
+,Bangladesch,staat,Vorarlberg,8
+,Bangladesch,staat,Wien,58
+,Bangladesch,staat,Ausland,0
+,Bangladesch,staat,Österreich mit Ausland,91
+,Bhutan,staat,Österreich (Inland),0
+,Bhutan,staat,Burgenland,0
+,Bhutan,staat,Kärnten,0
+,Bhutan,staat,Niederösterreich,0
+,Bhutan,staat,Oberösterreich,0
+,Bhutan,staat,Salzburg,0
+,Bhutan,staat,Steiermark,0
+,Bhutan,staat,Tirol,0
+,Bhutan,staat,Vorarlberg,0
+,Bhutan,staat,Wien,0
+,Bhutan,staat,Ausland,0
+,Bhutan,staat,Österreich mit Ausland,0
+,Brunei Darussalam,staat,Österreich (Inland),0
+,Brunei Darussalam,staat,Burgenland,0
+,Brunei Darussalam,staat,Kärnten,0
+,Brunei Darussalam,staat,Niederösterreich,0
+,Brunei Darussalam,staat,Oberösterreich,0
+,Brunei Darussalam,staat,Salzburg,0
+,Brunei Darussalam,staat,Steiermark,0
+,Brunei Darussalam,staat,Tirol,0
+,Brunei Darussalam,staat,Vorarlberg,0
+,Brunei Darussalam,staat,Wien,0
+,Brunei Darussalam,staat,Ausland,0
+,Brunei Darussalam,staat,Österreich mit Ausland,0
+,China,staat,Österreich (Inland),127
+,China,staat,Burgenland,0
+,China,staat,Kärnten,4
+,China,staat,Niederösterreich,11
+,China,staat,Oberösterreich,20
+,China,staat,Salzburg,12
+,China,staat,Steiermark,11
+,China,staat,Tirol,3
+,China,staat,Vorarlberg,5
+,China,staat,Wien,61
+,China,staat,Ausland,2
+,China,staat,Österreich mit Ausland,129
+,Georgien,staat,Österreich (Inland),75
+,Georgien,staat,Burgenland,1
+,Georgien,staat,Kärnten,0
+,Georgien,staat,Niederösterreich,12
+,Georgien,staat,Oberösterreich,19
+,Georgien,staat,Salzburg,2
+,Georgien,staat,Steiermark,4
+,Georgien,staat,Tirol,4
+,Georgien,staat,Vorarlberg,0
+,Georgien,staat,Wien,33
+,Georgien,staat,Ausland,0
+,Georgien,staat,Österreich mit Ausland,75
+,Indien,staat,Österreich (Inland),249
+,Indien,staat,Burgenland,2
+,Indien,staat,Kärnten,19
+,Indien,staat,Niederösterreich,46
+,Indien,staat,Oberösterreich,20
+,Indien,staat,Salzburg,8
+,Indien,staat,Steiermark,34
+,Indien,staat,Tirol,19
+,Indien,staat,Vorarlberg,3
+,Indien,staat,Wien,98
+,Indien,staat,Ausland,0
+,Indien,staat,Österreich mit Ausland,249
+,Indonesien,staat,Österreich (Inland),14
+,Indonesien,staat,Burgenland,0
+,Indonesien,staat,Kärnten,1
+,Indonesien,staat,Niederösterreich,4
+,Indonesien,staat,Oberösterreich,1
+,Indonesien,staat,Salzburg,0
+,Indonesien,staat,Steiermark,0
+,Indonesien,staat,Tirol,0
+,Indonesien,staat,Vorarlberg,0
+,Indonesien,staat,Wien,8
+,Indonesien,staat,Ausland,0
+,Indonesien,staat,Österreich mit Ausland,14
+,Irak,staat,Österreich (Inland),373
+,Irak,staat,Burgenland,2
+,Irak,staat,Kärnten,5
+,Irak,staat,Niederösterreich,53
+,Irak,staat,Oberösterreich,82
+,Irak,staat,Salzburg,8
+,Irak,staat,Steiermark,49
+,Irak,staat,Tirol,47
+,Irak,staat,Vorarlberg,20
+,Irak,staat,Wien,107
+,Irak,staat,Ausland,0
+,Irak,staat,Österreich mit Ausland,373
+,Iran - Islamische Republik,staat,Österreich (Inland),709
+,Iran - Islamische Republik,staat,Burgenland,13
+,Iran - Islamische Republik,staat,Kärnten,9
+,Iran - Islamische Republik,staat,Niederösterreich,113
+,Iran - Islamische Republik,staat,Oberösterreich,91
+,Iran - Islamische Republik,staat,Salzburg,12
+,Iran - Islamische Republik,staat,Steiermark,81
+,Iran - Islamische Republik,staat,Tirol,38
+,Iran - Islamische Republik,staat,Vorarlberg,13
+,Iran - Islamische Republik,staat,Wien,339
+,Iran - Islamische Republik,staat,Ausland,0
+,Iran - Islamische Republik,staat,Österreich mit Ausland,709
+,Israel,staat,Österreich (Inland),14
+,Israel,staat,Burgenland,0
+,Israel,staat,Kärnten,0
+,Israel,staat,Niederösterreich,2
+,Israel,staat,Oberösterreich,0
+,Israel,staat,Salzburg,0
+,Israel,staat,Steiermark,1
+,Israel,staat,Tirol,0
+,Israel,staat,Vorarlberg,1
+,Israel,staat,Wien,10
+,Israel,staat,Ausland,4958
+,Israel,staat,Österreich mit Ausland,4972
+,Japan,staat,Österreich (Inland),1
+,Japan,staat,Burgenland,0
+,Japan,staat,Kärnten,0
+,Japan,staat,Niederösterreich,0
+,Japan,staat,Oberösterreich,0
+,Japan,staat,Salzburg,0
+,Japan,staat,Steiermark,1
+,Japan,staat,Tirol,0
+,Japan,staat,Vorarlberg,0
+,Japan,staat,Wien,0
+,Japan,staat,Ausland,0
+,Japan,staat,Österreich mit Ausland,1
+,Jemen,staat,Österreich (Inland),8
+,Jemen,staat,Burgenland,0
+,Jemen,staat,Kärnten,0
+,Jemen,staat,Niederösterreich,0
+,Jemen,staat,Oberösterreich,0
+,Jemen,staat,Salzburg,4
+,Jemen,staat,Steiermark,0
+,Jemen,staat,Tirol,0
+,Jemen,staat,Vorarlberg,0
+,Jemen,staat,Wien,4
+,Jemen,staat,Ausland,0
+,Jemen,staat,Österreich mit Ausland,8
+,Jordanien,staat,Österreich (Inland),15
+,Jordanien,staat,Burgenland,2
+,Jordanien,staat,Kärnten,0
+,Jordanien,staat,Niederösterreich,0
+,Jordanien,staat,Oberösterreich,1
+,Jordanien,staat,Salzburg,0
+,Jordanien,staat,Steiermark,0
+,Jordanien,staat,Tirol,7
+,Jordanien,staat,Vorarlberg,1
+,Jordanien,staat,Wien,4
+,Jordanien,staat,Ausland,0
+,Jordanien,staat,Österreich mit Ausland,15
+,Kambodscha,staat,Österreich (Inland),7
+,Kambodscha,staat,Burgenland,0
+,Kambodscha,staat,Kärnten,0
+,Kambodscha,staat,Niederösterreich,3
+,Kambodscha,staat,Oberösterreich,1
+,Kambodscha,staat,Salzburg,0
+,Kambodscha,staat,Steiermark,2
+,Kambodscha,staat,Tirol,0
+,Kambodscha,staat,Vorarlberg,0
+,Kambodscha,staat,Wien,1
+,Kambodscha,staat,Ausland,0
+,Kambodscha,staat,Österreich mit Ausland,7
+,Kasachstan,staat,Österreich (Inland),30
+,Kasachstan,staat,Burgenland,1
+,Kasachstan,staat,Kärnten,0
+,Kasachstan,staat,Niederösterreich,3
+,Kasachstan,staat,Oberösterreich,3
+,Kasachstan,staat,Salzburg,0
+,Kasachstan,staat,Steiermark,2
+,Kasachstan,staat,Tirol,1
+,Kasachstan,staat,Vorarlberg,1
+,Kasachstan,staat,Wien,19
+,Kasachstan,staat,Ausland,0
+,Kasachstan,staat,Österreich mit Ausland,30
+,Katar,staat,Österreich (Inland),0
+,Katar,staat,Burgenland,0
+,Katar,staat,Kärnten,0
+,Katar,staat,Niederösterreich,0
+,Katar,staat,Oberösterreich,0
+,Katar,staat,Salzburg,0
+,Katar,staat,Steiermark,0
+,Katar,staat,Tirol,0
+,Katar,staat,Vorarlberg,0
+,Katar,staat,Wien,0
+,Katar,staat,Ausland,0
+,Katar,staat,Österreich mit Ausland,0
+,Kirgisistan,staat,Österreich (Inland),19
+,Kirgisistan,staat,Burgenland,0
+,Kirgisistan,staat,Kärnten,1
+,Kirgisistan,staat,Niederösterreich,0
+,Kirgisistan,staat,Oberösterreich,7
+,Kirgisistan,staat,Salzburg,2
+,Kirgisistan,staat,Steiermark,1
+,Kirgisistan,staat,Tirol,0
+,Kirgisistan,staat,Vorarlberg,1
+,Kirgisistan,staat,Wien,7
+,Kirgisistan,staat,Ausland,0
+,Kirgisistan,staat,Österreich mit Ausland,19
+,Korea - Demokratische Volksrepublik (Nord-),staat,Österreich (Inland),0
+,Korea - Demokratische Volksrepublik (Nord-),staat,Burgenland,0
+,Korea - Demokratische Volksrepublik (Nord-),staat,Kärnten,0
+,Korea - Demokratische Volksrepublik (Nord-),staat,Niederösterreich,0
+,Korea - Demokratische Volksrepublik (Nord-),staat,Oberösterreich,0
+,Korea - Demokratische Volksrepublik (Nord-),staat,Salzburg,0
+,Korea - Demokratische Volksrepublik (Nord-),staat,Steiermark,0
+,Korea - Demokratische Volksrepublik (Nord-),staat,Tirol,0
+,Korea - Demokratische Volksrepublik (Nord-),staat,Vorarlberg,0
+,Korea - Demokratische Volksrepublik (Nord-),staat,Wien,0
+,Korea - Demokratische Volksrepublik (Nord-),staat,Ausland,0
+,Korea - Demokratische Volksrepublik (Nord-),staat,Österreich mit Ausland,0
+,Korea - Republik (Süd-),staat,Österreich (Inland),10
+,Korea - Republik (Süd-),staat,Burgenland,0
+,Korea - Republik (Süd-),staat,Kärnten,1
+,Korea - Republik (Süd-),staat,Niederösterreich,1
+,Korea - Republik (Süd-),staat,Oberösterreich,3
+,Korea - Republik (Süd-),staat,Salzburg,0
+,Korea - Republik (Süd-),staat,Steiermark,0
+,Korea - Republik (Süd-),staat,Tirol,0
+,Korea - Republik (Süd-),staat,Vorarlberg,0
+,Korea - Republik (Süd-),staat,Wien,5
+,Korea - Republik (Süd-),staat,Ausland,0
+,Korea - Republik (Süd-),staat,Österreich mit Ausland,10
+,Kuwait,staat,Österreich (Inland),0
+,Kuwait,staat,Burgenland,0
+,Kuwait,staat,Kärnten,0
+,Kuwait,staat,Niederösterreich,0
+,Kuwait,staat,Oberösterreich,0
+,Kuwait,staat,Salzburg,0
+,Kuwait,staat,Steiermark,0
+,Kuwait,staat,Tirol,0
+,Kuwait,staat,Vorarlberg,0
+,Kuwait,staat,Wien,0
+,Kuwait,staat,Ausland,0
+,Kuwait,staat,Österreich mit Ausland,0
+,Laos - Demokratische Volksrepublik,staat,Österreich (Inland),0
+,Laos - Demokratische Volksrepublik,staat,Burgenland,0
+,Laos - Demokratische Volksrepublik,staat,Kärnten,0
+,Laos - Demokratische Volksrepublik,staat,Niederösterreich,0
+,Laos - Demokratische Volksrepublik,staat,Oberösterreich,0
+,Laos - Demokratische Volksrepublik,staat,Salzburg,0
+,Laos - Demokratische Volksrepublik,staat,Steiermark,0
+,Laos - Demokratische Volksrepublik,staat,Tirol,0
+,Laos - Demokratische Volksrepublik,staat,Vorarlberg,0
+,Laos - Demokratische Volksrepublik,staat,Wien,0
+,Laos - Demokratische Volksrepublik,staat,Ausland,0
+,Laos - Demokratische Volksrepublik,staat,Österreich mit Ausland,0
+,Libanon,staat,Österreich (Inland),33
+,Libanon,staat,Burgenland,0
+,Libanon,staat,Kärnten,0
+,Libanon,staat,Niederösterreich,1
+,Libanon,staat,Oberösterreich,7
+,Libanon,staat,Salzburg,1
+,Libanon,staat,Steiermark,6
+,Libanon,staat,Tirol,6
+,Libanon,staat,Vorarlberg,0
+,Libanon,staat,Wien,12
+,Libanon,staat,Ausland,0
+,Libanon,staat,Österreich mit Ausland,33
+,Malaysia,staat,Österreich (Inland),3
+,Malaysia,staat,Burgenland,0
+,Malaysia,staat,Kärnten,0
+,Malaysia,staat,Niederösterreich,0
+,Malaysia,staat,Oberösterreich,0
+,Malaysia,staat,Salzburg,0
+,Malaysia,staat,Steiermark,3
+,Malaysia,staat,Tirol,0
+,Malaysia,staat,Vorarlberg,0
+,Malaysia,staat,Wien,0
+,Malaysia,staat,Ausland,0
+,Malaysia,staat,Österreich mit Ausland,3
+,Malediven,staat,Österreich (Inland),0
+,Malediven,staat,Burgenland,0
+,Malediven,staat,Kärnten,0
+,Malediven,staat,Niederösterreich,0
+,Malediven,staat,Oberösterreich,0
+,Malediven,staat,Salzburg,0
+,Malediven,staat,Steiermark,0
+,Malediven,staat,Tirol,0
+,Malediven,staat,Vorarlberg,0
+,Malediven,staat,Wien,0
+,Malediven,staat,Ausland,0
+,Malediven,staat,Österreich mit Ausland,0
+,Mongolei,staat,Österreich (Inland),35
+,Mongolei,staat,Burgenland,0
+,Mongolei,staat,Kärnten,0
+,Mongolei,staat,Niederösterreich,7
+,Mongolei,staat,Oberösterreich,11
+,Mongolei,staat,Salzburg,4
+,Mongolei,staat,Steiermark,5
+,Mongolei,staat,Tirol,1
+,Mongolei,staat,Vorarlberg,1
+,Mongolei,staat,Wien,6
+,Mongolei,staat,Ausland,3
+,Mongolei,staat,Österreich mit Ausland,38
+,Myanmar,staat,Österreich (Inland),5
+,Myanmar,staat,Burgenland,0
+,Myanmar,staat,Kärnten,0
+,Myanmar,staat,Niederösterreich,0
+,Myanmar,staat,Oberösterreich,3
+,Myanmar,staat,Salzburg,0
+,Myanmar,staat,Steiermark,0
+,Myanmar,staat,Tirol,0
+,Myanmar,staat,Vorarlberg,1
+,Myanmar,staat,Wien,1
+,Myanmar,staat,Ausland,1
+,Myanmar,staat,Österreich mit Ausland,6
+,Nepal,staat,Österreich (Inland),10
+,Nepal,staat,Burgenland,0
+,Nepal,staat,Kärnten,0
+,Nepal,staat,Niederösterreich,1
+,Nepal,staat,Oberösterreich,1
+,Nepal,staat,Salzburg,2
+,Nepal,staat,Steiermark,0
+,Nepal,staat,Tirol,0
+,Nepal,staat,Vorarlberg,1
+,Nepal,staat,Wien,5
+,Nepal,staat,Ausland,0
+,Nepal,staat,Österreich mit Ausland,10
+,Oman,staat,Österreich (Inland),0
+,Oman,staat,Burgenland,0
+,Oman,staat,Kärnten,0
+,Oman,staat,Niederösterreich,0
+,Oman,staat,Oberösterreich,0
+,Oman,staat,Salzburg,0
+,Oman,staat,Steiermark,0
+,Oman,staat,Tirol,0
+,Oman,staat,Vorarlberg,0
+,Oman,staat,Wien,0
+,Oman,staat,Ausland,0
+,Oman,staat,Österreich mit Ausland,0
+,Pakistan,staat,Österreich (Inland),125
+,Pakistan,staat,Burgenland,1
+,Pakistan,staat,Kärnten,7
+,Pakistan,staat,Niederösterreich,23
+,Pakistan,staat,Oberösterreich,16
+,Pakistan,staat,Salzburg,8
+,Pakistan,staat,Steiermark,12
+,Pakistan,staat,Tirol,7
+,Pakistan,staat,Vorarlberg,11
+,Pakistan,staat,Wien,40
+,Pakistan,staat,Ausland,2
+,Pakistan,staat,Österreich mit Ausland,127
+,Philippinen,staat,Österreich (Inland),72
+,Philippinen,staat,Burgenland,0
+,Philippinen,staat,Kärnten,0
+,Philippinen,staat,Niederösterreich,8
+,Philippinen,staat,Oberösterreich,3
+,Philippinen,staat,Salzburg,8
+,Philippinen,staat,Steiermark,7
+,Philippinen,staat,Tirol,3
+,Philippinen,staat,Vorarlberg,4
+,Philippinen,staat,Wien,39
+,Philippinen,staat,Ausland,0
+,Philippinen,staat,Österreich mit Ausland,72
+,Saudi-Arabien,staat,Österreich (Inland),3
+,Saudi-Arabien,staat,Burgenland,0
+,Saudi-Arabien,staat,Kärnten,0
+,Saudi-Arabien,staat,Niederösterreich,0
+,Saudi-Arabien,staat,Oberösterreich,0
+,Saudi-Arabien,staat,Salzburg,0
+,Saudi-Arabien,staat,Steiermark,0
+,Saudi-Arabien,staat,Tirol,1
+,Saudi-Arabien,staat,Vorarlberg,0
+,Saudi-Arabien,staat,Wien,2
+,Saudi-Arabien,staat,Ausland,0
+,Saudi-Arabien,staat,Österreich mit Ausland,3
+,Singapur,staat,Österreich (Inland),0
+,Singapur,staat,Burgenland,0
+,Singapur,staat,Kärnten,0
+,Singapur,staat,Niederösterreich,0
+,Singapur,staat,Oberösterreich,0
+,Singapur,staat,Salzburg,0
+,Singapur,staat,Steiermark,0
+,Singapur,staat,Tirol,0
+,Singapur,staat,Vorarlberg,0
+,Singapur,staat,Wien,0
+,Singapur,staat,Ausland,0
+,Singapur,staat,Österreich mit Ausland,0
+,Sri Lanka,staat,Österreich (Inland),4
+,Sri Lanka,staat,Burgenland,0
+,Sri Lanka,staat,Kärnten,0
+,Sri Lanka,staat,Niederösterreich,0
+,Sri Lanka,staat,Oberösterreich,0
+,Sri Lanka,staat,Salzburg,0
+,Sri Lanka,staat,Steiermark,0
+,Sri Lanka,staat,Tirol,3
+,Sri Lanka,staat,Vorarlberg,0
+,Sri Lanka,staat,Wien,1
+,Sri Lanka,staat,Ausland,0
+,Sri Lanka,staat,Österreich mit Ausland,4
+,Syrien - Arabische Republik,staat,Österreich (Inland),3189
+,Syrien - Arabische Republik,staat,Burgenland,48
+,Syrien - Arabische Republik,staat,Kärnten,130
+,Syrien - Arabische Republik,staat,Niederösterreich,539
+,Syrien - Arabische Republik,staat,Oberösterreich,452
+,Syrien - Arabische Republik,staat,Salzburg,125
+,Syrien - Arabische Republik,staat,Steiermark,277
+,Syrien - Arabische Republik,staat,Tirol,250
+,Syrien - Arabische Republik,staat,Vorarlberg,278
+,Syrien - Arabische Republik,staat,Wien,1090
+,Syrien - Arabische Republik,staat,Ausland,1
+,Syrien - Arabische Republik,staat,Österreich mit Ausland,3190
+,Tadschikistan,staat,Österreich (Inland),26
+,Tadschikistan,staat,Burgenland,0
+,Tadschikistan,staat,Kärnten,5
+,Tadschikistan,staat,Niederösterreich,6
+,Tadschikistan,staat,Oberösterreich,4
+,Tadschikistan,staat,Salzburg,4
+,Tadschikistan,staat,Steiermark,1
+,Tadschikistan,staat,Tirol,0
+,Tadschikistan,staat,Vorarlberg,5
+,Tadschikistan,staat,Wien,1
+,Tadschikistan,staat,Ausland,0
+,Tadschikistan,staat,Österreich mit Ausland,26
+,Thailand,staat,Österreich (Inland),16
+,Thailand,staat,Burgenland,0
+,Thailand,staat,Kärnten,0
+,Thailand,staat,Niederösterreich,2
+,Thailand,staat,Oberösterreich,4
+,Thailand,staat,Salzburg,0
+,Thailand,staat,Steiermark,5
+,Thailand,staat,Tirol,0
+,Thailand,staat,Vorarlberg,1
+,Thailand,staat,Wien,4
+,Thailand,staat,Ausland,0
+,Thailand,staat,Österreich mit Ausland,16
+,Timor-Leste,staat,Österreich (Inland),0
+,Timor-Leste,staat,Burgenland,0
+,Timor-Leste,staat,Kärnten,0
+,Timor-Leste,staat,Niederösterreich,0
+,Timor-Leste,staat,Oberösterreich,0
+,Timor-Leste,staat,Salzburg,0
+,Timor-Leste,staat,Steiermark,0
+,Timor-Leste,staat,Tirol,0
+,Timor-Leste,staat,Vorarlberg,0
+,Timor-Leste,staat,Wien,0
+,Timor-Leste,staat,Ausland,0
+,Timor-Leste,staat,Österreich mit Ausland,0
+,Turkmenistan,staat,Österreich (Inland),4
+,Turkmenistan,staat,Burgenland,0
+,Turkmenistan,staat,Kärnten,0
+,Turkmenistan,staat,Niederösterreich,0
+,Turkmenistan,staat,Oberösterreich,0
+,Turkmenistan,staat,Salzburg,0
+,Turkmenistan,staat,Steiermark,2
+,Turkmenistan,staat,Tirol,0
+,Turkmenistan,staat,Vorarlberg,0
+,Turkmenistan,staat,Wien,2
+,Turkmenistan,staat,Ausland,0
+,Turkmenistan,staat,Österreich mit Ausland,4
+,Usbekistan,staat,Österreich (Inland),18
+,Usbekistan,staat,Burgenland,0
+,Usbekistan,staat,Kärnten,0
+,Usbekistan,staat,Niederösterreich,7
+,Usbekistan,staat,Oberösterreich,4
+,Usbekistan,staat,Salzburg,0
+,Usbekistan,staat,Steiermark,0
+,Usbekistan,staat,Tirol,0
+,Usbekistan,staat,Vorarlberg,0
+,Usbekistan,staat,Wien,7
+,Usbekistan,staat,Ausland,0
+,Usbekistan,staat,Österreich mit Ausland,18
+,Vereinigte Arabische Emirate,staat,Österreich (Inland),0
+,Vereinigte Arabische Emirate,staat,Burgenland,0
+,Vereinigte Arabische Emirate,staat,Kärnten,0
+,Vereinigte Arabische Emirate,staat,Niederösterreich,0
+,Vereinigte Arabische Emirate,staat,Oberösterreich,0
+,Vereinigte Arabische Emirate,staat,Salzburg,0
+,Vereinigte Arabische Emirate,staat,Steiermark,0
+,Vereinigte Arabische Emirate,staat,Tirol,0
+,Vereinigte Arabische Emirate,staat,Vorarlberg,0
+,Vereinigte Arabische Emirate,staat,Wien,0
+,Vereinigte Arabische Emirate,staat,Ausland,0
+,Vereinigte Arabische Emirate,staat,Österreich mit Ausland,0
+,Vietnam,staat,Österreich (Inland),26
+,Vietnam,staat,Burgenland,0
+,Vietnam,staat,Kärnten,0
+,Vietnam,staat,Niederösterreich,4
+,Vietnam,staat,Oberösterreich,8
+,Vietnam,staat,Salzburg,0
+,Vietnam,staat,Steiermark,6
+,Vietnam,staat,Tirol,1
+,Vietnam,staat,Vorarlberg,0
+,Vietnam,staat,Wien,7
+,Vietnam,staat,Ausland,0
+,Vietnam,staat,Österreich mit Ausland,26
+,Ozeanien,gruppe,Österreich (Inland),5
+,Ozeanien,gruppe,Burgenland,0
+,Ozeanien,gruppe,Kärnten,0
+,Ozeanien,gruppe,Niederösterreich,0
+,Ozeanien,gruppe,Oberösterreich,0
+,Ozeanien,gruppe,Salzburg,0
+,Ozeanien,gruppe,Steiermark,1
+,Ozeanien,gruppe,Tirol,0
+,Ozeanien,gruppe,Vorarlberg,0
+,Ozeanien,gruppe,Wien,4
+,Ozeanien,gruppe,Ausland,258
+,Ozeanien,gruppe,Österreich mit Ausland,263
+,Australien,staat,Österreich (Inland),3
+,Australien,staat,Burgenland,0
+,Australien,staat,Kärnten,0
+,Australien,staat,Niederösterreich,0
+,Australien,staat,Oberösterreich,0
+,Australien,staat,Salzburg,0
+,Australien,staat,Steiermark,1
+,Australien,staat,Tirol,0
+,Australien,staat,Vorarlberg,0
+,Australien,staat,Wien,2
+,Australien,staat,Ausland,238
+,Australien,staat,Österreich mit Ausland,241
+,Fidschi,staat,Österreich (Inland),0
+,Fidschi,staat,Burgenland,0
+,Fidschi,staat,Kärnten,0
+,Fidschi,staat,Niederösterreich,0
+,Fidschi,staat,Oberösterreich,0
+,Fidschi,staat,Salzburg,0
+,Fidschi,staat,Steiermark,0
+,Fidschi,staat,Tirol,0
+,Fidschi,staat,Vorarlberg,0
+,Fidschi,staat,Wien,0
+,Fidschi,staat,Ausland,0
+,Fidschi,staat,Österreich mit Ausland,0
+,Kiribati,staat,Österreich (Inland),0
+,Kiribati,staat,Burgenland,0
+,Kiribati,staat,Kärnten,0
+,Kiribati,staat,Niederösterreich,0
+,Kiribati,staat,Oberösterreich,0
+,Kiribati,staat,Salzburg,0
+,Kiribati,staat,Steiermark,0
+,Kiribati,staat,Tirol,0
+,Kiribati,staat,Vorarlberg,0
+,Kiribati,staat,Wien,0
+,Kiribati,staat,Ausland,0
+,Kiribati,staat,Österreich mit Ausland,0
+,Marshallinseln,staat,Österreich (Inland),0
+,Marshallinseln,staat,Burgenland,0
+,Marshallinseln,staat,Kärnten,0
+,Marshallinseln,staat,Niederösterreich,0
+,Marshallinseln,staat,Oberösterreich,0
+,Marshallinseln,staat,Salzburg,0
+,Marshallinseln,staat,Steiermark,0
+,Marshallinseln,staat,Tirol,0
+,Marshallinseln,staat,Vorarlberg,0
+,Marshallinseln,staat,Wien,0
+,Marshallinseln,staat,Ausland,0
+,Marshallinseln,staat,Österreich mit Ausland,0
+,Mikronesien - Föderierte Staaten von,staat,Österreich (Inland),0
+,Mikronesien - Föderierte Staaten von,staat,Burgenland,0
+,Mikronesien - Föderierte Staaten von,staat,Kärnten,0
+,Mikronesien - Föderierte Staaten von,staat,Niederösterreich,0
+,Mikronesien - Föderierte Staaten von,staat,Oberösterreich,0
+,Mikronesien - Föderierte Staaten von,staat,Salzburg,0
+,Mikronesien - Föderierte Staaten von,staat,Steiermark,0
+,Mikronesien - Föderierte Staaten von,staat,Tirol,0
+,Mikronesien - Föderierte Staaten von,staat,Vorarlberg,0
+,Mikronesien - Föderierte Staaten von,staat,Wien,0
+,Mikronesien - Föderierte Staaten von,staat,Ausland,0
+,Mikronesien - Föderierte Staaten von,staat,Österreich mit Ausland,0
+,Nauru,staat,Österreich (Inland),0
+,Nauru,staat,Burgenland,0
+,Nauru,staat,Kärnten,0
+,Nauru,staat,Niederösterreich,0
+,Nauru,staat,Oberösterreich,0
+,Nauru,staat,Salzburg,0
+,Nauru,staat,Steiermark,0
+,Nauru,staat,Tirol,0
+,Nauru,staat,Vorarlberg,0
+,Nauru,staat,Wien,0
+,Nauru,staat,Ausland,0
+,Nauru,staat,Österreich mit Ausland,0
+,Neuseeland,staat,Österreich (Inland),2
+,Neuseeland,staat,Burgenland,0
+,Neuseeland,staat,Kärnten,0
+,Neuseeland,staat,Niederösterreich,0
+,Neuseeland,staat,Oberösterreich,0
+,Neuseeland,staat,Salzburg,0
+,Neuseeland,staat,Steiermark,0
+,Neuseeland,staat,Tirol,0
+,Neuseeland,staat,Vorarlberg,0
+,Neuseeland,staat,Wien,2
+,Neuseeland,staat,Ausland,20
+,Neuseeland,staat,Österreich mit Ausland,22
+,Palau,staat,Österreich (Inland),0
+,Palau,staat,Burgenland,0
+,Palau,staat,Kärnten,0
+,Palau,staat,Niederösterreich,0
+,Palau,staat,Oberösterreich,0
+,Palau,staat,Salzburg,0
+,Palau,staat,Steiermark,0
+,Palau,staat,Tirol,0
+,Palau,staat,Vorarlberg,0
+,Palau,staat,Wien,0
+,Palau,staat,Ausland,0
+,Palau,staat,Österreich mit Ausland,0
+,Papua-Neuguinea,staat,Österreich (Inland),0
+,Papua-Neuguinea,staat,Burgenland,0
+,Papua-Neuguinea,staat,Kärnten,0
+,Papua-Neuguinea,staat,Niederösterreich,0
+,Papua-Neuguinea,staat,Oberösterreich,0
+,Papua-Neuguinea,staat,Salzburg,0
+,Papua-Neuguinea,staat,Steiermark,0
+,Papua-Neuguinea,staat,Tirol,0
+,Papua-Neuguinea,staat,Vorarlberg,0
+,Papua-Neuguinea,staat,Wien,0
+,Papua-Neuguinea,staat,Ausland,0
+,Papua-Neuguinea,staat,Österreich mit Ausland,0
+,Salomonen,staat,Österreich (Inland),0
+,Salomonen,staat,Burgenland,0
+,Salomonen,staat,Kärnten,0
+,Salomonen,staat,Niederösterreich,0
+,Salomonen,staat,Oberösterreich,0
+,Salomonen,staat,Salzburg,0
+,Salomonen,staat,Steiermark,0
+,Salomonen,staat,Tirol,0
+,Salomonen,staat,Vorarlberg,0
+,Salomonen,staat,Wien,0
+,Salomonen,staat,Ausland,0
+,Salomonen,staat,Österreich mit Ausland,0
+,Samoa,staat,Österreich (Inland),0
+,Samoa,staat,Burgenland,0
+,Samoa,staat,Kärnten,0
+,Samoa,staat,Niederösterreich,0
+,Samoa,staat,Oberösterreich,0
+,Samoa,staat,Salzburg,0
+,Samoa,staat,Steiermark,0
+,Samoa,staat,Tirol,0
+,Samoa,staat,Vorarlberg,0
+,Samoa,staat,Wien,0
+,Samoa,staat,Ausland,0
+,Samoa,staat,Österreich mit Ausland,0
+,Tonga,staat,Österreich (Inland),0
+,Tonga,staat,Burgenland,0
+,Tonga,staat,Kärnten,0
+,Tonga,staat,Niederösterreich,0
+,Tonga,staat,Oberösterreich,0
+,Tonga,staat,Salzburg,0
+,Tonga,staat,Steiermark,0
+,Tonga,staat,Tirol,0
+,Tonga,staat,Vorarlberg,0
+,Tonga,staat,Wien,0
+,Tonga,staat,Ausland,0
+,Tonga,staat,Österreich mit Ausland,0
+,Tuvalu,staat,Österreich (Inland),0
+,Tuvalu,staat,Burgenland,0
+,Tuvalu,staat,Kärnten,0
+,Tuvalu,staat,Niederösterreich,0
+,Tuvalu,staat,Oberösterreich,0
+,Tuvalu,staat,Salzburg,0
+,Tuvalu,staat,Steiermark,0
+,Tuvalu,staat,Tirol,0
+,Tuvalu,staat,Vorarlberg,0
+,Tuvalu,staat,Wien,0
+,Tuvalu,staat,Ausland,0
+,Tuvalu,staat,Österreich mit Ausland,0
+,Vanuatu,staat,Österreich (Inland),0
+,Vanuatu,staat,Burgenland,0
+,Vanuatu,staat,Kärnten,0
+,Vanuatu,staat,Niederösterreich,0
+,Vanuatu,staat,Oberösterreich,0
+,Vanuatu,staat,Salzburg,0
+,Vanuatu,staat,Steiermark,0
+,Vanuatu,staat,Tirol,0
+,Vanuatu,staat,Vorarlberg,0
+,Vanuatu,staat,Wien,0
+,Vanuatu,staat,Ausland,0
+,Vanuatu,staat,Österreich mit Ausland,0
+,"Staatenlos, Unbekannt, Ungeklärt",gruppe,Österreich (Inland),307
+,"Staatenlos, Unbekannt, Ungeklärt",gruppe,Burgenland,5
+,"Staatenlos, Unbekannt, Ungeklärt",gruppe,Kärnten,9
+,"Staatenlos, Unbekannt, Ungeklärt",gruppe,Niederösterreich,38
+,"Staatenlos, Unbekannt, Ungeklärt",gruppe,Oberösterreich,40
+,"Staatenlos, Unbekannt, Ungeklärt",gruppe,Salzburg,14
+,"Staatenlos, Unbekannt, Ungeklärt",gruppe,Steiermark,34
+,"Staatenlos, Unbekannt, Ungeklärt",gruppe,Tirol,43
+,"Staatenlos, Unbekannt, Ungeklärt",gruppe,Vorarlberg,18
+,"Staatenlos, Unbekannt, Ungeklärt",gruppe,Wien,106
+,"Staatenlos, Unbekannt, Ungeklärt",gruppe,Ausland,7
+,"Staatenlos, Unbekannt, Ungeklärt",gruppe,Österreich mit Ausland,314
+,Staatenlos,staat,Österreich (Inland),204
+,Staatenlos,staat,Burgenland,0
+,Staatenlos,staat,Kärnten,1
+,Staatenlos,staat,Niederösterreich,38
+,Staatenlos,staat,Oberösterreich,39
+,Staatenlos,staat,Salzburg,13
+,Staatenlos,staat,Steiermark,19
+,Staatenlos,staat,Tirol,30
+,Staatenlos,staat,Vorarlberg,18
+,Staatenlos,staat,Wien,46
+,Staatenlos,staat,Ausland,0
+,Staatenlos,staat,Österreich mit Ausland,204
+,Unbekannt,staat,Österreich (Inland),9
+,Unbekannt,staat,Burgenland,0
+,Unbekannt,staat,Kärnten,0
+,Unbekannt,staat,Niederösterreich,0
+,Unbekannt,staat,Oberösterreich,0
+,Unbekannt,staat,Salzburg,0
+,Unbekannt,staat,Steiermark,0
+,Unbekannt,staat,Tirol,0
+,Unbekannt,staat,Vorarlberg,0
+,Unbekannt,staat,Wien,9
+,Unbekannt,staat,Ausland,6
+,Unbekannt,staat,Österreich mit Ausland,15
+,Ungeklärt,staat,Österreich (Inland),94
+,Ungeklärt,staat,Burgenland,5
+,Ungeklärt,staat,Kärnten,8
+,Ungeklärt,staat,Niederösterreich,0
+,Ungeklärt,staat,Oberösterreich,1
+,Ungeklärt,staat,Salzburg,1
+,Ungeklärt,staat,Steiermark,15
+,Ungeklärt,staat,Tirol,13
+,Ungeklärt,staat,Vorarlberg,0
+,Ungeklärt,staat,Wien,51
+,Ungeklärt,staat,Ausland,1
+,Ungeklärt,staat,Österreich mit Ausland,95

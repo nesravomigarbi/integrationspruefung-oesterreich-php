@@ -1,0 +1,941 @@
+jahr,gebiet,einbuergerungen
+1946,Österreich (Inland),82161
+1946,Burgenland,2538
+1946,Kärnten,2518
+1946,Niederösterreich,19969
+1946,Oberösterreich,7682
+1946,Salzburg,2371
+1946,Steiermark,12411
+1946,Tirol,1402
+1946,Vorarlberg,4861
+1946,Wien,28409
+1946,Österreich mit Ausland,82161
+1947,Österreich (Inland),59818
+1947,Burgenland,1113
+1947,Kärnten,4531
+1947,Niederösterreich,11074
+1947,Oberösterreich,7217
+1947,Salzburg,2753
+1947,Steiermark,10419
+1947,Tirol,1022
+1947,Vorarlberg,1609
+1947,Wien,20080
+1947,Österreich mit Ausland,59818
+1948,Österreich (Inland),45578
+1948,Burgenland,661
+1948,Kärnten,3784
+1948,Niederösterreich,9710
+1948,Oberösterreich,5121
+1948,Salzburg,1509
+1948,Steiermark,7452
+1948,Tirol,2420
+1948,Vorarlberg,897
+1948,Wien,14024
+1948,Österreich mit Ausland,45578
+1949,Österreich (Inland),40249
+1949,Burgenland,711
+1949,Kärnten,3142
+1949,Niederösterreich,9958
+1949,Oberösterreich,4343
+1949,Salzburg,2060
+1949,Steiermark,5874
+1949,Tirol,2435
+1949,Vorarlberg,499
+1949,Wien,11227
+1949,Österreich mit Ausland,40249
+1950,Österreich (Inland),39824
+1950,Burgenland,704
+1950,Kärnten,3896
+1950,Niederösterreich,6354
+1950,Oberösterreich,7122
+1950,Salzburg,2619
+1950,Steiermark,5380
+1950,Tirol,1676
+1950,Vorarlberg,790
+1950,Wien,11283
+1950,Österreich mit Ausland,39824
+1951,Österreich (Inland),38973
+1951,Burgenland,588
+1951,Kärnten,3967
+1951,Niederösterreich,2906
+1951,Oberösterreich,7721
+1951,Salzburg,2280
+1951,Steiermark,5228
+1951,Tirol,3278
+1951,Vorarlberg,881
+1951,Wien,12124
+1951,Österreich mit Ausland,38973
+1952,Österreich (Inland),29185
+1952,Burgenland,732
+1952,Kärnten,1684
+1952,Niederösterreich,2428
+1952,Oberösterreich,5124
+1952,Salzburg,1817
+1952,Steiermark,4333
+1952,Tirol,3885
+1952,Vorarlberg,642
+1952,Wien,8540
+1952,Österreich mit Ausland,29185
+1953,Österreich (Inland),20460
+1953,Burgenland,457
+1953,Kärnten,1203
+1953,Niederösterreich,2065
+1953,Oberösterreich,3916
+1953,Salzburg,1189
+1953,Steiermark,3225
+1953,Tirol,2754
+1953,Vorarlberg,418
+1953,Wien,5233
+1953,Österreich mit Ausland,20460
+1954,Österreich (Inland),22646
+1954,Burgenland,1317
+1954,Kärnten,969
+1954,Niederösterreich,1636
+1954,Oberösterreich,3167
+1954,Salzburg,720
+1954,Steiermark,4324
+1954,Tirol,2977
+1954,Vorarlberg,960
+1954,Wien,6576
+1954,Österreich mit Ausland,22646
+1955,Österreich (Inland),40523
+1955,Burgenland,907
+1955,Kärnten,1895
+1955,Niederösterreich,4250
+1955,Oberösterreich,9914
+1955,Salzburg,2032
+1955,Steiermark,9836
+1955,Tirol,2466
+1955,Vorarlberg,2489
+1955,Wien,6734
+1955,Österreich mit Ausland,40523
+1956,Österreich (Inland),35431
+1956,Burgenland,520
+1956,Kärnten,2041
+1956,Niederösterreich,3095
+1956,Oberösterreich,13200
+1956,Salzburg,3166
+1956,Steiermark,6018
+1956,Tirol,2198
+1956,Vorarlberg,1336
+1956,Wien,3857
+1956,Österreich mit Ausland,35431
+1957,Österreich (Inland),20318
+1957,Burgenland,181
+1957,Kärnten,611
+1957,Niederösterreich,1582
+1957,Oberösterreich,11007
+1957,Salzburg,719
+1957,Steiermark,1880
+1957,Tirol,1450
+1957,Vorarlberg,848
+1957,Wien,2040
+1957,Österreich mit Ausland,20318
+1958,Österreich (Inland),8712
+1958,Burgenland,90
+1958,Kärnten,397
+1958,Niederösterreich,844
+1958,Oberösterreich,2143
+1958,Salzburg,511
+1958,Steiermark,1300
+1958,Tirol,905
+1958,Vorarlberg,708
+1958,Wien,1814
+1958,Österreich mit Ausland,8712
+1959,Österreich (Inland),7688
+1959,Burgenland,169
+1959,Kärnten,464
+1959,Niederösterreich,720
+1959,Oberösterreich,1672
+1959,Salzburg,358
+1959,Steiermark,1186
+1959,Tirol,829
+1959,Vorarlberg,444
+1959,Wien,1846
+1959,Österreich mit Ausland,7688
+1960,Österreich (Inland),6322
+1960,Burgenland,184
+1960,Kärnten,412
+1960,Niederösterreich,669
+1960,Oberösterreich,926
+1960,Salzburg,242
+1960,Steiermark,1244
+1960,Tirol,569
+1960,Vorarlberg,368
+1960,Wien,1708
+1960,Österreich mit Ausland,6322
+1961,Österreich (Inland),6083
+1961,Burgenland,236
+1961,Kärnten,423
+1961,Niederösterreich,572
+1961,Oberösterreich,923
+1961,Salzburg,192
+1961,Steiermark,1032
+1961,Tirol,492
+1961,Vorarlberg,350
+1961,Wien,1863
+1961,Österreich mit Ausland,6083
+1962,Österreich (Inland),5153
+1962,Burgenland,116
+1962,Kärnten,364
+1962,Niederösterreich,684
+1962,Oberösterreich,760
+1962,Salzburg,236
+1962,Steiermark,754
+1962,Tirol,440
+1962,Vorarlberg,307
+1962,Wien,1492
+1962,Österreich mit Ausland,5153
+1963,Österreich (Inland),4640
+1963,Burgenland,147
+1963,Kärnten,418
+1963,Niederösterreich,531
+1963,Oberösterreich,687
+1963,Salzburg,232
+1963,Steiermark,769
+1963,Tirol,365
+1963,Vorarlberg,349
+1963,Wien,1142
+1963,Österreich mit Ausland,4640
+1964,Österreich (Inland),4371
+1964,Burgenland,206
+1964,Kärnten,364
+1964,Niederösterreich,656
+1964,Oberösterreich,721
+1964,Salzburg,254
+1964,Steiermark,409
+1964,Tirol,398
+1964,Vorarlberg,323
+1964,Wien,1040
+1964,Österreich mit Ausland,4371
+1965,Österreich (Inland),3999
+1965,Burgenland,170
+1965,Kärnten,356
+1965,Niederösterreich,546
+1965,Oberösterreich,625
+1965,Salzburg,207
+1965,Steiermark,402
+1965,Tirol,442
+1965,Vorarlberg,324
+1965,Wien,927
+1965,Österreich mit Ausland,3999
+1966,Österreich (Inland),3925
+1966,Burgenland,115
+1966,Kärnten,401
+1966,Niederösterreich,433
+1966,Oberösterreich,552
+1966,Salzburg,223
+1966,Steiermark,501
+1966,Tirol,385
+1966,Vorarlberg,270
+1966,Wien,1045
+1966,Ausland,137
+1966,Österreich mit Ausland,4062
+1967,Österreich (Inland),4832
+1967,Burgenland,120
+1967,Kärnten,360
+1967,Niederösterreich,578
+1967,Oberösterreich,861
+1967,Salzburg,350
+1967,Steiermark,410
+1967,Tirol,483
+1967,Vorarlberg,485
+1967,Wien,1185
+1967,Ausland,577
+1967,Österreich mit Ausland,5409
+1968,Österreich (Inland),4856
+1968,Burgenland,124
+1968,Kärnten,448
+1968,Niederösterreich,537
+1968,Oberösterreich,768
+1968,Salzburg,367
+1968,Steiermark,606
+1968,Tirol,463
+1968,Vorarlberg,314
+1968,Wien,1229
+1968,Ausland,629
+1968,Österreich mit Ausland,5485
+1969,Österreich (Inland),4740
+1969,Burgenland,125
+1969,Kärnten,354
+1969,Niederösterreich,527
+1969,Oberösterreich,553
+1969,Salzburg,416
+1969,Steiermark,703
+1969,Tirol,443
+1969,Vorarlberg,355
+1969,Wien,1264
+1969,Ausland,720
+1969,Österreich mit Ausland,5460
+1970,Österreich (Inland),4840
+1970,Burgenland,58
+1970,Kärnten,339
+1970,Niederösterreich,610
+1970,Oberösterreich,580
+1970,Salzburg,391
+1970,Steiermark,680
+1970,Tirol,479
+1970,Vorarlberg,371
+1970,Wien,1332
+1970,Ausland,725
+1970,Österreich mit Ausland,5565
+1971,Österreich (Inland),4745
+1971,Burgenland,102
+1971,Kärnten,214
+1971,Niederösterreich,496
+1971,Oberösterreich,500
+1971,Salzburg,400
+1971,Steiermark,677
+1971,Tirol,397
+1971,Vorarlberg,334
+1971,Wien,1625
+1971,Ausland,776
+1971,Österreich mit Ausland,5521
+1972,Österreich (Inland),5225
+1972,Burgenland,101
+1972,Kärnten,327
+1972,Niederösterreich,590
+1972,Oberösterreich,679
+1972,Salzburg,485
+1972,Steiermark,558
+1972,Tirol,501
+1972,Vorarlberg,438
+1972,Wien,1546
+1972,Ausland,792
+1972,Österreich mit Ausland,6017
+1973,Österreich (Inland),5358
+1973,Burgenland,110
+1973,Kärnten,364
+1973,Niederösterreich,510
+1973,Oberösterreich,558
+1973,Salzburg,440
+1973,Steiermark,583
+1973,Tirol,526
+1973,Vorarlberg,266
+1973,Wien,2001
+1973,Ausland,825
+1973,Österreich mit Ausland,6183
+1974,Österreich (Inland),5757
+1974,Burgenland,78
+1974,Kärnten,394
+1974,Niederösterreich,605
+1974,Oberösterreich,706
+1974,Salzburg,472
+1974,Steiermark,589
+1974,Tirol,708
+1974,Vorarlberg,289
+1974,Wien,1916
+1974,Ausland,891
+1974,Österreich mit Ausland,6648
+1975,Österreich (Inland),6495
+1975,Burgenland,100
+1975,Kärnten,355
+1975,Niederösterreich,843
+1975,Oberösterreich,713
+1975,Salzburg,556
+1975,Steiermark,771
+1975,Tirol,736
+1975,Vorarlberg,341
+1975,Wien,2080
+1975,Ausland,644
+1975,Österreich mit Ausland,7139
+1976,Österreich (Inland),6997
+1976,Burgenland,101
+1976,Kärnten,474
+1976,Niederösterreich,837
+1976,Oberösterreich,936
+1976,Salzburg,495
+1976,Steiermark,875
+1976,Tirol,846
+1976,Vorarlberg,410
+1976,Wien,2023
+1976,Ausland,548
+1976,Österreich mit Ausland,7545
+1977,Österreich (Inland),6981
+1977,Burgenland,95
+1977,Kärnten,369
+1977,Niederösterreich,885
+1977,Oberösterreich,898
+1977,Salzburg,500
+1977,Steiermark,935
+1977,Tirol,741
+1977,Vorarlberg,377
+1977,Wien,2181
+1977,Ausland,424
+1977,Österreich mit Ausland,7405
+1978,Österreich (Inland),6562
+1978,Burgenland,128
+1978,Kärnten,360
+1978,Niederösterreich,809
+1978,Oberösterreich,802
+1978,Salzburg,496
+1978,Steiermark,775
+1978,Tirol,700
+1978,Vorarlberg,315
+1978,Wien,2177
+1978,Ausland,380
+1978,Österreich mit Ausland,6942
+1979,Österreich (Inland),7333
+1979,Burgenland,107
+1979,Kärnten,333
+1979,Niederösterreich,732
+1979,Oberösterreich,762
+1979,Salzburg,467
+1979,Steiermark,791
+1979,Tirol,664
+1979,Vorarlberg,382
+1979,Wien,3095
+1979,Ausland,421
+1979,Österreich mit Ausland,7754
+1980,Österreich (Inland),8176
+1980,Burgenland,127
+1980,Kärnten,325
+1980,Niederösterreich,833
+1980,Oberösterreich,761
+1980,Salzburg,463
+1980,Steiermark,619
+1980,Tirol,623
+1980,Vorarlberg,429
+1980,Wien,3996
+1980,Ausland,426
+1980,Österreich mit Ausland,8602
+1981,Österreich (Inland),7431
+1981,Burgenland,78
+1981,Kärnten,298
+1981,Niederösterreich,752
+1981,Oberösterreich,819
+1981,Salzburg,398
+1981,Steiermark,600
+1981,Tirol,572
+1981,Vorarlberg,335
+1981,Wien,3579
+1981,Ausland,548
+1981,Österreich mit Ausland,7979
+1982,Österreich (Inland),7157
+1982,Burgenland,88
+1982,Kärnten,257
+1982,Niederösterreich,781
+1982,Oberösterreich,738
+1982,Salzburg,427
+1982,Steiermark,682
+1982,Tirol,595
+1982,Vorarlberg,350
+1982,Wien,3239
+1982,Ausland,593
+1982,Österreich mit Ausland,7750
+1983,Österreich (Inland),9895
+1983,Burgenland,108
+1983,Kärnten,491
+1983,Niederösterreich,766
+1983,Oberösterreich,874
+1983,Salzburg,646
+1983,Steiermark,842
+1983,Tirol,780
+1983,Vorarlberg,547
+1983,Wien,4841
+1983,Ausland,1004
+1983,Österreich mit Ausland,10899
+1984,Österreich (Inland),7791
+1984,Burgenland,62
+1984,Kärnten,362
+1984,Niederösterreich,575
+1984,Oberösterreich,906
+1984,Salzburg,581
+1984,Steiermark,603
+1984,Tirol,659
+1984,Vorarlberg,510
+1984,Wien,3533
+1984,Ausland,1084
+1984,Österreich mit Ausland,8875
+1985,Österreich (Inland),7308
+1985,Burgenland,83
+1985,Kärnten,362
+1985,Niederösterreich,515
+1985,Oberösterreich,804
+1985,Salzburg,539
+1985,Steiermark,491
+1985,Tirol,560
+1985,Vorarlberg,408
+1985,Wien,3546
+1985,Ausland,1180
+1985,Österreich mit Ausland,8488
+1986,Österreich (Inland),8060
+1986,Burgenland,94
+1986,Kärnten,293
+1986,Niederösterreich,698
+1986,Oberösterreich,835
+1986,Salzburg,495
+1986,Steiermark,481
+1986,Tirol,556
+1986,Vorarlberg,430
+1986,Wien,4178
+1986,Ausland,1955
+1986,Österreich mit Ausland,10015
+1987,Österreich (Inland),6616
+1987,Burgenland,89
+1987,Kärnten,224
+1987,Niederösterreich,556
+1987,Oberösterreich,784
+1987,Salzburg,357
+1987,Steiermark,366
+1987,Tirol,324
+1987,Vorarlberg,270
+1987,Wien,3646
+1987,Ausland,1496
+1987,Österreich mit Ausland,8112
+1988,Österreich (Inland),7314
+1988,Burgenland,98
+1988,Kärnten,244
+1988,Niederösterreich,593
+1988,Oberösterreich,931
+1988,Salzburg,363
+1988,Steiermark,379
+1988,Tirol,302
+1988,Vorarlberg,293
+1988,Wien,4111
+1988,Ausland,918
+1988,Österreich mit Ausland,8232
+1989,Österreich (Inland),7305
+1989,Burgenland,80
+1989,Kärnten,225
+1989,Niederösterreich,485
+1989,Oberösterreich,758
+1989,Salzburg,345
+1989,Steiermark,311
+1989,Tirol,246
+1989,Vorarlberg,275
+1989,Wien,4580
+1989,Ausland,1165
+1989,Österreich mit Ausland,8470
+1990,Österreich (Inland),8980
+1990,Burgenland,47
+1990,Kärnten,164
+1990,Niederösterreich,612
+1990,Oberösterreich,683
+1990,Salzburg,309
+1990,Steiermark,330
+1990,Tirol,271
+1990,Vorarlberg,252
+1990,Wien,6312
+1990,Ausland,218
+1990,Österreich mit Ausland,9198
+1991,Österreich (Inland),11137
+1991,Burgenland,69
+1991,Kärnten,163
+1991,Niederösterreich,676
+1991,Oberösterreich,853
+1991,Salzburg,361
+1991,Steiermark,333
+1991,Tirol,369
+1991,Vorarlberg,266
+1991,Wien,8047
+1991,Ausland,257
+1991,Österreich mit Ausland,11394
+1992,Österreich (Inland),11656
+1992,Burgenland,78
+1992,Kärnten,224
+1992,Niederösterreich,775
+1992,Oberösterreich,1186
+1992,Salzburg,307
+1992,Steiermark,316
+1992,Tirol,413
+1992,Vorarlberg,459
+1992,Wien,7898
+1992,Ausland,264
+1992,Österreich mit Ausland,11920
+1993,Österreich (Inland),14131
+1993,Burgenland,108
+1993,Kärnten,319
+1993,Niederösterreich,1291
+1993,Oberösterreich,1428
+1993,Salzburg,355
+1993,Steiermark,585
+1993,Tirol,566
+1993,Vorarlberg,808
+1993,Wien,8671
+1993,Ausland,271
+1993,Österreich mit Ausland,14402
+1994,Österreich (Inland),15275
+1994,Burgenland,198
+1994,Kärnten,239
+1994,Niederösterreich,1541
+1994,Oberösterreich,1681
+1994,Salzburg,451
+1994,Steiermark,651
+1994,Tirol,666
+1994,Vorarlberg,587
+1994,Wien,9261
+1994,Ausland,995
+1994,Österreich mit Ausland,16270
+1995,Österreich (Inland),14366
+1995,Burgenland,183
+1995,Kärnten,250
+1995,Niederösterreich,2073
+1995,Oberösterreich,2028
+1995,Salzburg,657
+1995,Steiermark,559
+1995,Tirol,1005
+1995,Vorarlberg,770
+1995,Wien,6841
+1995,Ausland,943
+1995,Österreich mit Ausland,15309
+1996,Österreich (Inland),15627
+1996,Burgenland,155
+1996,Kärnten,233
+1996,Niederösterreich,1809
+1996,Oberösterreich,1191
+1996,Salzburg,590
+1996,Steiermark,662
+1996,Tirol,1154
+1996,Vorarlberg,789
+1996,Wien,9044
+1996,Ausland,616
+1996,Österreich mit Ausland,16243
+1997,Österreich (Inland),15792
+1997,Burgenland,183
+1997,Kärnten,219
+1997,Niederösterreich,2791
+1997,Oberösterreich,981
+1997,Salzburg,509
+1997,Steiermark,842
+1997,Tirol,981
+1997,Vorarlberg,658
+1997,Wien,8628
+1997,Ausland,482
+1997,Österreich mit Ausland,16274
+1998,Österreich (Inland),17786
+1998,Burgenland,214
+1998,Kärnten,248
+1998,Niederösterreich,2881
+1998,Oberösterreich,1452
+1998,Salzburg,598
+1998,Steiermark,1098
+1998,Tirol,978
+1998,Vorarlberg,967
+1998,Wien,9350
+1998,Ausland,535
+1998,Österreich mit Ausland,18321
+1999,Österreich (Inland),24678
+1999,Burgenland,382
+1999,Kärnten,239
+1999,Niederösterreich,4358
+1999,Oberösterreich,3396
+1999,Salzburg,804
+1999,Steiermark,1372
+1999,Tirol,1421
+1999,Vorarlberg,1699
+1999,Wien,11007
+1999,Ausland,354
+1999,Österreich mit Ausland,25032
+2000,Österreich (Inland),24320
+2000,Burgenland,481
+2000,Kärnten,263
+2000,Niederösterreich,2831
+2000,Oberösterreich,5264
+2000,Salzburg,949
+2000,Steiermark,2209
+2000,Tirol,1204
+2000,Vorarlberg,1650
+2000,Wien,9469
+2000,Ausland,325
+2000,Österreich mit Ausland,24645
+2001,Österreich (Inland),31731
+2001,Burgenland,851
+2001,Kärnten,438
+2001,Niederösterreich,3137
+2001,Oberösterreich,5449
+2001,Salzburg,1661
+2001,Steiermark,2410
+2001,Tirol,1793
+2001,Vorarlberg,2598
+2001,Wien,13394
+2001,Ausland,349
+2001,Österreich mit Ausland,32080
+2002,Österreich (Inland),36011
+2002,Burgenland,714
+2002,Kärnten,691
+2002,Niederösterreich,3191
+2002,Oberösterreich,6857
+2002,Salzburg,2376
+2002,Steiermark,1828
+2002,Tirol,2689
+2002,Vorarlberg,2993
+2002,Wien,14672
+2002,Ausland,371
+2002,Österreich mit Ausland,36382
+2003,Österreich (Inland),44694
+2003,Burgenland,839
+2003,Kärnten,997
+2003,Niederösterreich,5148
+2003,Oberösterreich,7314
+2003,Salzburg,2681
+2003,Steiermark,3823
+2003,Tirol,2984
+2003,Vorarlberg,2823
+2003,Wien,18085
+2003,Ausland,418
+2003,Österreich mit Ausland,45112
+2004,Österreich (Inland),41645
+2004,Burgenland,660
+2004,Kärnten,1581
+2004,Niederösterreich,5123
+2004,Oberösterreich,6046
+2004,Salzburg,2758
+2004,Steiermark,3388
+2004,Tirol,3431
+2004,Vorarlberg,2304
+2004,Wien,16354
+2004,Ausland,529
+2004,Österreich mit Ausland,42174
+2005,Österreich (Inland),34876
+2005,Burgenland,652
+2005,Kärnten,1534
+2005,Niederösterreich,4915
+2005,Oberösterreich,5152
+2005,Salzburg,2086
+2005,Steiermark,3815
+2005,Tirol,2540
+2005,Vorarlberg,1942
+2005,Wien,12240
+2005,Ausland,541
+2005,Österreich mit Ausland,35417
+2006,Österreich (Inland),25746
+2006,Burgenland,501
+2006,Kärnten,1292
+2006,Niederösterreich,3961
+2006,Oberösterreich,4128
+2006,Salzburg,1481
+2006,Steiermark,2220
+2006,Tirol,2027
+2006,Vorarlberg,1482
+2006,Wien,8654
+2006,Ausland,513
+2006,Österreich mit Ausland,26259
+2007,Österreich (Inland),14010
+2007,Burgenland,244
+2007,Kärnten,631
+2007,Niederösterreich,1721
+2007,Oberösterreich,2025
+2007,Salzburg,897
+2007,Steiermark,1091
+2007,Tirol,1162
+2007,Vorarlberg,1039
+2007,Wien,5200
+2007,Ausland,31
+2007,Österreich mit Ausland,14041
+2008,Österreich (Inland),10258
+2008,Burgenland,170
+2008,Kärnten,427
+2008,Niederösterreich,1550
+2008,Oberösterreich,1458
+2008,Salzburg,586
+2008,Steiermark,805
+2008,Tirol,800
+2008,Vorarlberg,680
+2008,Wien,3782
+2008,Ausland,10
+2008,Österreich mit Ausland,10268
+2009,Österreich (Inland),7978
+2009,Burgenland,157
+2009,Kärnten,319
+2009,Niederösterreich,1202
+2009,Oberösterreich,1313
+2009,Salzburg,518
+2009,Steiermark,557
+2009,Tirol,632
+2009,Vorarlberg,425
+2009,Wien,2855
+2009,Ausland,12
+2009,Österreich mit Ausland,7990
+2010,Österreich (Inland),6135
+2010,Burgenland,138
+2010,Kärnten,471
+2010,Niederösterreich,799
+2010,Oberösterreich,995
+2010,Salzburg,516
+2010,Steiermark,430
+2010,Tirol,574
+2010,Vorarlberg,467
+2010,Wien,1745
+2010,Ausland,55
+2010,Österreich mit Ausland,6190
+2011,Österreich (Inland),6690
+2011,Burgenland,144
+2011,Kärnten,317
+2011,Niederösterreich,1144
+2011,Oberösterreich,1045
+2011,Salzburg,480
+2011,Steiermark,399
+2011,Tirol,617
+2011,Vorarlberg,473
+2011,Wien,2071
+2011,Ausland,64
+2011,Österreich mit Ausland,6754
+2012,Österreich (Inland),7043
+2012,Burgenland,143
+2012,Kärnten,264
+2012,Niederösterreich,1098
+2012,Oberösterreich,1148
+2012,Salzburg,471
+2012,Steiermark,421
+2012,Tirol,577
+2012,Vorarlberg,430
+2012,Wien,2491
+2012,Ausland,64
+2012,Österreich mit Ausland,7107
+2013,Österreich (Inland),7354
+2013,Burgenland,139
+2013,Kärnten,328
+2013,Niederösterreich,1171
+2013,Oberösterreich,1278
+2013,Salzburg,463
+2013,Steiermark,555
+2013,Tirol,584
+2013,Vorarlberg,413
+2013,Wien,2423
+2013,Ausland,64
+2013,Österreich mit Ausland,7418
+2014,Österreich (Inland),7580
+2014,Burgenland,150
+2014,Kärnten,314
+2014,Niederösterreich,1152
+2014,Oberösterreich,1283
+2014,Salzburg,451
+2014,Steiermark,666
+2014,Tirol,530
+2014,Vorarlberg,392
+2014,Wien,2642
+2014,Ausland,770
+2014,Österreich mit Ausland,8350
+2015,Österreich (Inland),8144
+2015,Burgenland,169
+2015,Kärnten,383
+2015,Niederösterreich,1187
+2015,Oberösterreich,1292
+2015,Salzburg,479
+2015,Steiermark,671
+2015,Tirol,552
+2015,Vorarlberg,444
+2015,Wien,2967
+2015,Ausland,121
+2015,Österreich mit Ausland,8265
+2016,Österreich (Inland),8530
+2016,Burgenland,170
+2016,Kärnten,315
+2016,Niederösterreich,1154
+2016,Oberösterreich,1519
+2016,Salzburg,477
+2016,Steiermark,814
+2016,Tirol,574
+2016,Vorarlberg,452
+2016,Wien,3055
+2016,Ausland,96
+2016,Österreich mit Ausland,8626
+2017,Österreich (Inland),9125
+2017,Burgenland,187
+2017,Kärnten,358
+2017,Niederösterreich,1319
+2017,Oberösterreich,1113
+2017,Salzburg,495
+2017,Steiermark,823
+2017,Tirol,521
+2017,Vorarlberg,410
+2017,Wien,3899
+2017,Ausland,146
+2017,Österreich mit Ausland,9271
+2018,Österreich (Inland),9355
+2018,Burgenland,184
+2018,Kärnten,347
+2018,Niederösterreich,1517
+2018,Oberösterreich,1090
+2018,Salzburg,396
+2018,Steiermark,736
+2018,Tirol,534
+2018,Vorarlberg,430
+2018,Wien,4121
+2018,Ausland,95
+2018,Österreich mit Ausland,9450
+2019,Österreich (Inland),10500
+2019,Burgenland,202
+2019,Kärnten,340
+2019,Niederösterreich,1354
+2019,Oberösterreich,1386
+2019,Salzburg,583
+2019,Steiermark,1017
+2019,Tirol,598
+2019,Vorarlberg,457
+2019,Wien,4563
+2019,Ausland,106
+2019,Österreich mit Ausland,10606
+2020,Österreich (Inland),8796
+2020,Burgenland,166
+2020,Kärnten,362
+2020,Niederösterreich,1269
+2020,Oberösterreich,1229
+2020,Salzburg,486
+2020,Steiermark,857
+2020,Tirol,623
+2020,Vorarlberg,369
+2020,Wien,3435
+2020,Ausland,200
+2020,Österreich mit Ausland,8996
+2021,Österreich (Inland),9723
+2021,Burgenland,177
+2021,Kärnten,389
+2021,Niederösterreich,1351
+2021,Oberösterreich,1260
+2021,Salzburg,490
+2021,Steiermark,769
+2021,Tirol,684
+2021,Vorarlberg,465
+2021,Wien,4138
+2021,Ausland,6448
+2021,Österreich mit Ausland,16171
+2022,Österreich (Inland),10899
+2022,Burgenland,205
+2022,Kärnten,552
+2022,Niederösterreich,1522
+2022,Oberösterreich,1328
+2022,Salzburg,487
+2022,Steiermark,910
+2022,Tirol,770
+2022,Vorarlberg,647
+2022,Wien,4478
+2022,Ausland,9707
+2022,Österreich mit Ausland,20606
+2023,Österreich (Inland),11898
+2023,Burgenland,297
+2023,Kärnten,434
+2023,Niederösterreich,2031
+2023,Oberösterreich,1808
+2023,Salzburg,530
+2023,Steiermark,1309
+2023,Tirol,913
+2023,Vorarlberg,677
+2023,Wien,3899
+2023,Ausland,8041
+2023,Österreich mit Ausland,19939
+2024,Österreich (Inland),13036
+2024,Burgenland,292
+2024,Kärnten,494
+2024,Niederösterreich,2140
+2024,Oberösterreich,2525
+2024,Salzburg,614
+2024,Steiermark,1564
+2024,Tirol,1000
+2024,Vorarlberg,742
+2024,Wien,3665
+2024,Ausland,8855
+2024,Österreich mit Ausland,21891
+2025,Österreich (Inland),15512
+2025,Burgenland,339
+2025,Kärnten,576
+2025,Niederösterreich,2557
+2025,Oberösterreich,2241
+2025,Salzburg,613
+2025,Steiermark,1854
+2025,Tirol,1236
+2025,Vorarlberg,1018
+2025,Wien,5078
+2025,Ausland,9583
+2025,Österreich mit Ausland,25095

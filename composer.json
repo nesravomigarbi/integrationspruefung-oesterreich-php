@@ -1,0 +1,39 @@
+{
+    "name": "nesravomigarbi/integrationspruefung-oesterreich",
+    "description": "Austrian naturalisation statistics (Statistik Austria, 1946-2026), ÖIF integration exam A2/B1 pass rates and Staatsbürgerschaftstest rules as CSV.",
+    "type": "library",
+    "keywords": [
+        "staatsbuergerschaftstest",
+        "integrationspruefung",
+        "oeif",
+        "austria",
+        "naturalisation",
+        "citizenship",
+        "open-data",
+        "dataset"
+    ],
+    "homepage": "https://integrationspruefung.at/",
+    "license": "CC-BY-4.0",
+    "authors": [
+        {
+            "name": "Nesra Vomigarbi",
+            "homepage": "https://integrationspruefung.at/"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/nesravomigarbi/integrationspruefung-oesterreich-php/issues",
+        "source": "https://github.com/nesravomigarbi/integrationspruefung-oesterreich-php",
+        "docs": "https://github.com/nesravomigarbi/integrationspruefung-oesterreich-2026#readme"
+    },
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "NesraVomigarbi\\IntegrationspruefungOesterreich\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "php tests/smoke.php"
+    }
+}

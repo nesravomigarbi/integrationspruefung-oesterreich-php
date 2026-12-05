@@ -1,0 +1,865 @@
+geschlecht,altersgruppe,jahr,einbuergerungen
+Insgesamt,Insgesamt,2014,8350
+Insgesamt,Insgesamt,2015,8265
+Insgesamt,Insgesamt,2016,8626
+Insgesamt,Insgesamt,2017,9271
+Insgesamt,Insgesamt,2018,9450
+Insgesamt,Insgesamt,2019,10606
+Insgesamt,Insgesamt,2020,8996
+Insgesamt,Insgesamt,2021,16171
+Insgesamt,Insgesamt,2022,20606
+Insgesamt,Insgesamt,2023,19939
+Insgesamt,Insgesamt,2024,21891
+Insgesamt,Insgesamt,2025,25095
+Insgesamt,0 bis unter 5 Jahre,2014,1019
+Insgesamt,0 bis unter 5 Jahre,2015,980
+Insgesamt,0 bis unter 5 Jahre,2016,954
+Insgesamt,0 bis unter 5 Jahre,2017,997
+Insgesamt,0 bis unter 5 Jahre,2018,904
+Insgesamt,0 bis unter 5 Jahre,2019,999
+Insgesamt,0 bis unter 5 Jahre,2020,782
+Insgesamt,0 bis unter 5 Jahre,2021,1224
+Insgesamt,0 bis unter 5 Jahre,2022,1593
+Insgesamt,0 bis unter 5 Jahre,2023,1498
+Insgesamt,0 bis unter 5 Jahre,2024,1664
+Insgesamt,0 bis unter 5 Jahre,2025,1848
+Insgesamt,5 bis unter 10 Jahre,2014,770
+Insgesamt,5 bis unter 10 Jahre,2015,847
+Insgesamt,5 bis unter 10 Jahre,2016,900
+Insgesamt,5 bis unter 10 Jahre,2017,1052
+Insgesamt,5 bis unter 10 Jahre,2018,934
+Insgesamt,5 bis unter 10 Jahre,2019,1139
+Insgesamt,5 bis unter 10 Jahre,2020,934
+Insgesamt,5 bis unter 10 Jahre,2021,1457
+Insgesamt,5 bis unter 10 Jahre,2022,1938
+Insgesamt,5 bis unter 10 Jahre,2023,1952
+Insgesamt,5 bis unter 10 Jahre,2024,2231
+Insgesamt,5 bis unter 10 Jahre,2025,2494
+Insgesamt,10 bis unter 15 Jahre,2014,703
+Insgesamt,10 bis unter 15 Jahre,2015,733
+Insgesamt,10 bis unter 15 Jahre,2016,728
+Insgesamt,10 bis unter 15 Jahre,2017,845
+Insgesamt,10 bis unter 15 Jahre,2018,829
+Insgesamt,10 bis unter 15 Jahre,2019,922
+Insgesamt,10 bis unter 15 Jahre,2020,809
+Insgesamt,10 bis unter 15 Jahre,2021,1367
+Insgesamt,10 bis unter 15 Jahre,2022,1881
+Insgesamt,10 bis unter 15 Jahre,2023,1956
+Insgesamt,10 bis unter 15 Jahre,2024,2280
+Insgesamt,10 bis unter 15 Jahre,2025,2446
+Insgesamt,15 bis unter 20 Jahre,2014,735
+Insgesamt,15 bis unter 20 Jahre,2015,788
+Insgesamt,15 bis unter 20 Jahre,2016,851
+Insgesamt,15 bis unter 20 Jahre,2017,784
+Insgesamt,15 bis unter 20 Jahre,2018,844
+Insgesamt,15 bis unter 20 Jahre,2019,874
+Insgesamt,15 bis unter 20 Jahre,2020,713
+Insgesamt,15 bis unter 20 Jahre,2021,1276
+Insgesamt,15 bis unter 20 Jahre,2022,1515
+Insgesamt,15 bis unter 20 Jahre,2023,1693
+Insgesamt,15 bis unter 20 Jahre,2024,1782
+Insgesamt,15 bis unter 20 Jahre,2025,2055
+Insgesamt,20 bis unter 25 Jahre,2014,541
+Insgesamt,20 bis unter 25 Jahre,2015,574
+Insgesamt,20 bis unter 25 Jahre,2016,623
+Insgesamt,20 bis unter 25 Jahre,2017,605
+Insgesamt,20 bis unter 25 Jahre,2018,700
+Insgesamt,20 bis unter 25 Jahre,2019,795
+Insgesamt,20 bis unter 25 Jahre,2020,649
+Insgesamt,20 bis unter 25 Jahre,2021,1198
+Insgesamt,20 bis unter 25 Jahre,2022,1372
+Insgesamt,20 bis unter 25 Jahre,2023,1400
+Insgesamt,20 bis unter 25 Jahre,2024,1602
+Insgesamt,20 bis unter 25 Jahre,2025,1865
+Insgesamt,25 bis unter 30 Jahre,2014,606
+Insgesamt,25 bis unter 30 Jahre,2015,596
+Insgesamt,25 bis unter 30 Jahre,2016,638
+Insgesamt,25 bis unter 30 Jahre,2017,676
+Insgesamt,25 bis unter 30 Jahre,2018,710
+Insgesamt,25 bis unter 30 Jahre,2019,835
+Insgesamt,25 bis unter 30 Jahre,2020,744
+Insgesamt,25 bis unter 30 Jahre,2021,1277
+Insgesamt,25 bis unter 30 Jahre,2022,1861
+Insgesamt,25 bis unter 30 Jahre,2023,1673
+Insgesamt,25 bis unter 30 Jahre,2024,1833
+Insgesamt,25 bis unter 30 Jahre,2025,2196
+Insgesamt,30 bis unter 35 Jahre,2014,1204
+Insgesamt,30 bis unter 35 Jahre,2015,1069
+Insgesamt,30 bis unter 35 Jahre,2016,1052
+Insgesamt,30 bis unter 35 Jahre,2017,1063
+Insgesamt,30 bis unter 35 Jahre,2018,1045
+Insgesamt,30 bis unter 35 Jahre,2019,1212
+Insgesamt,30 bis unter 35 Jahre,2020,1033
+Insgesamt,30 bis unter 35 Jahre,2021,1666
+Insgesamt,30 bis unter 35 Jahre,2022,2106
+Insgesamt,30 bis unter 35 Jahre,2023,1995
+Insgesamt,30 bis unter 35 Jahre,2024,2042
+Insgesamt,30 bis unter 35 Jahre,2025,2378
+Insgesamt,35 bis unter 40 Jahre,2014,1178
+Insgesamt,35 bis unter 40 Jahre,2015,1122
+Insgesamt,35 bis unter 40 Jahre,2016,1185
+Insgesamt,35 bis unter 40 Jahre,2017,1324
+Insgesamt,35 bis unter 40 Jahre,2018,1378
+Insgesamt,35 bis unter 40 Jahre,2019,1544
+Insgesamt,35 bis unter 40 Jahre,2020,1321
+Insgesamt,35 bis unter 40 Jahre,2021,1865
+Insgesamt,35 bis unter 40 Jahre,2022,2195
+Insgesamt,35 bis unter 40 Jahre,2023,2152
+Insgesamt,35 bis unter 40 Jahre,2024,2354
+Insgesamt,35 bis unter 40 Jahre,2025,2711
+Insgesamt,40 bis unter 45 Jahre,2014,779
+Insgesamt,40 bis unter 45 Jahre,2015,757
+Insgesamt,40 bis unter 45 Jahre,2016,786
+Insgesamt,40 bis unter 45 Jahre,2017,935
+Insgesamt,40 bis unter 45 Jahre,2018,958
+Insgesamt,40 bis unter 45 Jahre,2019,1025
+Insgesamt,40 bis unter 45 Jahre,2020,872
+Insgesamt,40 bis unter 45 Jahre,2021,1337
+Insgesamt,40 bis unter 45 Jahre,2022,1693
+Insgesamt,40 bis unter 45 Jahre,2023,1655
+Insgesamt,40 bis unter 45 Jahre,2024,1911
+Insgesamt,40 bis unter 45 Jahre,2025,2196
+Insgesamt,45 bis unter 50 Jahre,2014,472
+Insgesamt,45 bis unter 50 Jahre,2015,349
+Insgesamt,45 bis unter 50 Jahre,2016,443
+Insgesamt,45 bis unter 50 Jahre,2017,477
+Insgesamt,45 bis unter 50 Jahre,2018,525
+Insgesamt,45 bis unter 50 Jahre,2019,587
+Insgesamt,45 bis unter 50 Jahre,2020,501
+Insgesamt,45 bis unter 50 Jahre,2021,865
+Insgesamt,45 bis unter 50 Jahre,2022,1168
+Insgesamt,45 bis unter 50 Jahre,2023,1238
+Insgesamt,45 bis unter 50 Jahre,2024,1336
+Insgesamt,45 bis unter 50 Jahre,2025,1554
+Insgesamt,50 bis unter 55 Jahre,2014,159
+Insgesamt,50 bis unter 55 Jahre,2015,207
+Insgesamt,50 bis unter 55 Jahre,2016,242
+Insgesamt,50 bis unter 55 Jahre,2017,259
+Insgesamt,50 bis unter 55 Jahre,2018,311
+Insgesamt,50 bis unter 55 Jahre,2019,341
+Insgesamt,50 bis unter 55 Jahre,2020,283
+Insgesamt,50 bis unter 55 Jahre,2021,620
+Insgesamt,50 bis unter 55 Jahre,2022,833
+Insgesamt,50 bis unter 55 Jahre,2023,836
+Insgesamt,50 bis unter 55 Jahre,2024,939
+Insgesamt,50 bis unter 55 Jahre,2025,1111
+Insgesamt,55 bis unter 60 Jahre,2014,86
+Insgesamt,55 bis unter 60 Jahre,2015,110
+Insgesamt,55 bis unter 60 Jahre,2016,103
+Insgesamt,55 bis unter 60 Jahre,2017,139
+Insgesamt,55 bis unter 60 Jahre,2018,151
+Insgesamt,55 bis unter 60 Jahre,2019,173
+Insgesamt,55 bis unter 60 Jahre,2020,145
+Insgesamt,55 bis unter 60 Jahre,2021,469
+Insgesamt,55 bis unter 60 Jahre,2022,624
+Insgesamt,55 bis unter 60 Jahre,2023,530
+Insgesamt,55 bis unter 60 Jahre,2024,574
+Insgesamt,55 bis unter 60 Jahre,2025,726
+Insgesamt,60 bis unter 65 Jahre,2014,48
+Insgesamt,60 bis unter 65 Jahre,2015,56
+Insgesamt,60 bis unter 65 Jahre,2016,57
+Insgesamt,60 bis unter 65 Jahre,2017,58
+Insgesamt,60 bis unter 65 Jahre,2018,73
+Insgesamt,60 bis unter 65 Jahre,2019,79
+Insgesamt,60 bis unter 65 Jahre,2020,89
+Insgesamt,60 bis unter 65 Jahre,2021,485
+Insgesamt,60 bis unter 65 Jahre,2022,568
+Insgesamt,60 bis unter 65 Jahre,2023,397
+Insgesamt,60 bis unter 65 Jahre,2024,436
+Insgesamt,60 bis unter 65 Jahre,2025,459
+Insgesamt,65 bis unter 70 Jahre,2014,17
+Insgesamt,65 bis unter 70 Jahre,2015,31
+Insgesamt,65 bis unter 70 Jahre,2016,31
+Insgesamt,65 bis unter 70 Jahre,2017,24
+Insgesamt,65 bis unter 70 Jahre,2018,44
+Insgesamt,65 bis unter 70 Jahre,2019,48
+Insgesamt,65 bis unter 70 Jahre,2020,62
+Insgesamt,65 bis unter 70 Jahre,2021,453
+Insgesamt,65 bis unter 70 Jahre,2022,493
+Insgesamt,65 bis unter 70 Jahre,2023,376
+Insgesamt,65 bis unter 70 Jahre,2024,325
+Insgesamt,65 bis unter 70 Jahre,2025,414
+Insgesamt,70 bis unter 75 Jahre,2014,16
+Insgesamt,70 bis unter 75 Jahre,2015,19
+Insgesamt,70 bis unter 75 Jahre,2016,21
+Insgesamt,70 bis unter 75 Jahre,2017,12
+Insgesamt,70 bis unter 75 Jahre,2018,21
+Insgesamt,70 bis unter 75 Jahre,2019,13
+Insgesamt,70 bis unter 75 Jahre,2020,28
+Insgesamt,70 bis unter 75 Jahre,2021,347
+Insgesamt,70 bis unter 75 Jahre,2022,426
+Insgesamt,70 bis unter 75 Jahre,2023,296
+Insgesamt,70 bis unter 75 Jahre,2024,308
+Insgesamt,70 bis unter 75 Jahre,2025,312
+Insgesamt,75 bis unter 80 Jahre,2014,6
+Insgesamt,75 bis unter 80 Jahre,2015,17
+Insgesamt,75 bis unter 80 Jahre,2016,3
+Insgesamt,75 bis unter 80 Jahre,2017,14
+Insgesamt,75 bis unter 80 Jahre,2018,12
+Insgesamt,75 bis unter 80 Jahre,2019,15
+Insgesamt,75 bis unter 80 Jahre,2020,9
+Insgesamt,75 bis unter 80 Jahre,2021,174
+Insgesamt,75 bis unter 80 Jahre,2022,266
+Insgesamt,75 bis unter 80 Jahre,2023,213
+Insgesamt,75 bis unter 80 Jahre,2024,184
+Insgesamt,75 bis unter 80 Jahre,2025,223
+Insgesamt,80 bis unter 85 Jahre,2014,4
+Insgesamt,80 bis unter 85 Jahre,2015,4
+Insgesamt,80 bis unter 85 Jahre,2016,7
+Insgesamt,80 bis unter 85 Jahre,2017,2
+Insgesamt,80 bis unter 85 Jahre,2018,6
+Insgesamt,80 bis unter 85 Jahre,2019,4
+Insgesamt,80 bis unter 85 Jahre,2020,9
+Insgesamt,80 bis unter 85 Jahre,2021,54
+Insgesamt,80 bis unter 85 Jahre,2022,50
+Insgesamt,80 bis unter 85 Jahre,2023,55
+Insgesamt,80 bis unter 85 Jahre,2024,64
+Insgesamt,80 bis unter 85 Jahre,2025,77
+Insgesamt,85 Jahre und älter,2014,7
+Insgesamt,85 Jahre und älter,2015,6
+Insgesamt,85 Jahre und älter,2016,2
+Insgesamt,85 Jahre und älter,2017,5
+Insgesamt,85 Jahre und älter,2018,5
+Insgesamt,85 Jahre und älter,2019,1
+Insgesamt,85 Jahre und älter,2020,13
+Insgesamt,85 Jahre und älter,2021,37
+Insgesamt,85 Jahre und älter,2022,24
+Insgesamt,85 Jahre und älter,2023,24
+Insgesamt,85 Jahre und älter,2024,26
+Insgesamt,85 Jahre und älter,2025,30
+Insgesamt,Unter 18 Jahre,2014,3008
+Insgesamt,Unter 18 Jahre,2015,3131
+Insgesamt,Unter 18 Jahre,2016,3208
+Insgesamt,Unter 18 Jahre,2017,3458
+Insgesamt,Unter 18 Jahre,2018,3236
+Insgesamt,Unter 18 Jahre,2019,3668
+Insgesamt,Unter 18 Jahre,2020,2991
+Insgesamt,Unter 18 Jahre,2021,4870
+Insgesamt,Unter 18 Jahre,2022,6405
+Insgesamt,Unter 18 Jahre,2023,6529
+Insgesamt,Unter 18 Jahre,2024,7341
+Insgesamt,Unter 18 Jahre,2025,8110
+Insgesamt,18 bis unter 60 Jahre,2014,5244
+Insgesamt,18 bis unter 60 Jahre,2015,5001
+Insgesamt,18 bis unter 60 Jahre,2016,5297
+Insgesamt,18 bis unter 60 Jahre,2017,5698
+Insgesamt,18 bis unter 60 Jahre,2018,6053
+Insgesamt,18 bis unter 60 Jahre,2019,6778
+Insgesamt,18 bis unter 60 Jahre,2020,5795
+Insgesamt,18 bis unter 60 Jahre,2021,9751
+Insgesamt,18 bis unter 60 Jahre,2022,12374
+Insgesamt,18 bis unter 60 Jahre,2023,12049
+Insgesamt,18 bis unter 60 Jahre,2024,13207
+Insgesamt,18 bis unter 60 Jahre,2025,15470
+Insgesamt,Unter 19 Jahre,2014,3100
+Insgesamt,Unter 19 Jahre,2015,3230
+Insgesamt,Unter 19 Jahre,2016,3323
+Insgesamt,Unter 19 Jahre,2017,3553
+Insgesamt,Unter 19 Jahre,2018,3337
+Insgesamt,Unter 19 Jahre,2019,3778
+Insgesamt,Unter 19 Jahre,2020,3094
+Insgesamt,Unter 19 Jahre,2021,5083
+Insgesamt,Unter 19 Jahre,2022,6665
+Insgesamt,Unter 19 Jahre,2023,6809
+Insgesamt,Unter 19 Jahre,2024,7678
+Insgesamt,Unter 19 Jahre,2025,8501
+Insgesamt,19 bis unter 60 Jahre,2014,5152
+Insgesamt,19 bis unter 60 Jahre,2015,4902
+Insgesamt,19 bis unter 60 Jahre,2016,5182
+Insgesamt,19 bis unter 60 Jahre,2017,5603
+Insgesamt,19 bis unter 60 Jahre,2018,5952
+Insgesamt,19 bis unter 60 Jahre,2019,6668
+Insgesamt,19 bis unter 60 Jahre,2020,5692
+Insgesamt,19 bis unter 60 Jahre,2021,9538
+Insgesamt,19 bis unter 60 Jahre,2022,12114
+Insgesamt,19 bis unter 60 Jahre,2023,11769
+Insgesamt,19 bis unter 60 Jahre,2024,12870
+Insgesamt,19 bis unter 60 Jahre,2025,15079
+Insgesamt,60 Jahre und älter,2014,98
+Insgesamt,60 Jahre und älter,2015,133
+Insgesamt,60 Jahre und älter,2016,121
+Insgesamt,60 Jahre und älter,2017,115
+Insgesamt,60 Jahre und älter,2018,161
+Insgesamt,60 Jahre und älter,2019,160
+Insgesamt,60 Jahre und älter,2020,210
+Insgesamt,60 Jahre und älter,2021,1550
+Insgesamt,60 Jahre und älter,2022,1827
+Insgesamt,60 Jahre und älter,2023,1361
+Insgesamt,60 Jahre und älter,2024,1343
+Insgesamt,60 Jahre und älter,2025,1515
+Männer,Zusammen,2014,3908
+Männer,Zusammen,2015,3772
+Männer,Zusammen,2016,3952
+Männer,Zusammen,2017,4373
+Männer,Zusammen,2018,4321
+Männer,Zusammen,2019,4822
+Männer,Zusammen,2020,4140
+Männer,Zusammen,2021,8002
+Männer,Zusammen,2022,10333
+Männer,Zusammen,2023,9914
+Männer,Zusammen,2024,11120
+Männer,Zusammen,2025,12695
+Männer,0 bis unter 5 Jahre,2014,532
+Männer,0 bis unter 5 Jahre,2015,496
+Männer,0 bis unter 5 Jahre,2016,462
+Männer,0 bis unter 5 Jahre,2017,529
+Männer,0 bis unter 5 Jahre,2018,474
+Männer,0 bis unter 5 Jahre,2019,505
+Männer,0 bis unter 5 Jahre,2020,405
+Männer,0 bis unter 5 Jahre,2021,582
+Männer,0 bis unter 5 Jahre,2022,818
+Männer,0 bis unter 5 Jahre,2023,770
+Männer,0 bis unter 5 Jahre,2024,867
+Männer,0 bis unter 5 Jahre,2025,942
+Männer,5 bis unter 10 Jahre,2014,402
+Männer,5 bis unter 10 Jahre,2015,439
+Männer,5 bis unter 10 Jahre,2016,436
+Männer,5 bis unter 10 Jahre,2017,532
+Männer,5 bis unter 10 Jahre,2018,491
+Männer,5 bis unter 10 Jahre,2019,593
+Männer,5 bis unter 10 Jahre,2020,498
+Männer,5 bis unter 10 Jahre,2021,748
+Männer,5 bis unter 10 Jahre,2022,978
+Männer,5 bis unter 10 Jahre,2023,1014
+Männer,5 bis unter 10 Jahre,2024,1163
+Männer,5 bis unter 10 Jahre,2025,1246
+Männer,10 bis unter 15 Jahre,2014,374
+Männer,10 bis unter 15 Jahre,2015,361
+Männer,10 bis unter 15 Jahre,2016,384
+Männer,10 bis unter 15 Jahre,2017,429
+Männer,10 bis unter 15 Jahre,2018,418
+Männer,10 bis unter 15 Jahre,2019,449
+Männer,10 bis unter 15 Jahre,2020,416
+Männer,10 bis unter 15 Jahre,2021,669
+Männer,10 bis unter 15 Jahre,2022,940
+Männer,10 bis unter 15 Jahre,2023,973
+Männer,10 bis unter 15 Jahre,2024,1195
+Männer,10 bis unter 15 Jahre,2025,1244
+Männer,15 bis unter 20 Jahre,2014,341
+Männer,15 bis unter 20 Jahre,2015,398
+Männer,15 bis unter 20 Jahre,2016,435
+Männer,15 bis unter 20 Jahre,2017,403
+Männer,15 bis unter 20 Jahre,2018,424
+Männer,15 bis unter 20 Jahre,2019,417
+Männer,15 bis unter 20 Jahre,2020,353
+Männer,15 bis unter 20 Jahre,2021,641
+Männer,15 bis unter 20 Jahre,2022,766
+Männer,15 bis unter 20 Jahre,2023,831
+Männer,15 bis unter 20 Jahre,2024,916
+Männer,15 bis unter 20 Jahre,2025,1077
+Männer,20 bis unter 25 Jahre,2014,205
+Männer,20 bis unter 25 Jahre,2015,231
+Männer,20 bis unter 25 Jahre,2016,269
+Männer,20 bis unter 25 Jahre,2017,253
+Männer,20 bis unter 25 Jahre,2018,271
+Männer,20 bis unter 25 Jahre,2019,329
+Männer,20 bis unter 25 Jahre,2020,259
+Männer,20 bis unter 25 Jahre,2021,557
+Männer,20 bis unter 25 Jahre,2022,664
+Männer,20 bis unter 25 Jahre,2023,690
+Männer,20 bis unter 25 Jahre,2024,755
+Männer,20 bis unter 25 Jahre,2025,883
+Männer,25 bis unter 30 Jahre,2014,238
+Männer,25 bis unter 30 Jahre,2015,226
+Männer,25 bis unter 30 Jahre,2016,267
+Männer,25 bis unter 30 Jahre,2017,282
+Männer,25 bis unter 30 Jahre,2018,284
+Männer,25 bis unter 30 Jahre,2019,325
+Männer,25 bis unter 30 Jahre,2020,305
+Männer,25 bis unter 30 Jahre,2021,613
+Männer,25 bis unter 30 Jahre,2022,964
+Männer,25 bis unter 30 Jahre,2023,870
+Männer,25 bis unter 30 Jahre,2024,929
+Männer,25 bis unter 30 Jahre,2025,1154
+Männer,30 bis unter 35 Jahre,2014,497
+Männer,30 bis unter 35 Jahre,2015,423
+Männer,30 bis unter 35 Jahre,2016,404
+Männer,30 bis unter 35 Jahre,2017,430
+Männer,30 bis unter 35 Jahre,2018,424
+Männer,30 bis unter 35 Jahre,2019,504
+Männer,30 bis unter 35 Jahre,2020,391
+Männer,30 bis unter 35 Jahre,2021,788
+Männer,30 bis unter 35 Jahre,2022,1042
+Männer,30 bis unter 35 Jahre,2023,993
+Männer,30 bis unter 35 Jahre,2024,989
+Männer,30 bis unter 35 Jahre,2025,1208
+Männer,35 bis unter 40 Jahre,2014,563
+Männer,35 bis unter 40 Jahre,2015,489
+Männer,35 bis unter 40 Jahre,2016,540
+Männer,35 bis unter 40 Jahre,2017,645
+Männer,35 bis unter 40 Jahre,2018,638
+Männer,35 bis unter 40 Jahre,2019,702
+Männer,35 bis unter 40 Jahre,2020,646
+Männer,35 bis unter 40 Jahre,2021,929
+Männer,35 bis unter 40 Jahre,2022,1121
+Männer,35 bis unter 40 Jahre,2023,1129
+Männer,35 bis unter 40 Jahre,2024,1259
+Männer,35 bis unter 40 Jahre,2025,1422
+Männer,40 bis unter 45 Jahre,2014,365
+Männer,40 bis unter 45 Jahre,2015,330
+Männer,40 bis unter 45 Jahre,2016,328
+Männer,40 bis unter 45 Jahre,2017,421
+Männer,40 bis unter 45 Jahre,2018,395
+Männer,40 bis unter 45 Jahre,2019,460
+Männer,40 bis unter 45 Jahre,2020,377
+Männer,40 bis unter 45 Jahre,2021,641
+Männer,40 bis unter 45 Jahre,2022,828
+Männer,40 bis unter 45 Jahre,2023,762
+Männer,40 bis unter 45 Jahre,2024,945
+Männer,40 bis unter 45 Jahre,2025,1102
+Männer,45 bis unter 50 Jahre,2014,229
+Männer,45 bis unter 50 Jahre,2015,169
+Männer,45 bis unter 50 Jahre,2016,195
+Männer,45 bis unter 50 Jahre,2017,196
+Männer,45 bis unter 50 Jahre,2018,229
+Männer,45 bis unter 50 Jahre,2019,243
+Männer,45 bis unter 50 Jahre,2020,205
+Männer,45 bis unter 50 Jahre,2021,424
+Männer,45 bis unter 50 Jahre,2022,570
+Männer,45 bis unter 50 Jahre,2023,569
+Männer,45 bis unter 50 Jahre,2024,645
+Männer,45 bis unter 50 Jahre,2025,754
+Männer,50 bis unter 55 Jahre,2014,73
+Männer,50 bis unter 55 Jahre,2015,98
+Männer,50 bis unter 55 Jahre,2016,122
+Männer,50 bis unter 55 Jahre,2017,114
+Männer,50 bis unter 55 Jahre,2018,131
+Männer,50 bis unter 55 Jahre,2019,138
+Männer,50 bis unter 55 Jahre,2020,111
+Männer,50 bis unter 55 Jahre,2021,303
+Männer,50 bis unter 55 Jahre,2022,393
+Männer,50 bis unter 55 Jahre,2023,387
+Männer,50 bis unter 55 Jahre,2024,454
+Männer,50 bis unter 55 Jahre,2025,545
+Männer,55 bis unter 60 Jahre,2014,42
+Männer,55 bis unter 60 Jahre,2015,44
+Männer,55 bis unter 60 Jahre,2016,49
+Männer,55 bis unter 60 Jahre,2017,73
+Männer,55 bis unter 60 Jahre,2018,68
+Männer,55 bis unter 60 Jahre,2019,73
+Männer,55 bis unter 60 Jahre,2020,60
+Männer,55 bis unter 60 Jahre,2021,261
+Männer,55 bis unter 60 Jahre,2022,340
+Männer,55 bis unter 60 Jahre,2023,244
+Männer,55 bis unter 60 Jahre,2024,278
+Männer,55 bis unter 60 Jahre,2025,363
+Männer,60 bis unter 65 Jahre,2014,26
+Männer,60 bis unter 65 Jahre,2015,28
+Männer,60 bis unter 65 Jahre,2016,24
+Männer,60 bis unter 65 Jahre,2017,27
+Männer,60 bis unter 65 Jahre,2018,34
+Männer,60 bis unter 65 Jahre,2019,45
+Männer,60 bis unter 65 Jahre,2020,47
+Männer,60 bis unter 65 Jahre,2021,248
+Männer,60 bis unter 65 Jahre,2022,269
+Männer,60 bis unter 65 Jahre,2023,185
+Männer,60 bis unter 65 Jahre,2024,237
+Männer,60 bis unter 65 Jahre,2025,240
+Männer,65 bis unter 70 Jahre,2014,9
+Männer,65 bis unter 70 Jahre,2015,15
+Männer,65 bis unter 70 Jahre,2016,17
+Männer,65 bis unter 70 Jahre,2017,21
+Männer,65 bis unter 70 Jahre,2018,20
+Männer,65 bis unter 70 Jahre,2019,25
+Männer,65 bis unter 70 Jahre,2020,32
+Männer,65 bis unter 70 Jahre,2021,243
+Männer,65 bis unter 70 Jahre,2022,247
+Männer,65 bis unter 70 Jahre,2023,197
+Männer,65 bis unter 70 Jahre,2024,174
+Männer,65 bis unter 70 Jahre,2025,208
+Männer,70 bis unter 75 Jahre,2014,4
+Männer,70 bis unter 75 Jahre,2015,9
+Männer,70 bis unter 75 Jahre,2016,11
+Männer,70 bis unter 75 Jahre,2017,4
+Männer,70 bis unter 75 Jahre,2018,12
+Männer,70 bis unter 75 Jahre,2019,6
+Männer,70 bis unter 75 Jahre,2020,21
+Männer,70 bis unter 75 Jahre,2021,204
+Männer,70 bis unter 75 Jahre,2022,222
+Männer,70 bis unter 75 Jahre,2023,147
+Männer,70 bis unter 75 Jahre,2024,174
+Männer,70 bis unter 75 Jahre,2025,157
+Männer,75 bis unter 80 Jahre,2014,4
+Männer,75 bis unter 80 Jahre,2015,10
+Männer,75 bis unter 80 Jahre,2016,2
+Männer,75 bis unter 80 Jahre,2017,10
+Männer,75 bis unter 80 Jahre,2018,4
+Männer,75 bis unter 80 Jahre,2019,6
+Männer,75 bis unter 80 Jahre,2020,5
+Männer,75 bis unter 80 Jahre,2021,103
+Männer,75 bis unter 80 Jahre,2022,140
+Männer,75 bis unter 80 Jahre,2023,114
+Männer,75 bis unter 80 Jahre,2024,95
+Männer,75 bis unter 80 Jahre,2025,99
+Männer,80 bis unter 85 Jahre,2014,2
+Männer,80 bis unter 85 Jahre,2015,2
+Männer,80 bis unter 85 Jahre,2016,6
+Männer,80 bis unter 85 Jahre,2017,1
+Männer,80 bis unter 85 Jahre,2018,3
+Männer,80 bis unter 85 Jahre,2019,1
+Männer,80 bis unter 85 Jahre,2020,4
+Männer,80 bis unter 85 Jahre,2021,31
+Männer,80 bis unter 85 Jahre,2022,23
+Männer,80 bis unter 85 Jahre,2023,25
+Männer,80 bis unter 85 Jahre,2024,32
+Männer,80 bis unter 85 Jahre,2025,33
+Männer,85 Jahre und älter,2014,2
+Männer,85 Jahre und älter,2015,4
+Männer,85 Jahre und älter,2016,1
+Männer,85 Jahre und älter,2017,3
+Männer,85 Jahre und älter,2018,1
+Männer,85 Jahre und älter,2019,1
+Männer,85 Jahre und älter,2020,5
+Männer,85 Jahre und älter,2021,17
+Männer,85 Jahre und älter,2022,8
+Männer,85 Jahre und älter,2023,14
+Männer,85 Jahre und älter,2024,13
+Männer,85 Jahre und älter,2025,18
+Männer,Unter 18 Jahre,2014,1552
+Männer,Unter 18 Jahre,2015,1602
+Männer,Unter 18 Jahre,2016,1612
+Männer,Unter 18 Jahre,2017,1793
+Männer,Unter 18 Jahre,2018,1674
+Männer,Unter 18 Jahre,2019,1843
+Männer,Unter 18 Jahre,2020,1561
+Männer,Unter 18 Jahre,2021,2417
+Männer,Unter 18 Jahre,2022,3253
+Männer,Unter 18 Jahre,2023,3320
+Männer,Unter 18 Jahre,2024,3825
+Männer,Unter 18 Jahre,2025,4129
+Männer,18 bis unter 60 Jahre,2014,2309
+Männer,18 bis unter 60 Jahre,2015,2102
+Männer,18 bis unter 60 Jahre,2016,2279
+Männer,18 bis unter 60 Jahre,2017,2514
+Männer,18 bis unter 60 Jahre,2018,2573
+Männer,18 bis unter 60 Jahre,2019,2895
+Männer,18 bis unter 60 Jahre,2020,2465
+Männer,18 bis unter 60 Jahre,2021,4739
+Männer,18 bis unter 60 Jahre,2022,6171
+Männer,18 bis unter 60 Jahre,2023,5912
+Männer,18 bis unter 60 Jahre,2024,6570
+Männer,18 bis unter 60 Jahre,2025,7811
+Männer,Unter 19 Jahre,2014,1590
+Männer,Unter 19 Jahre,2015,1642
+Männer,Unter 19 Jahre,2016,1667
+Männer,Unter 19 Jahre,2017,1843
+Männer,Unter 19 Jahre,2018,1720
+Männer,Unter 19 Jahre,2019,1896
+Männer,Unter 19 Jahre,2020,1609
+Männer,Unter 19 Jahre,2021,2532
+Männer,Unter 19 Jahre,2022,3384
+Männer,Unter 19 Jahre,2023,3449
+Männer,Unter 19 Jahre,2024,3994
+Männer,Unter 19 Jahre,2025,4340
+Männer,19 bis unter 60 Jahre,2014,2271
+Männer,19 bis unter 60 Jahre,2015,2062
+Männer,19 bis unter 60 Jahre,2016,2224
+Männer,19 bis unter 60 Jahre,2017,2464
+Männer,19 bis unter 60 Jahre,2018,2527
+Männer,19 bis unter 60 Jahre,2019,2842
+Männer,19 bis unter 60 Jahre,2020,2417
+Männer,19 bis unter 60 Jahre,2021,4624
+Männer,19 bis unter 60 Jahre,2022,6040
+Männer,19 bis unter 60 Jahre,2023,5783
+Männer,19 bis unter 60 Jahre,2024,6401
+Männer,19 bis unter 60 Jahre,2025,7600
+Männer,60 Jahre und älter,2014,47
+Männer,60 Jahre und älter,2015,68
+Männer,60 Jahre und älter,2016,61
+Männer,60 Jahre und älter,2017,66
+Männer,60 Jahre und älter,2018,74
+Männer,60 Jahre und älter,2019,84
+Männer,60 Jahre und älter,2020,114
+Männer,60 Jahre und älter,2021,846
+Männer,60 Jahre und älter,2022,909
+Männer,60 Jahre und älter,2023,682
+Männer,60 Jahre und älter,2024,725
+Männer,60 Jahre und älter,2025,755
+Frauen,Zusammen,2014,4442
+Frauen,Zusammen,2015,4493
+Frauen,Zusammen,2016,4674
+Frauen,Zusammen,2017,4898
+Frauen,Zusammen,2018,5129
+Frauen,Zusammen,2019,5784
+Frauen,Zusammen,2020,4856
+Frauen,Zusammen,2021,8169
+Frauen,Zusammen,2022,10273
+Frauen,Zusammen,2023,10025
+Frauen,Zusammen,2024,10771
+Frauen,Zusammen,2025,12400
+Frauen,0 bis unter 5 Jahre,2014,487
+Frauen,0 bis unter 5 Jahre,2015,484
+Frauen,0 bis unter 5 Jahre,2016,492
+Frauen,0 bis unter 5 Jahre,2017,468
+Frauen,0 bis unter 5 Jahre,2018,430
+Frauen,0 bis unter 5 Jahre,2019,494
+Frauen,0 bis unter 5 Jahre,2020,377
+Frauen,0 bis unter 5 Jahre,2021,642
+Frauen,0 bis unter 5 Jahre,2022,775
+Frauen,0 bis unter 5 Jahre,2023,728
+Frauen,0 bis unter 5 Jahre,2024,797
+Frauen,0 bis unter 5 Jahre,2025,906
+Frauen,5 bis unter 10 Jahre,2014,368
+Frauen,5 bis unter 10 Jahre,2015,408
+Frauen,5 bis unter 10 Jahre,2016,464
+Frauen,5 bis unter 10 Jahre,2017,520
+Frauen,5 bis unter 10 Jahre,2018,443
+Frauen,5 bis unter 10 Jahre,2019,546
+Frauen,5 bis unter 10 Jahre,2020,436
+Frauen,5 bis unter 10 Jahre,2021,709
+Frauen,5 bis unter 10 Jahre,2022,960
+Frauen,5 bis unter 10 Jahre,2023,938
+Frauen,5 bis unter 10 Jahre,2024,1068
+Frauen,5 bis unter 10 Jahre,2025,1248
+Frauen,10 bis unter 15 Jahre,2014,329
+Frauen,10 bis unter 15 Jahre,2015,372
+Frauen,10 bis unter 15 Jahre,2016,344
+Frauen,10 bis unter 15 Jahre,2017,416
+Frauen,10 bis unter 15 Jahre,2018,411
+Frauen,10 bis unter 15 Jahre,2019,473
+Frauen,10 bis unter 15 Jahre,2020,393
+Frauen,10 bis unter 15 Jahre,2021,698
+Frauen,10 bis unter 15 Jahre,2022,941
+Frauen,10 bis unter 15 Jahre,2023,983
+Frauen,10 bis unter 15 Jahre,2024,1085
+Frauen,10 bis unter 15 Jahre,2025,1202
+Frauen,15 bis unter 20 Jahre,2014,394
+Frauen,15 bis unter 20 Jahre,2015,390
+Frauen,15 bis unter 20 Jahre,2016,416
+Frauen,15 bis unter 20 Jahre,2017,381
+Frauen,15 bis unter 20 Jahre,2018,420
+Frauen,15 bis unter 20 Jahre,2019,457
+Frauen,15 bis unter 20 Jahre,2020,360
+Frauen,15 bis unter 20 Jahre,2021,635
+Frauen,15 bis unter 20 Jahre,2022,749
+Frauen,15 bis unter 20 Jahre,2023,862
+Frauen,15 bis unter 20 Jahre,2024,866
+Frauen,15 bis unter 20 Jahre,2025,978
+Frauen,20 bis unter 25 Jahre,2014,336
+Frauen,20 bis unter 25 Jahre,2015,343
+Frauen,20 bis unter 25 Jahre,2016,354
+Frauen,20 bis unter 25 Jahre,2017,352
+Frauen,20 bis unter 25 Jahre,2018,429
+Frauen,20 bis unter 25 Jahre,2019,466
+Frauen,20 bis unter 25 Jahre,2020,390
+Frauen,20 bis unter 25 Jahre,2021,641
+Frauen,20 bis unter 25 Jahre,2022,708
+Frauen,20 bis unter 25 Jahre,2023,710
+Frauen,20 bis unter 25 Jahre,2024,847
+Frauen,20 bis unter 25 Jahre,2025,982
+Frauen,25 bis unter 30 Jahre,2014,368
+Frauen,25 bis unter 30 Jahre,2015,370
+Frauen,25 bis unter 30 Jahre,2016,371
+Frauen,25 bis unter 30 Jahre,2017,394
+Frauen,25 bis unter 30 Jahre,2018,426
+Frauen,25 bis unter 30 Jahre,2019,510
+Frauen,25 bis unter 30 Jahre,2020,439
+Frauen,25 bis unter 30 Jahre,2021,664
+Frauen,25 bis unter 30 Jahre,2022,897
+Frauen,25 bis unter 30 Jahre,2023,803
+Frauen,25 bis unter 30 Jahre,2024,904
+Frauen,25 bis unter 30 Jahre,2025,1042
+Frauen,30 bis unter 35 Jahre,2014,707
+Frauen,30 bis unter 35 Jahre,2015,646
+Frauen,30 bis unter 35 Jahre,2016,648
+Frauen,30 bis unter 35 Jahre,2017,633
+Frauen,30 bis unter 35 Jahre,2018,621
+Frauen,30 bis unter 35 Jahre,2019,708
+Frauen,30 bis unter 35 Jahre,2020,642
+Frauen,30 bis unter 35 Jahre,2021,878
+Frauen,30 bis unter 35 Jahre,2022,1064
+Frauen,30 bis unter 35 Jahre,2023,1002
+Frauen,30 bis unter 35 Jahre,2024,1053
+Frauen,30 bis unter 35 Jahre,2025,1170
+Frauen,35 bis unter 40 Jahre,2014,615
+Frauen,35 bis unter 40 Jahre,2015,633
+Frauen,35 bis unter 40 Jahre,2016,645
+Frauen,35 bis unter 40 Jahre,2017,679
+Frauen,35 bis unter 40 Jahre,2018,740
+Frauen,35 bis unter 40 Jahre,2019,842
+Frauen,35 bis unter 40 Jahre,2020,675
+Frauen,35 bis unter 40 Jahre,2021,936
+Frauen,35 bis unter 40 Jahre,2022,1074
+Frauen,35 bis unter 40 Jahre,2023,1023
+Frauen,35 bis unter 40 Jahre,2024,1095
+Frauen,35 bis unter 40 Jahre,2025,1289
+Frauen,40 bis unter 45 Jahre,2014,414
+Frauen,40 bis unter 45 Jahre,2015,427
+Frauen,40 bis unter 45 Jahre,2016,458
+Frauen,40 bis unter 45 Jahre,2017,514
+Frauen,40 bis unter 45 Jahre,2018,563
+Frauen,40 bis unter 45 Jahre,2019,565
+Frauen,40 bis unter 45 Jahre,2020,495
+Frauen,40 bis unter 45 Jahre,2021,696
+Frauen,40 bis unter 45 Jahre,2022,865
+Frauen,40 bis unter 45 Jahre,2023,893
+Frauen,40 bis unter 45 Jahre,2024,966
+Frauen,40 bis unter 45 Jahre,2025,1094
+Frauen,45 bis unter 50 Jahre,2014,243
+Frauen,45 bis unter 50 Jahre,2015,180
+Frauen,45 bis unter 50 Jahre,2016,248
+Frauen,45 bis unter 50 Jahre,2017,281
+Frauen,45 bis unter 50 Jahre,2018,296
+Frauen,45 bis unter 50 Jahre,2019,344
+Frauen,45 bis unter 50 Jahre,2020,296
+Frauen,45 bis unter 50 Jahre,2021,441
+Frauen,45 bis unter 50 Jahre,2022,598
+Frauen,45 bis unter 50 Jahre,2023,669
+Frauen,45 bis unter 50 Jahre,2024,691
+Frauen,45 bis unter 50 Jahre,2025,800
+Frauen,50 bis unter 55 Jahre,2014,86
+Frauen,50 bis unter 55 Jahre,2015,109
+Frauen,50 bis unter 55 Jahre,2016,120
+Frauen,50 bis unter 55 Jahre,2017,145
+Frauen,50 bis unter 55 Jahre,2018,180
+Frauen,50 bis unter 55 Jahre,2019,203
+Frauen,50 bis unter 55 Jahre,2020,172
+Frauen,50 bis unter 55 Jahre,2021,317
+Frauen,50 bis unter 55 Jahre,2022,440
+Frauen,50 bis unter 55 Jahre,2023,449
+Frauen,50 bis unter 55 Jahre,2024,485
+Frauen,50 bis unter 55 Jahre,2025,566
+Frauen,55 bis unter 60 Jahre,2014,44
+Frauen,55 bis unter 60 Jahre,2015,66
+Frauen,55 bis unter 60 Jahre,2016,54
+Frauen,55 bis unter 60 Jahre,2017,66
+Frauen,55 bis unter 60 Jahre,2018,83
+Frauen,55 bis unter 60 Jahre,2019,100
+Frauen,55 bis unter 60 Jahre,2020,85
+Frauen,55 bis unter 60 Jahre,2021,208
+Frauen,55 bis unter 60 Jahre,2022,284
+Frauen,55 bis unter 60 Jahre,2023,286
+Frauen,55 bis unter 60 Jahre,2024,296
+Frauen,55 bis unter 60 Jahre,2025,363
+Frauen,60 bis unter 65 Jahre,2014,22
+Frauen,60 bis unter 65 Jahre,2015,28
+Frauen,60 bis unter 65 Jahre,2016,33
+Frauen,60 bis unter 65 Jahre,2017,31
+Frauen,60 bis unter 65 Jahre,2018,39
+Frauen,60 bis unter 65 Jahre,2019,34
+Frauen,60 bis unter 65 Jahre,2020,42
+Frauen,60 bis unter 65 Jahre,2021,237
+Frauen,60 bis unter 65 Jahre,2022,299
+Frauen,60 bis unter 65 Jahre,2023,212
+Frauen,60 bis unter 65 Jahre,2024,199
+Frauen,60 bis unter 65 Jahre,2025,219
+Frauen,65 bis unter 70 Jahre,2014,8
+Frauen,65 bis unter 70 Jahre,2015,16
+Frauen,65 bis unter 70 Jahre,2016,14
+Frauen,65 bis unter 70 Jahre,2017,3
+Frauen,65 bis unter 70 Jahre,2018,24
+Frauen,65 bis unter 70 Jahre,2019,23
+Frauen,65 bis unter 70 Jahre,2020,30
+Frauen,65 bis unter 70 Jahre,2021,210
+Frauen,65 bis unter 70 Jahre,2022,246
+Frauen,65 bis unter 70 Jahre,2023,179
+Frauen,65 bis unter 70 Jahre,2024,151
+Frauen,65 bis unter 70 Jahre,2025,206
+Frauen,70 bis unter 75 Jahre,2014,12
+Frauen,70 bis unter 75 Jahre,2015,10
+Frauen,70 bis unter 75 Jahre,2016,10
+Frauen,70 bis unter 75 Jahre,2017,8
+Frauen,70 bis unter 75 Jahre,2018,9
+Frauen,70 bis unter 75 Jahre,2019,7
+Frauen,70 bis unter 75 Jahre,2020,7
+Frauen,70 bis unter 75 Jahre,2021,143
+Frauen,70 bis unter 75 Jahre,2022,204
+Frauen,70 bis unter 75 Jahre,2023,149
+Frauen,70 bis unter 75 Jahre,2024,134
+Frauen,70 bis unter 75 Jahre,2025,155
+Frauen,75 bis unter 80 Jahre,2014,2
+Frauen,75 bis unter 80 Jahre,2015,7
+Frauen,75 bis unter 80 Jahre,2016,1
+Frauen,75 bis unter 80 Jahre,2017,4
+Frauen,75 bis unter 80 Jahre,2018,8
+Frauen,75 bis unter 80 Jahre,2019,9
+Frauen,75 bis unter 80 Jahre,2020,4
+Frauen,75 bis unter 80 Jahre,2021,71
+Frauen,75 bis unter 80 Jahre,2022,126
+Frauen,75 bis unter 80 Jahre,2023,99
+Frauen,75 bis unter 80 Jahre,2024,89
+Frauen,75 bis unter 80 Jahre,2025,124
+Frauen,80 bis unter 85 Jahre,2014,2
+Frauen,80 bis unter 85 Jahre,2015,2
+Frauen,80 bis unter 85 Jahre,2016,1
+Frauen,80 bis unter 85 Jahre,2017,1
+Frauen,80 bis unter 85 Jahre,2018,3
+Frauen,80 bis unter 85 Jahre,2019,3
+Frauen,80 bis unter 85 Jahre,2020,5
+Frauen,80 bis unter 85 Jahre,2021,23
+Frauen,80 bis unter 85 Jahre,2022,27
+Frauen,80 bis unter 85 Jahre,2023,30
+Frauen,80 bis unter 85 Jahre,2024,32
+Frauen,80 bis unter 85 Jahre,2025,44
+Frauen,85 Jahre und älter,2014,5
+Frauen,85 Jahre und älter,2015,2
+Frauen,85 Jahre und älter,2016,1
+Frauen,85 Jahre und älter,2017,2
+Frauen,85 Jahre und älter,2018,4
+Frauen,85 Jahre und älter,2019,0
+Frauen,85 Jahre und älter,2020,8
+Frauen,85 Jahre und älter,2021,20
+Frauen,85 Jahre und älter,2022,16
+Frauen,85 Jahre und älter,2023,10
+Frauen,85 Jahre und älter,2024,13
+Frauen,85 Jahre und älter,2025,12
+Frauen,Unter 18 Jahre,2014,1456
+Frauen,Unter 18 Jahre,2015,1529
+Frauen,Unter 18 Jahre,2016,1596
+Frauen,Unter 18 Jahre,2017,1665
+Frauen,Unter 18 Jahre,2018,1562
+Frauen,Unter 18 Jahre,2019,1825
+Frauen,Unter 18 Jahre,2020,1430
+Frauen,Unter 18 Jahre,2021,2453
+Frauen,Unter 18 Jahre,2022,3152
+Frauen,Unter 18 Jahre,2023,3209
+Frauen,Unter 18 Jahre,2024,3516
+Frauen,Unter 18 Jahre,2025,3981
+Frauen,18 bis unter 60 Jahre,2014,2935
+Frauen,18 bis unter 60 Jahre,2015,2899
+Frauen,18 bis unter 60 Jahre,2016,3018
+Frauen,18 bis unter 60 Jahre,2017,3184
+Frauen,18 bis unter 60 Jahre,2018,3480
+Frauen,18 bis unter 60 Jahre,2019,3883
+Frauen,18 bis unter 60 Jahre,2020,3330
+Frauen,18 bis unter 60 Jahre,2021,5012
+Frauen,18 bis unter 60 Jahre,2022,6203
+Frauen,18 bis unter 60 Jahre,2023,6137
+Frauen,18 bis unter 60 Jahre,2024,6637
+Frauen,18 bis unter 60 Jahre,2025,7659
+Frauen,Unter 19 Jahre,2014,1510
+Frauen,Unter 19 Jahre,2015,1588
+Frauen,Unter 19 Jahre,2016,1656
+Frauen,Unter 19 Jahre,2017,1710
+Frauen,Unter 19 Jahre,2018,1617
+Frauen,Unter 19 Jahre,2019,1882
+Frauen,Unter 19 Jahre,2020,1485
+Frauen,Unter 19 Jahre,2021,2551
+Frauen,Unter 19 Jahre,2022,3281
+Frauen,Unter 19 Jahre,2023,3360
+Frauen,Unter 19 Jahre,2024,3684
+Frauen,Unter 19 Jahre,2025,4161
+Frauen,19 bis unter 60 Jahre,2014,2881
+Frauen,19 bis unter 60 Jahre,2015,2840
+Frauen,19 bis unter 60 Jahre,2016,2958
+Frauen,19 bis unter 60 Jahre,2017,3139
+Frauen,19 bis unter 60 Jahre,2018,3425
+Frauen,19 bis unter 60 Jahre,2019,3826
+Frauen,19 bis unter 60 Jahre,2020,3275
+Frauen,19 bis unter 60 Jahre,2021,4914
+Frauen,19 bis unter 60 Jahre,2022,6074
+Frauen,19 bis unter 60 Jahre,2023,5986
+Frauen,19 bis unter 60 Jahre,2024,6469
+Frauen,19 bis unter 60 Jahre,2025,7479
+Frauen,60 Jahre und älter,2014,51
+Frauen,60 Jahre und älter,2015,65
+Frauen,60 Jahre und älter,2016,60
+Frauen,60 Jahre und älter,2017,49
+Frauen,60 Jahre und älter,2018,87
+Frauen,60 Jahre und älter,2019,76
+Frauen,60 Jahre und älter,2020,96
+Frauen,60 Jahre und älter,2021,704
+Frauen,60 Jahre und älter,2022,918
+Frauen,60 Jahre und älter,2023,679
+Frauen,60 Jahre und älter,2024,618
+Frauen,60 Jahre und älter,2025,760

@@ -1,0 +1,351 @@
+jahr,gebiet,einbuergerungsrate_prozent
+1991,Österreich (Inland),2.1926
+1991,Burgenland,0.8481
+1991,Kärnten,0.8688
+1991,Niederösterreich,0.895
+1991,Oberösterreich,1.284
+1991,Salzburg,0.8827
+1991,Steiermark,1.2273
+1991,Tirol,0.8647
+1991,Vorarlberg,0.608
+1991,Wien,4.3585
+1992,Österreich (Inland),1.9842
+1992,Burgenland,0.7605
+1992,Kärnten,0.9543
+1992,Niederösterreich,0.8784
+1992,Oberösterreich,1.4665
+1992,Salzburg,0.634
+1992,Steiermark,0.9078
+1992,Tirol,0.8629
+1992,Vorarlberg,0.9889
+1992,Wien,3.8137
+1993,Österreich (Inland),2.188
+1993,Burgenland,0.9436
+1993,Kärnten,1.1799
+1993,Niederösterreich,1.3181
+1993,Oberösterreich,1.567
+1993,Salzburg,0.6518
+1993,Steiermark,1.4253
+1993,Tirol,1.0929
+1993,Vorarlberg,1.7046
+1993,Wien,3.8783
+1994,Österreich (Inland),2.2817
+1994,Burgenland,1.635
+1994,Kärnten,0.8446
+1994,Niederösterreich,1.5346
+1994,Oberösterreich,1.7614
+1994,Salzburg,0.7885
+1994,Steiermark,1.4872
+1994,Tirol,1.227
+1994,Vorarlberg,1.2374
+1994,Wien,4.0178
+1995,Österreich (Inland),2.1218
+1995,Burgenland,1.4634
+1995,Kärnten,0.8581
+1995,Niederösterreich,2.0684
+1995,Oberösterreich,2.1182
+1995,Salzburg,1.1297
+1995,Steiermark,1.2218
+1995,Tirol,1.8043
+1995,Vorarlberg,1.6212
+1995,Wien,2.9443
+1996,Österreich (Inland),2.2923
+1996,Burgenland,1.2229
+1996,Kärnten,0.7868
+1996,Niederösterreich,1.8296
+1996,Oberösterreich,1.2466
+1996,Salzburg,1.01
+1996,Steiermark,1.4027
+1996,Tirol,2.0315
+1996,Vorarlberg,1.6652
+1996,Wien,3.8451
+1997,Österreich (Inland),2.3108
+1997,Burgenland,1.4324
+1997,Kärnten,0.7349
+1997,Niederösterreich,2.8847
+1997,Oberösterreich,1.024
+1997,Salzburg,0.8694
+1997,Steiermark,1.7404
+1997,Tirol,1.6915
+1997,Vorarlberg,1.3951
+1997,Wien,3.6531
+1998,Österreich (Inland),2.5909
+1998,Burgenland,1.6754
+1998,Kärnten,0.8221
+1998,Niederösterreich,3.0197
+1998,Oberösterreich,1.5039
+1998,Salzburg,1.0241
+1998,Steiermark,2.2125
+1998,Tirol,1.6577
+1998,Vorarlberg,2.0468
+1998,Wien,3.9398
+1999,Österreich (Inland),3.5561
+1999,Burgenland,3.0277
+1999,Kärnten,0.7724
+1999,Niederösterreich,4.6022
+1999,Oberösterreich,3.4639
+1999,Salzburg,1.3695
+1999,Steiermark,2.6887
+1999,Tirol,2.3668
+1999,Vorarlberg,3.6003
+1999,Wien,4.573
+2000,Österreich (Inland),3.4655
+2000,Burgenland,3.9011
+2000,Kärnten,0.8329
+2000,Niederösterreich,3.0136
+2000,Oberösterreich,5.3555
+2000,Salzburg,1.5867
+2000,Steiermark,4.2377
+2000,Tirol,1.9576
+2000,Vorarlberg,3.5083
+2000,Wien,3.8624
+2001,Österreich (Inland),4.422
+2001,Burgenland,7.036
+2001,Kärnten,1.3514
+2001,Niederösterreich,3.3415
+2001,Oberösterreich,5.5074
+2001,Salzburg,2.708
+2001,Steiermark,4.3739
+2001,Tirol,2.8019
+2001,Vorarlberg,5.5014
+2001,Wien,5.3025
+2002,Österreich (Inland),4.8771
+2002,Burgenland,5.9679
+2002,Kärnten,2.0759
+2002,Niederösterreich,3.3571
+2002,Oberösterreich,6.8213
+2002,Salzburg,3.8504
+2002,Steiermark,3.1071
+2002,Tirol,4.0688
+2002,Vorarlberg,6.3569
+2002,Wien,5.5613
+2003,Österreich (Inland),5.9598
+2003,Burgenland,7.0635
+2003,Kärnten,2.9878
+2003,Niederösterreich,5.3594
+2003,Oberösterreich,7.2757
+2003,Salzburg,4.374
+2003,Steiermark,6.3169
+2003,Tirol,4.4641
+2003,Vorarlberg,6.0969
+2003,Wien,6.6212
+2004,Österreich (Inland),5.4617
+2004,Burgenland,5.4496
+2004,Kärnten,4.73
+2004,Niederösterreich,5.2633
+2004,Oberösterreich,5.9936
+2004,Salzburg,4.5099
+2004,Steiermark,5.3929
+2004,Tirol,5.1641
+2004,Vorarlberg,5.0208
+2004,Wien,5.7903
+2005,Österreich (Inland),4.4379
+2005,Burgenland,5.2336
+2005,Kärnten,4.4908
+2005,Niederösterreich,4.9248
+2005,Oberösterreich,5.0121
+2005,Salzburg,3.379
+2005,Steiermark,5.8429
+2005,Tirol,3.7669
+2005,Vorarlberg,4.2224
+2005,Wien,4.1322
+2006,Österreich (Inland),3.2254
+2006,Burgenland,3.939
+2006,Kärnten,3.761
+2006,Niederösterreich,3.9345
+2006,Oberösterreich,4.0129
+2006,Salzburg,2.3891
+2006,Steiermark,3.323
+2006,Tirol,2.9572
+2006,Vorarlberg,3.2421
+2006,Wien,2.8415
+2007,Österreich (Inland),1.7155
+2007,Burgenland,1.8559
+2007,Kärnten,1.7871
+2007,Niederösterreich,1.6862
+2007,Oberösterreich,1.9366
+2007,Salzburg,1.4382
+2007,Steiermark,1.5634
+2007,Tirol,1.6725
+2007,Vorarlberg,2.2649
+2007,Wien,1.6556
+2008,Österreich (Inland),1.2146
+2008,Burgenland,1.2071
+2008,Kärnten,1.1668
+2008,Niederösterreich,1.4824
+2008,Oberösterreich,1.3483
+2008,Salzburg,0.9263
+2008,Steiermark,1.0987
+2008,Tirol,1.1197
+2008,Vorarlberg,1.4644
+2008,Wien,1.1573
+2009,Österreich (Inland),0.9159
+2009,Burgenland,1.0465
+2009,Kärnten,0.8452
+2009,Niederösterreich,1.1249
+2009,Oberösterreich,1.1861
+2009,Salzburg,0.8083
+2009,Steiermark,0.7306
+2009,Tirol,0.863
+2009,Vorarlberg,0.8996
+2009,Wien,0.8398
+2010,Österreich (Inland),0.6841
+2010,Burgenland,0.8709
+2010,Kärnten,1.2209
+2010,Niederösterreich,0.7322
+2010,Oberösterreich,0.8805
+2010,Salzburg,0.7943
+2010,Steiermark,0.5429
+2010,Tirol,0.764
+2010,Vorarlberg,0.9728
+2010,Wien,0.4944
+2011,Österreich (Inland),0.7197
+2011,Burgenland,0.8638
+2011,Kärnten,0.8016
+2011,Niederösterreich,1.0155
+2011,Oberösterreich,0.8959
+2011,Salzburg,0.721
+2011,Steiermark,0.4795
+2011,Tirol,0.7921
+2011,Vorarlberg,0.9696
+2011,Wien,0.5634
+2012,Österreich (Inland),0.7222
+2012,Burgenland,0.8057
+2012,Kärnten,0.6405
+2012,Niederösterreich,0.9364
+2012,Oberösterreich,0.9384
+2012,Salzburg,0.6836
+2012,Steiermark,0.4782
+2012,Tirol,0.7056
+2012,Vorarlberg,0.8568
+2012,Wien,0.6424
+2013,Österreich (Inland),0.7109
+2013,Burgenland,0.7324
+2013,Kärnten,0.7529
+2013,Niederösterreich,0.9546
+2013,Oberösterreich,0.9845
+2013,Salzburg,0.6434
+2013,Steiermark,0.5916
+2013,Tirol,0.6707
+2013,Vorarlberg,0.7883
+2013,Wien,0.585
+2014,Österreich (Inland),0.6867
+2014,Burgenland,0.7427
+2014,Kärnten,0.6766
+2014,Niederösterreich,0.8833
+2014,Oberösterreich,0.9194
+2014,Salzburg,0.5971
+2014,Steiermark,0.6592
+2014,Tirol,0.5741
+2014,Vorarlberg,0.7115
+2014,Wien,0.5959
+2015,Österreich (Inland),0.6814
+2015,Burgenland,0.7642
+2015,Kärnten,0.7593
+2015,Niederösterreich,0.8396
+2015,Oberösterreich,0.8451
+2015,Salzburg,0.5929
+2015,Steiermark,0.604
+2015,Tirol,0.5548
+2015,Vorarlberg,0.7538
+2015,Wien,0.6207
+2016,Österreich (Inland),0.7125
+2016,Burgenland,0.7677
+2016,Kärnten,0.6241
+2016,Niederösterreich,0.8153
+2016,Oberösterreich,0.9927
+2016,Salzburg,0.5898
+2016,Steiermark,0.7313
+2016,Tirol,0.5769
+2016,Vorarlberg,0.7671
+2016,Wien,0.6374
+2017,Österreich (Inland),0.6671
+2017,Burgenland,0.7496
+2017,Kärnten,0.6323
+2017,Niederösterreich,0.8101
+2017,Oberösterreich,0.6291
+2017,Salzburg,0.547
+2017,Steiermark,0.6402
+2017,Tirol,0.4582
+2017,Vorarlberg,0.6119
+2017,Wien,0.713
+2018,Österreich (Inland),0.6609
+2018,Burgenland,0.7189
+2018,Kärnten,0.5986
+2018,Niederösterreich,0.9112
+2018,Oberösterreich,0.5887
+2018,Salzburg,0.4222
+2018,Steiermark,0.5488
+2018,Tirol,0.4531
+2018,Vorarlberg,0.6219
+2018,Wien,0.7289
+2019,Österreich (Inland),0.7187
+2019,Burgenland,0.7618
+2019,Kärnten,0.5672
+2019,Niederösterreich,0.7891
+2019,Oberösterreich,0.7177
+2019,Salzburg,0.601
+2019,Steiermark,0.7272
+2019,Tirol,0.4914
+2019,Vorarlberg,0.6411
+2019,Wien,0.7869
+2020,Österreich (Inland),0.5836
+2020,Burgenland,0.6005
+2020,Kärnten,0.5844
+2020,Niederösterreich,0.7165
+2020,Oberösterreich,0.6129
+2020,Salzburg,0.4845
+2020,Steiermark,0.5899
+2020,Tirol,0.497
+2020,Vorarlberg,0.5038
+2020,Wien,0.5766
+2021,Österreich (Inland),0.6257
+2021,Burgenland,0.6072
+2021,Kärnten,0.5989
+2021,Niederösterreich,0.7405
+2021,Oberösterreich,0.6041
+2021,Salzburg,0.4759
+2021,Steiermark,0.5086
+2021,Tirol,0.5319
+2021,Vorarlberg,0.62
+2021,Wien,0.6772
+2022,Österreich (Inland),0.6529
+2022,Burgenland,0.6341
+2022,Kärnten,0.7842
+2022,Niederösterreich,0.7663
+2022,Oberösterreich,0.5871
+2022,Salzburg,0.4476
+2022,Steiermark,0.5513
+2022,Tirol,0.568
+2022,Vorarlberg,0.8211
+2022,Wien,0.6851
+2023,Österreich (Inland),0.6743
+2023,Burgenland,0.8745
+2023,Kärnten,0.5871
+2023,Niederösterreich,0.976
+2023,Oberösterreich,0.7543
+2023,Salzburg,0.4642
+2023,Steiermark,0.7449
+2023,Tirol,0.6414
+2023,Vorarlberg,0.8172
+2023,Wien,0.562
+2024,Österreich (Inland),0.7131
+2024,Burgenland,0.8452
+2024,Kärnten,0.6454
+2024,Niederösterreich,1.0044
+2024,Oberösterreich,1.0184
+2024,Salzburg,0.5228
+2024,Steiermark,0.8592
+2024,Tirol,0.6833
+2024,Vorarlberg,0.8693
+2024,Wien,0.5057
+2025,Österreich (Inland),0.8319
+2025,Burgenland,0.9699
+2025,Kärnten,0.7349
+2025,Niederösterreich,1.1855
+2025,Oberösterreich,0.8886
+2025,Salzburg,0.5144
+2025,Steiermark,0.9968
+2025,Tirol,0.8344
+2025,Vorarlberg,1.1821
+2025,Wien,0.6826

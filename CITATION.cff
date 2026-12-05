@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Austrian Citizenship Test and ÖIF Integration Exam: Official Rules, Pass Rates 2017–2025 and Naturalisation Statistics 1946–2026"
+authors:
+  - family-names: Vomigarbi
+    given-names: Nesra
+    affiliation: "Integrationsprüfung (integrationspruefung.at)"
+type: dataset
+version: 1.0.0
+date-released: "2026-12-05"
+license: CC-BY-4.0
+url: "https://integrationspruefung.at/"
+repository-code: "https://github.com/nesravomigarbi/integrationspruefung-oesterreich-2026"
+keywords:
+  - Staatsbürgerschaftstest
+  - Integrationsprüfung
+  - ÖIF
+  - Einbürgerung
+  - Austria
+  - Österreich
+  - naturalisation
+  - citizenship
+  - Statistik Austria
+  - open data

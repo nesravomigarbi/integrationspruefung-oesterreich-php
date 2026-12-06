@@ -55,4 +55,15 @@ STATISTIK AUSTRIA, Statistik der Einbürgerungen (neu_Einbuergerungen.ods, press
 
 > Vomigarbi, N. (2026). Austrian Citizenship Test and ÖIF Integration Exam: Official Rules, Pass Rates 2017–2025 and Naturalisation Statistics 1946–2026 (Version 1.0.0) [Data set]. https://github.com/nesravomigarbi/integrationspruefung-oesterreich-2026
 
+## Also available on
+
+- [Hugging Face](https://huggingface.co/datasets/examen-civique-test/integrationspruefung-oesterreich-2026)
+- [Kaggle](https://www.kaggle.com/datasets/nesravomigarbi/austria-naturalisations-19462026-and-if-exam)
+- [GitHub](https://github.com/nesravomigarbi/integrationspruefung-oesterreich-2026)
+- [DoltHub](https://www.dolthub.com/repositories/examen-civique-test/integrationspruefung-at-2026)
+- [Wikidata (Q142394741)](https://www.wikidata.org/wiki/Q142394741)
+- [Tableau Public](https://public.tableau.com/app/profile/nesra.vomigarbi/viz/Austrianaturalisations20102025Integrationsprfungdataset/Sheet1)
+- [Datawrapper](https://datawrapper.dwcdn.net/Vk6EM/1/)
+- [Flourish](https://public.flourish.studio/visualisation/31161675/)
+
 Interactive practice tool built on this dataset: [Integrationsprüfung](https://integrationspruefung.at/)

@@ -8,6 +8,8 @@ Data package for the dataset *Austrian Citizenship Test and ÖIF Integration Exa
 
 - **Source repository:** https://github.com/nesravomigarbi/integrationspruefung-oesterreich-2026
 - **License:** CC BY 4.0 (see `LICENSE`)
+- **DOI:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25002137.svg)](https://doi.org/10.5281/zenodo.25002137) [10.5281/zenodo.25002137](https://doi.org/10.5281/zenodo.25002137) (all versions: [10.5281/zenodo.25002136](https://doi.org/10.5281/zenodo.25002136))
+- **Zenodo:** https://zenodo.org/records/25002137
 
 It bundles Statistik Austria naturalisation tables (every year since 1946 by Bundesland, the naturalisation rate since 1991, quarters to Q3 2026, legal basis, former nationality, age and sex, § 58c cases), ÖIF integration exam A2 and B1 attempts and passes 2017–2023 by Bundesland and the official pass rates 2023–2025 (parliamentary answers 14962/AB and 5212/AB), and the rules of the Staatsbürgerschaftstest (StbP-V) and the StbG.
 
@@ -53,10 +55,11 @@ STATISTIK AUSTRIA, Statistik der Einbürgerungen (neu_Einbuergerungen.ods, press
 
 ## Citation
 
-> Vomigarbi, N. (2026). Austrian Citizenship Test and ÖIF Integration Exam: Official Rules, Pass Rates 2017–2025 and Naturalisation Statistics 1946–2026 (Version 1.0.0) [Data set]. https://github.com/nesravomigarbi/integrationspruefung-oesterreich-2026
+> Vomigarbi, N. (2026). Austrian Citizenship Test and ÖIF Integration Exam: Official Rules, Pass Rates 2017–2025 and Naturalisation Statistics 1946–2026 (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25002137
 
 ## Also available on
 
+- [Zenodo (DOI 10.5281/zenodo.25002137)](https://doi.org/10.5281/zenodo.25002137)
 - [Mendeley Data (DOI 10.17632/b7hvz2n8v2.1)](https://doi.org/10.17632/b7hvz2n8v2.1)
 - [Hugging Face](https://huggingface.co/datasets/examen-civique-test/integrationspruefung-oesterreich-2026)
 - [Kaggle](https://www.kaggle.com/datasets/nesravomigarbi/austria-naturalisations-19462026-and-if-exam)
